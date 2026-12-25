@@ -1669,5 +1669,23 @@
   "height": 700,
   "duration": 13.3,
   "clip": "/media/linear-thumb-c.mp4"
+ },
+ "/makeuoft/wave-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/makeuoft-wave-thumb.mp4",
+  "poster": "/media/makeuoft-wave-thumb-p.webp",
+  "thumb": "/media/makeuoft-wave-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 6.5,
+  "clip": "/media/makeuoft-wave-thumb-c.mp4"
+ },
+ "/makeuoft/hero-thin.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-hero-thin.webp",
+  "thumb": "/media/makeuoft-hero-thin-t.webp",
+  "width": 1600,
+  "height": 505
  }
 }

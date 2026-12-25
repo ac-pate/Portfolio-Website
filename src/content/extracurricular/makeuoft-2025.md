@@ -1,7 +1,7 @@
 ---
 title: MakeUofT 2025
 description: My second year at Canada's largest make-a-thon. We built SightSync, a baseball cap with a depth camera that guides visually impaired users to objects by vibration.
-heroAlt: A monitor showing a colour-coded depth map of four people beside the camera view of the same four people, with a green box drawn around one of them and detection logs below.
+heroAlt: A monitor showing a colour-coded depth map of four people beside the camera view of the same four people, with a green box drawn around one of them.
 role: Team member
 with: Hackathon team
 stack: Intel RealSense, Jetson Nano, YOLO, OpenCV, Whisper, Arduino Nano 33 BLE Sense
@@ -14,7 +14,7 @@ featured: false
 link: https://github.com/ac-pate/MakeUofT
 award: ''
 image: /makeuoft/cap-side.jpg
-coverImage: /makeuoft/hero-depth.jpg
+coverImage: /makeuoft/hero-thin.jpg
 galleryImages:
   - /makeuoft/ir-view.jpg
   - /makeuoft/detection-teammate.jpg
@@ -25,8 +25,8 @@ galleryImages:
   - /makeuoft/team-table.jpg
   - /makeuoft/cap-demo.jpg
   - /makeuoft/food.jpg
-thumb: /makeuoft/cap-side.jpg
-hero: /makeuoft/hero-depth.jpg
+thumb: /makeuoft/wave-thumb.mp4
+hero: /makeuoft/hero-thin.jpg
 tags:
   - Intel RealSense
   - Jetson Nano

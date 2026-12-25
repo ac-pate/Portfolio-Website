@@ -132,5 +132,7 @@
   {"key":"/makeuoft/cap-worn.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/25.png"},
   {"key":"/talks/dreamer-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/dreamer-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
   {"key":"/coen498/running-signal.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen/running-signal.png"},
-  {"key":"/linear/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/linear-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5,"clipDur":40}
+  {"key":"/linear/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/linear-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5,"clipDur":40},
+  {"key":"/makeuoft/wave-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/makeuoft/wave-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":2},
+  {"key":"/makeuoft/hero-thin.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/makeuoft/hero-thin.jpg"}
 ]
