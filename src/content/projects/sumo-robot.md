@@ -1,6 +1,6 @@
 ---
 title: Black Copy Back with Vengeance, Robowars 2025
-description: The sequel to my first sumo robot, rebuilt with brushless motors on VESCs, a Teensy 4.0, Time-of-Flight sensors and a finite state machine.
+description: The sequel to my first **sumo robot**, rebuilt with brushless motors on VESCs, a Teensy 4.0, Time-of-Flight sensors and a finite state machine.
 heroAlt: ''
 role: Solo build
 with: IEEE Concordia Robowars

@@ -1,6 +1,6 @@
 ---
-title: BLE RFID scanner and competition management app
-description: A competition tracking system for COEN 390. A custom RFID scanner sends wristband taps over Bluetooth Low Energy to an Android app backed by Firebase. I built the hardware and firmware.
+title: BLE RFID scanner and event management Android app
+description: A tracking system for large events and competitions, built in COEN 390. A custom RFID scanner sends wristband taps over Bluetooth Low Energy to an Android app backed by Firebase. I built the hardware and firmware.
 heroAlt: ''
 role: Hardware and firmware, team of 5
 with: COEN 390, Concordia

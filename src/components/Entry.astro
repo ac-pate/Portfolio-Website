@@ -2,7 +2,7 @@
 // Detail page body shared by projects, jobs and activities:
 // a wide cover banner at the very top (as on the old site), the title block with facts and buttons, the markdown body,
 // then up to 9 extra photos, the tags, and links to the previous and next entry.
-import { getMedia, tagSlug } from "../site";
+import { getMedia, rich, tagSlug } from "../site";
 
 interface Props {
   meta?: string; title: string; lede?: string;
@@ -27,7 +27,7 @@ const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.typ
   <header class:list={["wrap", "p-head", { split: facts.length > 0 }]}>
     {meta && <p class="t-meta">{meta}</p>}
     <h1 class="t-title">{title}</h1>
-    {lede && <p class="t-lede">{lede}</p>}
+    {lede && <p class="t-lede" set:html={rich(lede)} />}
     {buttons.length > 0 && (
       <p class="btns">{buttons.map((b, i) => <a class:list={["btn", { primary: i === 0 }]} href={b.href}>{b.label}</a>)}</p>
     )}

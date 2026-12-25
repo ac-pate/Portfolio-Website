@@ -1,6 +1,6 @@
 ---
 title: Smart lab IoT automation
-description: IEEE Concordia's workshop turned into a smart lab. A self-hosted network over WiFi, Zigbee and MQTT, with object detection on camera feeds running on a Google Coral TPU accelerator.
+description: IEEE Concordia's electronics lab turned into a smart lab. A self-hosted network over WiFi, Zigbee and MQTT, with object detection on camera feeds running on a Google Coral TPU accelerator.
 role: Project manager and lead developer, team of 6
 with: IEEE Concordia
 stack: Home Assistant, Node-RED, MQTT, Zigbee2MQTT, InfluxDB, Coral TPU
@@ -32,7 +32,7 @@ tags:
   - IoT
   - Machine Learning
 ---
-I led a team of 6 that turned the IEEE Concordia club's workshop into a smart lab. I was the project manager and lead developer. It is a parent project made of several sub-projects that together form one system of locally hosted smart devices. The project notes are on the [IEEE Concordia Notion page](https://ieeeconcordia.notion.site/The-IoT-Automation-Project-11140a16c70980c9b8e5e48b1c04cc15).
+I led a team of 6 that turned the IEEE Concordia club's electronics lab into a smart lab. I was the project manager and lead developer. It is a parent project made of several sub-projects that together form one system of locally hosted smart devices. The project notes are on the [IEEE Concordia Notion page](https://ieeeconcordia.notion.site/The-IoT-Automation-Project-11140a16c70980c9b8e5e48b1c04cc15).
 
 ## What we built
 

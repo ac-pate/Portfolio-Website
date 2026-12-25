@@ -2,7 +2,7 @@
 // One entry in a list: thumbnail on the left, text on the right. Used for projects, experience,
 // activities and tag pages. A video thumbnail plays as a short silent loop while on screen
 // (the page must include LoopVideos). `thumb` is a media key; "none" or empty gives a text-only row.
-import { getMedia } from "../site";
+import { getMedia, rich } from "../site";
 
 interface Props {
   href?: string; thumb?: string; fit?: string; meta?: string; title: string; sub?: string; description?: string;
@@ -23,7 +23,7 @@ const m = thumb && thumb !== "none" ? getMedia(thumb) : undefined;
     {meta && <p class="t-meta">{meta}</p>}
     <h3 class="t-sub">{href ? <a href={href}>{title}</a> : title}</h3>
     {sub && <p class="row-sub">{sub}</p>}
-    {description && <p>{description}</p>}
+    {description && <p set:html={rich(description)} />}
     <slot />
     {links.length > 0 && <p class="row-links">{links.map((l) => <a href={l.href}>{l.label}</a>)}</p>}
   </div>

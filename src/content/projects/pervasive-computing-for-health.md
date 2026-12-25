@@ -1,5 +1,5 @@
 ---
-title: Wearable sensing for health
+title: Machine learning for health sensors
 description: Coursework for COEN 498, Pervasive Computing for Health. I classified daily activities from wrist accelerometer data and estimated heart rate from an in-ear PPG sensor while the wearer walks and runs.
 heroAlt: An in-ear pulse signal during walking, the raw trace and the cleaned trace drawn over each other
 role: Solo

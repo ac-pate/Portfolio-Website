@@ -1,5 +1,5 @@
 [
-  { "date": "Dec 2026", "text": "<a href=\"/projects/fleetdeck\">FleetDeck</a>: final project for COMP 598 on checking language-model mission plans for 5 simulated vessels." },
+  { "date": "Dec 2026", "text": "<a href=\"/projects/fleetdeck\">FleetDeck</a>: final project for COMP 598 on checking language-model mission plans for a fleet of vehicles." },
   { "date": "Dec 2026", "text": "<a href=\"/projects/dream-arena\">Dream Arena</a> report and project page are out." },
   { "date": "Dec 2026", "text": "Started reinforcement learning for the <a href=\"/experience/cuarl-robotics-intern\">CRAWLR</a> rover in simulation, and made the video for the lab's manuscript." },
   { "date": "Sep 2026", "text": "Finished a research assistant contract at <a href=\"/experience/cuarl-robotics-intern\">CUARL</a>, building a tool that measures rover wheel sinkage from video." },

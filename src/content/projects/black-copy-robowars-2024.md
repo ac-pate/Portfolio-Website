@@ -1,6 +1,6 @@
 ---
 title: Black Copy, Robowars 2024
-description: My first robotics project. I built this autonomous sumo robot solo, from CAD to code, and it placed 4th at Robowars 2024.
+description: My first robotics project. I built this autonomous **sumo robot** solo, from CAD to code, and it placed 4th at Robowars 2024.
 role: Solo build
 with: IEEE Concordia Robowars
 stack: C++, PWM motor control, CAD, 3D printing

@@ -21,7 +21,7 @@ export const nav = [
   { label: "Activities", href: "/activities" },
   { label: "Hands on", href: "/hands-on" },
   { label: "About", href: "/about" },
-  { label: "CV", href: "/cv" },
+  { label: "CV", href: "/Achal-Patel-CV.pdf" },
 ];
 
 // ---------- media ----------
@@ -58,6 +58,9 @@ export const byOrder = <T extends { data: { order: number; startDate?: Date; end
 
 // Tags. An entry's tags are its `tags` (projects, activities) or `technologies` (jobs).
 // Every tag links to /tags/<slug>, which lists everything that carries it.
+// Descriptions may mark a phrase with **two stars** to set it bold in lists and page ledes.
+export const rich = (s = "") => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+export const plain = (s = "") => s.replace(/\*\*/g, "");
 export const tagSlug = (t: string) => t.toLowerCase().replace(/\+/g, "p").replace(/#/g, "sharp").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").replace(/^ros-?2$/, "ros2");
 export const entryTags = (d: any): string[] => {
   const seen = new Set<string>();

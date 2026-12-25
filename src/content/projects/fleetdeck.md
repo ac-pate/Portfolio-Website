@@ -1,7 +1,7 @@
 ---
-title: FleetDeck
+title: "FleetDeck: mission planning for robot fleets with a language model"
 term: Fall 2026
-description: An operator types a mission for 5 simulated vessels. A locally hosted language model drafts a plan, code checks and repairs it, and the operator approves it in a browser console.
+description: An operator types a mission for a fleet of vehicles. A locally hosted language model drafts a plan, code checks and repairs it, and the operator approves it in a browser console.
 hero: /fleetdeck/demo.mp4
 heroAlt: Screen recording of the operator console as a mission is typed, planned, checked and approved.
 thumb: /fleetdeck/map-run.mp4
@@ -36,7 +36,7 @@ FleetDeck was my final project for McGill's COMP 598 in fall 2026. The course po
 
 ## How it works
 
-The operator types a mission in plain language for a fleet of 5 simulated vessels in a harbour. An open-weight language model running locally proposes a plan in a typed format, one list of steps per vessel. The plan is not trusted. 17 rules check it for errors such as entering a no-go area, and the simulator then rehearses it. A check takes 0.33 s at the median. When a vessel's steps fail, only that vessel's part is sent back for repair with the failure named, for up to 10 model calls. The language model never draws routes. Every "go to" step is routed by code on a visibility graph around the islands and restricted areas. The operator sees the result in a browser console and approves, edits or rejects it.
+The operator types a mission in plain language for a fleet of simulated vessels in a harbour. An open-weight language model running locally proposes a plan in a typed format, one list of steps per vessel. The plan is not trusted. 17 rules check it for errors such as entering a no-go area, and the simulator then rehearses it. A check takes 0.33 s at the median. When a vessel's steps fail, only that vessel's part is sent back for repair with the failure named, for up to 10 model calls. The language model never draws routes. Every "go to" step is routed by code on a visibility graph around the islands and restricted areas. The operator sees the result in a browser console and approves, edits or rejects it.
 
 ![Diagram of the loop in six stages: mission, generate, check, review, repair and execute](/fleetdeck/overview.png)
 

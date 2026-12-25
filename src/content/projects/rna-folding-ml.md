@@ -1,5 +1,5 @@
 ---
-title: RNA secondary structure prediction
+title: Deep learning for RNA folding
 description: A DeepResUNet-Transformer hybrid for predicting which bases in an RNA sequence pair. It had the highest F1 score on both Kaggle leaderboards in a class of PhD and Master's students.
 heroAlt: ''
 role: Solo entry

@@ -1,5 +1,5 @@
 ---
-title: MIMIC
+title: MIMIC capstone project
 term: Fall 2025 to Winter 2026
 description: A six-person capstone. We built a low-cost two-armed mobile robot, recorded our own demonstrations, and trained ACT, SmolVLA and X-VLA policies that run on it. We also revived a Kinova MOVO and built teleoperation arms for it.
 hero: /mimic/hero.jpg

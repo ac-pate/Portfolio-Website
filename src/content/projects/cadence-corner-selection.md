@@ -1,7 +1,7 @@
 ---
 title: CADENCE corner selection
 term: Fall 2026
-description: A deterministic rule for choosing where the next robot goes in connected multi-robot coverage. It needed 15.2 deployments against 41.0 for random placement over 300 paired runs.
+description: A deterministic rule for choosing where the next robot goes in connected multi-robot coverage, a relative of the art gallery problem (AGP). It needed 15.2 deployments against 41.0 for random placement over 300 paired runs.
 hero: /cadence/five-rules.gif
 heroAlt: Five placement rules covering the same grid map side by side from the same start.
 thumb: /cadence/thumb.mp4

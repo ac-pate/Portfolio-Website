@@ -11,14 +11,14 @@
   color-scheme: dark;
   --page: #141413; --band: #1C1C1B; --fill: #272725; --hair: #3A3936;
   --ink: #EDEBE6; --ink2: #A3A09A; --ink3: #908D86;
-  --accent: #F0A043; --accent-quiet: #8A6234;
+  --accent: #2997FF; --accent-quiet: #1F4E80;
   --inverse-bg: #EDEBE6; --inverse-ink: #141413;
 }
 [data-theme="light"] {
   color-scheme: light;
   --page: #FFFFFF; --band: #F5F5F3; --fill: #EAEAE7; --hair: #D6D5D1;
   --ink: #1D1D1F; --ink2: #68686C; --ink3: #76767A;
-  --accent: #B85C00; --accent-quiet: #E6C29A;
+  --accent: #0071E3; --accent-quiet: #B8D6F7;
   --inverse-bg: #1D1D1F; --inverse-ink: #FFFFFF;
 }
 :root {
@@ -303,3 +303,7 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .fig-pair img, .fig-pair video { width: 100%; max-height: none; }
 .fig-pair .port { width: min(100%, 240px); }
 @media (min-width: 735px) { .fig-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .fig-pair p.cap { margin-bottom: 0; } }
+
+/* A thin accent edge on a thumbnail while the pointer is over it. */
+.row-media img, .row-media video, .gallery img { transition: box-shadow .15s ease; }
+.row-media:hover img, .row-media:hover video, .row:has(h3 a:hover) .row-media img, .row:has(h3 a:hover) .row-media video, .gallery a:hover img { box-shadow: 0 0 0 2px var(--accent); }
