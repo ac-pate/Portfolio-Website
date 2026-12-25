@@ -126,5 +126,8 @@
   {"key":"/crawlr/husky-pose.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-husky-pose.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":3},
   {"key":"/crawlr/zed-straight.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/21.png"},
   {"key":"/crawlr/zed-turn.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/22.png"},
-  {"key":"/crawlr/zed-marker-depth.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/23.webp"}
+  {"key":"/crawlr/zed-marker-depth.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/23.webp"},
+  {"key":"/crawlr/inch-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-inch-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
+  {"key":"/makeuoft/arduino-cap.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/24.png"},
+  {"key":"/makeuoft/cap-worn.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/25.png"}
 ]

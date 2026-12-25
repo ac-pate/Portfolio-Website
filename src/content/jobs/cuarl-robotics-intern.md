@@ -14,7 +14,7 @@ term: Summer 2025 to Summer 2026
 image: /images/uploads/20250806_180732-1.gif
 coverImage: /images/uploads/screenshot_2025-06-12_173712_vbkktl.png
 galleryImages: []
-thumb: /crawlr/floor-close.mp4
+thumb: /crawlr/inch-thumb.mp4
 hero: /crawlr/twin.mp4
 heroAlt: The real rover on the lab floor beside the simulated rover on sand, making the same leg motions together
 technologies:

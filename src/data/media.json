@@ -1615,5 +1615,30 @@
   "thumb": "/media/crawlr-zed-marker-depth-t.webp",
   "width": 426,
   "height": 240
+ },
+ "/crawlr/inch-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-inch-thumb.mp4",
+  "poster": "/media/crawlr-inch-thumb-p.webp",
+  "thumb": "/media/crawlr-inch-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 11,
+  "clip": "/media/crawlr-inch-thumb-c.mp4"
+ },
+ "/makeuoft/arduino-cap.png": {
+  "type": "image",
+  "src": "/media/makeuoft-arduino-cap.webp",
+  "thumb": "/media/makeuoft-arduino-cap-t.webp",
+  "width": 265,
+  "height": 573
+ },
+ "/makeuoft/cap-worn.png": {
+  "type": "image",
+  "src": "/media/makeuoft-cap-worn.webp",
+  "thumb": "/media/makeuoft-cap-worn-t.webp",
+  "width": 265,
+  "height": 573
  }
 }
