@@ -1,0 +1,30 @@
+---
+// One page per entry in src/content/extracurricular and src/content/volunteer.
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Entry from "../../components/Entry.astro";
+import LoopVideos from "../../components/LoopVideos.astro";
+import { dateRange } from "../../site";
+
+export async function getStaticPaths() {
+  const a = await getCollection("extracurricular"), b = await getCollection("volunteer");
+  return [...a, ...b].map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data as any;
+const { Content } = await render(entry);
+const facts = [
+  { label: "When", value: dateRange(d.startDate, d.endDate) },
+  { label: "Result", value: d.award ?? "" },
+  { label: "Where", value: d.location ?? d.organization ?? "" },
+  { label: "Role", value: d.role ?? "" },
+].filter((f) => f.value);
+const buttons = d.link && /^https?:/.test(d.link) ? [{ label: "Event page", href: d.link }] : [];
+---
+<Base title={d.title} description={d.description}>
+  <Entry title={d.title} lede={d.description} facts={facts} buttons={buttons} hero={d.hero || d.coverImage || d.image} heroAlt={d.heroAlt}
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All activities", href: "/activities" }}>
+    <Content />
+  </Entry>
+  <LoopVideos />
+</Base>

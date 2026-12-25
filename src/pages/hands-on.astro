@@ -1,0 +1,30 @@
+---
+// Videos of me with robots. The list lives in src/data/hands-on.json:
+//   { "key": "<media key from tools/media-extra.json>", "title": "...", "caption": "...", "chip": "Real robot", "year": "2026" }
+// The first clip is shown full width.
+import Base from "../layouts/Base.astro";
+import { clock, getMedia } from "../site";
+import clips from "../data/hands-on.json";
+
+const list = (clips as { key: string; title: string; caption?: string; chip?: string; year?: string }[])
+  .map((c) => ({ ...c, m: getMedia(c.key) })).filter((c) => c.m?.type === "video");
+---
+<Base title="Hands on" description="Videos of Achal Patel building, driving and teaching robots.">
+  <section class="wrap p-head">
+    <h1 class="t-page">Hands on</h1>
+    <p class="t-lede">Robots I have built, driven or taught.</p>
+    <div class="vgrid">
+      {list.map((c) => (
+        <figure class:list={["clip", (c.m!.width ?? 16) >= (c.m!.height ?? 9) ? "land" : "port"]}>
+          <div class="clip-media">
+            <video controls playsinline preload="none" poster={c.m!.poster} width={c.m!.width} height={c.m!.height}>
+              <source src={c.m!.src} type="video/mp4">
+            </video>
+            {c.chip && <span class="chip">{c.chip}</span>}
+          </div>
+          <figcaption><b>{c.title}</b> {c.caption} <span class="t-meta">{[c.year, clock(c.m!.duration)].filter(Boolean).join(" · ")}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+</Base>

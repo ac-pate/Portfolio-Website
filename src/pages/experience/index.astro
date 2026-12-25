@@ -1,0 +1,42 @@
+---
+// Work experience and education as one plain dated list each.
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { byNewest, dateRange } from "../../site";
+
+const jobs = (await getCollection("jobs")).sort(byNewest);
+const schools = await Promise.all((await getCollection("education")).sort(byNewest).map(async (s) => ({ ...s, Body: (await render(s)).Content })));
+---
+<Base title="Experience" description="Research, industry and teaching experience of Achal Patel.">
+  <header class="wrap p-head"><h1 class="t-page">Experience</h1></header>
+  <section class="wrap section" style="padding-top:56px">
+    <h2 class="t-sec">Work</h2>
+    <ol class="tl">
+      {jobs.map((j) => (
+        <li>
+          <p class="t-meta">{dateRange(j.data.startDate, j.data.endDate, true)}</p>
+          <div>
+            <h3><a href={`/experience/${j.id}`}>{j.data.title}</a></h3>
+            <p class="tl-org">{[j.data.company, j.data.location].filter(Boolean).join(" · ")}</p>
+            <p>{j.data.description}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <section class="wrap section">
+    <h2 class="t-sec">Education</h2>
+    <ol class="tl">
+      {schools.map((s) => (
+        <li>
+          <p class="t-meta">{dateRange(s.data.startDate, s.data.endDate, true)}</p>
+          <div>
+            <h3>{[s.data.degree, s.data.field].filter(Boolean).join(", ")}</h3>
+            <p class="tl-org">{[s.data.institution, s.data.location].filter(Boolean).join(" · ")}</p>
+            <div class="prose tl-body"><s.Body /></div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Base>

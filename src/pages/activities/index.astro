@@ -1,0 +1,42 @@
+---
+// Competitions, then leadership and teaching, as plain dated lists.
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { byNewest, dateRange } from "../../site";
+
+const comps = (await getCollection("extracurricular")).sort(byNewest);
+const vols = (await getCollection("volunteer")).sort(byNewest);
+---
+<Base title="Activities" description="Engineering competitions, club leadership and workshops by Achal Patel.">
+  <header class="wrap p-head"><h1 class="t-page">Activities</h1></header>
+  <section class="wrap section" style="padding-top:56px">
+    <h2 class="t-sec">Competitions</h2>
+    <ol class="tl">
+      {comps.map((c) => (
+        <li>
+          <p class="t-meta">{dateRange(c.data.startDate, c.data.endDate)}</p>
+          <div>
+            <h3><a href={`/activities/${c.id}`}>{c.data.title}</a></h3>
+            {(c.data.award || c.data.location) && <p class="tl-org">{[c.data.award, c.data.location].filter(Boolean).join(" · ")}</p>}
+            <p>{c.data.description}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <section class="wrap section">
+    <h2 class="t-sec">Leadership and teaching</h2>
+    <ol class="tl">
+      {vols.map((v) => (
+        <li>
+          <p class="t-meta">{dateRange(v.data.startDate, v.data.endDate)}</p>
+          <div>
+            <h3><a href={`/activities/${v.id}`}>{v.data.title}</a></h3>
+            {v.data.organization && <p class="tl-org">{v.data.organization}</p>}
+            <p>{v.data.description}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Base>

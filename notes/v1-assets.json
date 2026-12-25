@@ -1,0 +1,4477 @@
+{
+ "generated": "2026-12-25",
+ "sourceRoot": "D:/Desktop/Projects/Portfolio/portfolio_site",
+ "note": "referencedBy lists live build sources only (content/, app/, components/, lib/, tailwind/next config). match=path means the full public URL appears; match=basename means only the filename appears. roles = frontmatter key(s) or 'body'. nonBuildRefs = docs, CMS config, or temp_*.tsx leftovers that are not part of the build. caseMismatchRefs = source refers to the file with different letter case (works on Windows, 404s on Linux/Vercel).",
+ "summary": {
+  "fileCount": 229,
+  "totalBytes": 1175069511,
+  "referencedCount": 94,
+  "referencedBytes": 327479696,
+  "unreferencedCount": 135,
+  "unreferencedBytes": 847589815,
+  "byType": {
+   "placeholder": {
+    "count": 8,
+    "bytes": 828,
+    "referencedCount": 0,
+    "referencedBytes": 0
+   },
+   "image": {
+    "count": 176,
+    "bytes": 572262120,
+    "referencedCount": 82,
+    "referencedBytes": 270251425
+   },
+   "other": {
+    "count": 2,
+    "bytes": 9665,
+    "referencedCount": 0,
+    "referencedBytes": 0
+   },
+   "cad": {
+    "count": 2,
+    "bytes": 3191852,
+    "referencedCount": 0,
+    "referencedBytes": 0
+   },
+   "gif": {
+    "count": 12,
+    "bytes": 47572610,
+    "referencedCount": 5,
+    "referencedBytes": 25649066
+   },
+   "video": {
+    "count": 22,
+    "bytes": 539843083,
+    "referencedCount": 1,
+    "referencedBytes": 21231358
+   },
+   "pdf": {
+    "count": 3,
+    "bytes": 3918006,
+    "referencedCount": 2,
+    "referencedBytes": 2076500
+   },
+   "audio": {
+    "count": 4,
+    "bytes": 8271347,
+    "referencedCount": 4,
+    "referencedBytes": 8271347
+   }
+  }
+ },
+ "brokenReferences": [
+  {
+   "ref": "/docs/reference-letter-ta.pdf",
+   "in": "app/resume/ResumePage.tsx",
+   "problem": "missing"
+  },
+  {
+   "ref": "/images/uploads/IMG_7786.JPG",
+   "in": "components/sections/AboutPreview.tsx",
+   "problem": "missing"
+  }
+ ],
+ "identicalFileGroups": [
+  [
+   "public/images/hero/031058170035.jpg",
+   "public/images/uploads/031058170035.jpg"
+  ],
+  [
+   "public/images/uploads/20250812_193358-1.jpg",
+   "public/images/uploads/20250812_193358.jpg"
+  ],
+  [
+   "public/images/uploads/IMG_7778.JPG",
+   "public/images/uploads/img_7778_jbumzr.jpg"
+  ],
+  [
+   "public/images/uploads/IMG_7782.JPG",
+   "public/images/uploads/img_7782_ptlnww.jpg"
+  ],
+  [
+   "public/images/uploads/IMG_7789.JPG",
+   "public/images/uploads/img_7789_pplt7x.jpg"
+  ],
+  [
+   "public/images/uploads/img_9743-1.HEIC",
+   "public/images/uploads/img_9743.HEIC"
+  ],
+  [
+   "public/images/uploads/screenshot-2025-10-22-032938.png",
+   "public/images/uploads/screenshot_2025-10-22_032938_zak7ne.png"
+  ],
+  [
+   "public/images/uploads/trajectory_3d_combined.png",
+   "public/images/uploads/trajectory_3d_combined_he9nqs.png"
+  ]
+ ],
+ "profileHoverCycle": {
+  "component": "components/sections/AboutPreview.tsx",
+  "intervalMs": 220,
+  "order": [
+   "/images/hero/031058170035.jpg",
+   "/images/uploads/DSCF3024.JPG",
+   "/images/uploads/IMG_7786.JPG (MISSING)",
+   "/images/uploads/DSCF3078.JPG",
+   "/images/uploads/20240801_162018.jpg",
+   "/images/uploads/img_20241024_121548_698.jpg",
+   "/images/uploads/20240217_145723.jpg",
+   "/images/uploads/DSCF2999.JPG",
+   "/images/uploads/20250216_060005.jpg",
+   "/images/uploads/IMG_7778.JPG",
+   "/images/uploads/20241220_151604.jpg",
+   "/images/uploads/20241220_165236.jpg"
+  ]
+ },
+ "heroVideo": {
+  "live": "YouTube id aq0iCOYylgI (USE_YOUTUBE = true in components/sections/Hero.tsx)",
+  "localFallback": "/videos/bg_1080p.mp4"
+ },
+ "assets": [
+  {
+   "path": "public/.gitkeep",
+   "url": "/.gitkeep",
+   "bytes": 0,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/005.png",
+   "url": "/005.png",
+   "bytes": 33821386,
+   "type": "image",
+   "ext": "png",
+   "width": 7680,
+   "height": 4320,
+   "codec": "png",
+   "sha1": "256e81b5a6052403c20126f5a9cbf11940f8016a",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: film-grain texture for GrainOverlay/glitch effects; not content."
+  },
+  {
+   "path": "public/030.png",
+   "url": "/030.png",
+   "bytes": 54870718,
+   "type": "image",
+   "ext": "png",
+   "width": 10296,
+   "height": 11268,
+   "codec": "png",
+   "sha1": "80c9569fc115529c64d972948c3ca6b4cbd8e516",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: film-grain texture for GrainOverlay/glitch effects; not content."
+  },
+  {
+   "path": "public/admin/config.yml",
+   "url": "/admin/config.yml",
+   "bytes": 9170,
+   "type": "other",
+   "ext": "yml",
+   "sha1": "a73d2ee20f71be4da3dae4f273dfd608d0f1bc44",
+   "referencedBy": [],
+   "referenced": false,
+   "nonBuildRefs": [
+    "public/admin/index.html"
+   ],
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/admin/index.html",
+   "url": "/admin/index.html",
+   "bytes": 495,
+   "type": "other",
+   "ext": "html",
+   "sha1": "fa4d1989c35bf7fe4f839947a1f06e225bf2df2c",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/cads/drone_frame_chassy.mtl",
+   "url": "/cads/drone_frame_chassy.mtl",
+   "bytes": 266,
+   "type": "cad",
+   "ext": "mtl",
+   "sha1": "72de528899a848a103cfac2f4b5cb4309af1ff34",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced CAD (drone frame OBJ/MTL): do not port unless a 3D viewer or download link is wanted."
+  },
+  {
+   "path": "public/cads/drone_frame_chassy.obj",
+   "url": "/cads/drone_frame_chassy.obj",
+   "bytes": 3191586,
+   "type": "cad",
+   "ext": "obj",
+   "sha1": "30e211193df733b5dc5014c95f7c5a5e72113117",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced CAD (drone frame OBJ/MTL): do not port unless a 3D viewer or download link is wanted."
+  },
+  {
+   "path": "public/favicon.png",
+   "url": "/favicon.png",
+   "bytes": 279741,
+   "type": "image",
+   "ext": "png",
+   "width": 500,
+   "height": 500,
+   "codec": "png",
+   "sha1": "05174121416fd74376ed7fe06fdee131712dfa5e",
+   "referencedBy": [
+    {
+     "file": "app/layout.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "KEEP as favicon source: export 32x32 .ico/.png, 180x180 apple-touch, 512x512; current 500x500 PNG is 280 KB."
+  },
+  {
+   "path": "public/gifs/.gitkeep",
+   "url": "/gifs/.gitkeep",
+   "bytes": 143,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "1b0e9093a19c9e2843c3bfa91e31304e7b143878",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/images/about/career_path.png",
+   "url": "/images/about/career_path.png",
+   "bytes": 115221,
+   "type": "image",
+   "ext": "png",
+   "width": 1905,
+   "height": 298,
+   "codec": "png",
+   "sha1": "2082dfa84470bf1f14fcc8448f49077adb995d62",
+   "referencedBy": [
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/education/.gitkeep",
+   "url": "/images/education/.gitkeep",
+   "bytes": 114,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "1f36a1fde906f93deb2c1e44555df245ffe74c7c",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/images/hero/.gitkeep",
+   "url": "/images/hero/.gitkeep",
+   "bytes": 123,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "74de990560fe74c4b75aa7edc305e8c2b844f4a4",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/images/hero/031058170035.jpg",
+   "url": "/images/hero/031058170035.jpg",
+   "bytes": 1276264,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2075,
+   "height": 2075,
+   "codec": "mjpeg",
+   "sha1": "9852649a3425747447376066e5f36aa06e33861c",
+   "referencedBy": [
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "identicalTo": [
+    "public/images/uploads/031058170035.jpg"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover."
+  },
+  {
+   "path": "public/images/jobs/.gitkeep",
+   "url": "/images/jobs/.gitkeep",
+   "bytes": 155,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "bd2b77e8061aadd4366c71606e5a4159ab662dd1",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/images/projects/.gitkeep",
+   "url": "/images/projects/.gitkeep",
+   "bytes": 124,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "b1d5c72ab94ecc281bf69a9d3e6504d874df4e11",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/images/uploads/031058170035.jpg",
+   "url": "/images/uploads/031058170035.jpg",
+   "bytes": 1276264,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2075,
+   "height": 2075,
+   "codec": "mjpeg",
+   "sha1": "9852649a3425747447376066e5f36aa06e33861c",
+   "referencedBy": [],
+   "referenced": false,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "identicalTo": [
+    "public/images/hero/031058170035.jpg"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240217_145723.jpg",
+   "url": "/images/uploads/20240217_145723.jpg",
+   "bytes": 3224996,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "b03a9b573ec51325801622e6dec7f6dc0d3500d9",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/makeuoft-2024.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover. Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240218_113753.jpg",
+   "url": "/images/uploads/20240218_113753.jpg",
+   "bytes": 4423769,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "41a91f9cfdd5460d89c0c4711a61d2ea6f5a10d3",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/makeuoft-2024.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240218_145831.jpg",
+   "url": "/images/uploads/20240218_145831.jpg",
+   "bytes": 3031818,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "40cacbcd3d65dd0e298ddfb61c3027a1823b183f",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/makeuoft-2024.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240317-p1933062_ixqcv4.jpg",
+   "url": "/images/uploads/20240317-p1933062_ixqcv4.jpg",
+   "bytes": 6363834,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3905,
+   "height": 3124,
+   "codec": "mjpeg",
+   "sha1": "d7d54ab05cf2ed9f5454fe8c6710a82ce62e3a52",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240317-p1933148.jpg",
+   "url": "/images/uploads/20240317-p1933148.jpg",
+   "bytes": 12260236,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4440,
+   "height": 3552,
+   "codec": "mjpeg",
+   "sha1": "3af740bad0cae8ebbef6740f8bdbdc1e8712b552",
+   "referencedBy": [
+    {
+     "file": "content/projects/black-copy-robowars-2024.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240325_191222.jpg",
+   "url": "/images/uploads/20240325_191222.jpg",
+   "bytes": 4712246,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "dd83d68f849c4bdc464749264f0ff085bf6e582d",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/autonomous-hovercraft.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240402_195805.jpg",
+   "url": "/images/uploads/20240402_195805.jpg",
+   "bytes": 3205546,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "975bc4a8b4633443e966c7046ccbac5948d88517",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240412_185048.jpg",
+   "url": "/images/uploads/20240412_185048.jpg",
+   "bytes": 5012208,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "3158d91b35bc3bb000d5a59e2fcce5fdd130b29a",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240724_185829.jpg",
+   "url": "/images/uploads/20240724_185829.jpg",
+   "bytes": 1825748,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "d5265d42607cffb5b1ff14a9148e30ce49d80101",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240801_161751.jpg",
+   "url": "/images/uploads/20240801_161751.jpg",
+   "bytes": 2768419,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3968,
+   "height": 2232,
+   "codec": "mjpeg",
+   "sha1": "60284e91f31d670f0c7b0a322a806b4c36eaf809",
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240801_162018.jpg",
+   "url": "/images/uploads/20240801_162018.jpg",
+   "bytes": 3947731,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "34d18f25d7e96e36af16ecd834947b8d8d750237",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover. Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240824_094925.jpg",
+   "url": "/images/uploads/20240824_094925.jpg",
+   "bytes": 3378705,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "c3a7823d7b0f413c1357d681bbc4e8ccb712cbed",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240829_111743.jpg",
+   "url": "/images/uploads/20240829_111743.jpg",
+   "bytes": 2636492,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "e50b13406c83a3125db62f976d3b523b5de04ba4",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240922_065409.jpg",
+   "url": "/images/uploads/20240922_065409.jpg",
+   "bytes": 3260534,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "1fee8314f4fad1e5882df75a67eeb60bd969cbab",
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240922_065554.jpg",
+   "url": "/images/uploads/20240922_065554.jpg",
+   "bytes": 3411593,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3968,
+   "height": 2232,
+   "codec": "mjpeg",
+   "sha1": "d11e53357ae8542c3be02a879d820952b6f4abcb",
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20240923_141424.jpg",
+   "url": "/images/uploads/20240923_141424.jpg",
+   "bytes": 2163317,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "b512d8adad5785091378cbac2a7688234ccc6beb",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20240925_143542.jpg",
+   "url": "/images/uploads/20240925_143542.jpg",
+   "bytes": 3525537,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "d54bf425b69e20f15fd6b30c5291a1899d6c8140",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20241001_221609.jpg",
+   "url": "/images/uploads/20241001_221609.jpg",
+   "bytes": 2693771,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "b10fcafcc6743b07e2205c1a07fbf44a53689fdb",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241004_100549.jpg",
+   "url": "/images/uploads/20241004_100549.jpg",
+   "bytes": 3667000,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "80551103ec71fb4963a0ae9888108d193cfbd7b4",
+   "referencedBy": [
+    {
+     "file": "content/jobs/microchip-validation-intern.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241008_211106.jpg",
+   "url": "/images/uploads/20241008_211106.jpg",
+   "bytes": 2767161,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "9be69d6cfdd39ffd441b00d76edd128530ae132c",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20241008_211248.jpg",
+   "url": "/images/uploads/20241008_211248.jpg",
+   "bytes": 3080084,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "d210f49c557b380cfef5bd20e33b1c5c36b6d1a1",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/volunteer/intro-to-3d-modeling-and-3d-printing-and-fusion.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241023_215846.jpg",
+   "url": "/images/uploads/20241023_215846.jpg",
+   "bytes": 3765616,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "f2769db44e26b63305e06aa8692870078013cb99",
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241026_093140.jpg",
+   "url": "/images/uploads/20241026_093140.jpg",
+   "bytes": 4209183,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "1a74f04802571f59c5b16637d5bcfda172272b9f",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20241026_171937.jpg",
+   "url": "/images/uploads/20241026_171937.jpg",
+   "bytes": 2713386,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "61641159182483191cc8a8bc360bc575a23d9384",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/englympic.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241030_163001.jpg",
+   "url": "/images/uploads/20241030_163001.jpg",
+   "bytes": 2837234,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "431b3780e1f0222d1d35951be0c7e86e30c7be7c",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20241102_140321.jpg",
+   "url": "/images/uploads/20241102_140321.jpg",
+   "bytes": 2457314,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3968,
+   "height": 2232,
+   "codec": "mjpeg",
+   "sha1": "e340807c34255ecc83be57512e8d0f88045714bc",
+   "referencedBy": [
+    {
+     "file": "content/projects/iot-automation.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    },
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241116_234951.jpg",
+   "url": "/images/uploads/20241116_234951.jpg",
+   "bytes": 1935170,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "951a8e94e7b6e7f31fcddcdb0393763f16566f93",
+   "referencedBy": [
+    {
+     "file": "content/projects/iot-automation.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241123_205531.jpg",
+   "url": "/images/uploads/20241123_205531.jpg",
+   "bytes": 1378516,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "056506f07f4d2d27078f9ddf54cedbfca29a3e77",
+   "exifOrientation": 3,
+   "referencedBy": [
+    {
+     "file": "content/projects/iot-automation.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241213_074714.jpg",
+   "url": "/images/uploads/20241213_074714.jpg",
+   "bytes": 1383909,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "755a0141674d484d3e2bc2260a74460b7e844dce",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/jobs/microchip-validation-intern.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241216_050300.jpg",
+   "url": "/images/uploads/20241216_050300.jpg",
+   "bytes": 2893310,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "7fdc4f5a1ef1dbee748f17a141efbf88a937d507",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20241220_151604.jpg",
+   "url": "/images/uploads/20241220_151604.jpg",
+   "bytes": 2729146,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "1615cadcf85aa023bcc5856614a29b34ccf758a4",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/jobs/microchip-validation-intern.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover. Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241220_165225.jpg",
+   "url": "/images/uploads/20241220_165225.jpg",
+   "bytes": 2291743,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "64910289cb9087ff85032b72a9e62b0cef767bed",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/jobs/microchip-validation-intern.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20241220_165236.jpg",
+   "url": "/images/uploads/20241220_165236.jpg",
+   "bytes": 2523682,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "e6bf834b2481f80afc8f36e1653faadc517cc32b",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover."
+  },
+  {
+   "path": "public/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-243.jpg",
+   "url": "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-243.jpg",
+   "bytes": 2136579,
+   "type": "image",
+   "ext": "jpg",
+   "width": 8012,
+   "height": 5341,
+   "codec": "mjpeg",
+   "sha1": "974cb2b72842d3a6e01781b154e9a280f115c25e",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/quebec-engineering-competition-qec.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg",
+   "url": "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg",
+   "bytes": 1615315,
+   "type": "image",
+   "ext": "jpg",
+   "width": 8044,
+   "height": 5363,
+   "codec": "mjpeg",
+   "sha1": "813851c5fa3d06eb6d68fd957c6c6aecb72e643e",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/quebec-engineering-competition-qec.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-28.jpg",
+   "url": "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-28.jpg",
+   "bytes": 1700125,
+   "type": "image",
+   "ext": "jpg",
+   "width": 7787,
+   "height": 5191,
+   "codec": "mjpeg",
+   "sha1": "d42dd233054a49b370dce12ad0f6ff0c426178d6",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg",
+   "url": "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg",
+   "bytes": 2010331,
+   "type": "image",
+   "ext": "jpg",
+   "width": 7640,
+   "height": 5093,
+   "codec": "mjpeg",
+   "sha1": "4c80864c78875d626bd985e7d662fddb52757220",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/quebec-engineering-competition-qec.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250118_182754.jpg",
+   "url": "/images/uploads/20250118_182754.jpg",
+   "bytes": 2124326,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3216,
+   "height": 1808,
+   "codec": "mjpeg",
+   "sha1": "73980068b3a5edcd10c7d4e259197f290d778f56",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/quebec-engineering-competition-qec.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250120_011929.jpg",
+   "url": "/images/uploads/20250120_011929.jpg",
+   "bytes": 2289504,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "b9880d3c082cb20335a3592f1945934edfc9fa38",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250121_211857.jpg",
+   "url": "/images/uploads/20250121_211857.jpg",
+   "bytes": 2659389,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "aa6b0636f6e7ddbfba0efdd4863b5e4eed86eb86",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250131_231039.jpg",
+   "url": "/images/uploads/20250131_231039.jpg",
+   "bytes": 1364663,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "f7371c3426bd616aa88516c4a3d17a6a8b44dfdc",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250201_122208.jpg",
+   "url": "/images/uploads/20250201_122208.jpg",
+   "bytes": 3585194,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "dea7d94c9468ebbac9dee21fe73d3b51a53a43ab",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250201_122258.jpg",
+   "url": "/images/uploads/20250201_122258.jpg",
+   "bytes": 3576901,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "7b97e6649e2cb91e0820a435c8941beb188894a8",
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250208_160912.jpg",
+   "url": "/images/uploads/20250208_160912.jpg",
+   "bytes": 2720198,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "d4a0f650e0982a242787dafeb74a804cc52a604c",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250208_160918.jpg",
+   "url": "/images/uploads/20250208_160918.jpg",
+   "bytes": 2261560,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "98b5bb8b8b96edad7315f2dcffb9a857d5de8398",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250215_134147.jpg",
+   "url": "/images/uploads/20250215_134147.jpg",
+   "bytes": 2575750,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "151dc8080c0202b645c460c6af26139bf0aa7677",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250215_140430.jpg",
+   "url": "/images/uploads/20250215_140430.jpg",
+   "bytes": 710154,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1905,
+   "height": 2540,
+   "codec": "mjpeg",
+   "sha1": "86764153ebe9b51850252e7886a74893d7712f14",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250216_055707.jpg",
+   "url": "/images/uploads/20250216_055707.jpg",
+   "bytes": 5696585,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "9ddc377669236a31a762a77a0f68619e2abe7ae5",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250216_060005.jpg",
+   "url": "/images/uploads/20250216_060005.jpg",
+   "bytes": 6758760,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "9323f899e75ecc6527db8b054b434770f26b63b3",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/makeuoft-2025.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover. Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250216_125707.jpg",
+   "url": "/images/uploads/20250216_125707.jpg",
+   "bytes": 1819106,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "bd53198d2aad221b31ed0e86d0841269fd01473f",
+   "exifOrientation": 3,
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/makeuoft-2025.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250308_161451.jpg",
+   "url": "/images/uploads/20250308_161451.jpg",
+   "bytes": 2664084,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "470975d22cc8c9b79cc8076d3286ff1abe3f21db",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250314_102355.jpg",
+   "url": "/images/uploads/20250314_102355.jpg",
+   "bytes": 3920241,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "24297c2742244dd06dba4d9cbe7b6415537f7bad",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250402_234759.jpg",
+   "url": "/images/uploads/20250402_234759.jpg",
+   "bytes": 1525629,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "a2fdccce1146c8b4f235f4e7e2864334c918512d",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/ble-rfid-scanner-and-competition-management-app.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250502_222017.jpg",
+   "url": "/images/uploads/20250502_222017.jpg",
+   "bytes": 1390331,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "6dcf387dbdc26cf535269db0787bc02161e2c7e1",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250502_222128.jpg",
+   "url": "/images/uploads/20250502_222128.jpg",
+   "bytes": 1817050,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "cd129f3653e86fed6f9caf69f2615a31e7f2fbdc",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_005815.jpg",
+   "url": "/images/uploads/20250517_005815.jpg",
+   "bytes": 4031884,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "56d3d862c8dd6d882241b750c60a8dd4904d4008",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_010628.jpg",
+   "url": "/images/uploads/20250517_010628.jpg",
+   "bytes": 4058507,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "05bec2f4a52f95e4bae5922842c58f957c647fb9",
+   "referencedBy": [
+    {
+     "file": "content/projects/definitely-overkill-robowars-2025.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250517_081003.jpg",
+   "url": "/images/uploads/20250517_081003.jpg",
+   "bytes": 3722635,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "92399dbe9f7045e906aa0706738c128811bd74d3",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_085831.jpg",
+   "url": "/images/uploads/20250517_085831.jpg",
+   "bytes": 4220019,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "8db54d58ff76c960733ebe4309b3be730348a9dc",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_105750.jpg",
+   "url": "/images/uploads/20250517_105750.jpg",
+   "bytes": 4215610,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "33fd791bd2ea08f85327527a79bd54685a759fe6",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/robowars-2025.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250517_105812.jpg",
+   "url": "/images/uploads/20250517_105812.jpg",
+   "bytes": 3596813,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "44d0604aa355c2fb784fb1488cc78bbd9aa62926",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_105818.jpg",
+   "url": "/images/uploads/20250517_105818.jpg",
+   "bytes": 1597988,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "7f9d6841c103cdedfccef284ade00a9a85c2b024",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_152341.jpg",
+   "url": "/images/uploads/20250517_152341.jpg",
+   "bytes": 1919112,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 1868,
+   "codec": "mjpeg",
+   "sha1": "d32da1b179e6c7c9be10a808572fb5b602dbcd6e",
+   "exifOrientation": 6,
+   "displayWidth": 1868,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250517_152345.jpg",
+   "url": "/images/uploads/20250517_152345.jpg",
+   "bytes": 1048122,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 1868,
+   "codec": "mjpeg",
+   "sha1": "78b60c30052b15631be3f07d28fe641c0107b31e",
+   "exifOrientation": 6,
+   "displayWidth": 1868,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250602_175129.jpg",
+   "url": "/images/uploads/20250602_175129.jpg",
+   "bytes": 4634681,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "bb5eb9e7586d9a78fe9ee88c5c9ee4e8b2eb1e3f",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250604_000350.jpg",
+   "url": "/images/uploads/20250604_000350.jpg",
+   "bytes": 2084752,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "f79d2bf7d13cc9e97fa79bc4fc7d72b3595356e5",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/lerobot-intro-to-imitation-learning.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250806_180732-1.gif",
+   "url": "/images/uploads/20250806_180732-1.gif",
+   "bytes": 4120912,
+   "type": "gif",
+   "ext": "gif",
+   "width": 654,
+   "height": 368,
+   "codec": "gif",
+   "durationSec": 5.28,
+   "bitrateKbps": 6244,
+   "fps": 8.33,
+   "frames": 44,
+   "sha1": "bb76e2b6e5dfea45db7b205d20ae92f326b8a266",
+   "referencedBy": [
+    {
+     "file": "content/jobs/cuarl-robotics-intern.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Replace GIF with muted looping MP4 (H.264, CRF 28, max 640 px wide, <video autoplay muted loop playsinline>) plus WebP poster of first frame; expect 5-10x smaller."
+  },
+  {
+   "path": "public/images/uploads/20250806_181029-1.gif",
+   "url": "/images/uploads/20250806_181029-1.gif",
+   "bytes": 2775020,
+   "type": "gif",
+   "ext": "gif",
+   "width": 654,
+   "height": 368,
+   "codec": "gif",
+   "durationSec": 2.7,
+   "bitrateKbps": 8222,
+   "fps": 16.67,
+   "frames": 45,
+   "sha1": "aa2b61c3ceb82cecb8acbcd23108119e17952e28",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/20250812_193358-1.jpg",
+   "url": "/images/uploads/20250812_193358-1.jpg",
+   "bytes": 4071058,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "00a1199fbdec31952718e584295769411c9892f4",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/20250812_193358.jpg"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250812_193358.jpg",
+   "url": "/images/uploads/20250812_193358.jpg",
+   "bytes": 4071058,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "00a1199fbdec31952718e584295769411c9892f4",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/20250812_193358-1.jpg"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250812_225530.jpg",
+   "url": "/images/uploads/20250812_225530.jpg",
+   "bytes": 1525645,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2252,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "0d6e9c40f3463c76dc9b30bfa1f629c526b64a0c",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250822_045702.jpg",
+   "url": "/images/uploads/20250822_045702.jpg",
+   "bytes": 3303827,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 2252,
+   "codec": "mjpeg",
+   "sha1": "06412c0c5e647727c53aec27623c32fc26b5c922",
+   "exifOrientation": 6,
+   "displayWidth": 2252,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250827_191149.jpg",
+   "url": "/images/uploads/20250827_191149.jpg",
+   "bytes": 2450930,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "87bcab8e01853f912fefedfc24f9f26d6fbc939b",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [
+    {
+     "file": "content/projects/numic-robotics.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/20250827_202933.jpg",
+   "url": "/images/uploads/20250827_202933.jpg",
+   "bytes": 4034343,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "099debc1fa8e598f48640f1a45033e4fc8b94a15",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/20250827_224916-1.gif",
+   "url": "/images/uploads/20250827_224916-1.gif",
+   "bytes": 6649214,
+   "type": "gif",
+   "ext": "gif",
+   "width": 368,
+   "height": 654,
+   "codec": "gif",
+   "durationSec": 5.4,
+   "bitrateKbps": 9851,
+   "fps": 8.33,
+   "frames": 45,
+   "sha1": "ee703de494928f8979302fa0198a241d94944bcb",
+   "referencedBy": [
+    {
+     "file": "content/projects/numic-robotics.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Replace GIF with muted looping MP4 (H.264, CRF 28, max 640 px wide, <video autoplay muted loop playsinline>) plus WebP poster of first frame; expect 5-10x smaller."
+  },
+  {
+   "path": "public/images/uploads/20250918_192157.jpg",
+   "url": "/images/uploads/20250918_192157.jpg",
+   "bytes": 3493145,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4000,
+   "height": 3000,
+   "codec": "mjpeg",
+   "sha1": "5ea5a2118ef9320aad66802caebf17d485159e25",
+   "exifOrientation": 6,
+   "displayWidth": 3000,
+   "displayHeight": 4000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/219715274.jpeg",
+   "url": "/images/uploads/219715274.jpeg",
+   "bytes": 5975,
+   "type": "image",
+   "ext": "jpeg",
+   "width": 200,
+   "height": 200,
+   "codec": "mjpeg",
+   "sha1": "cf12c6ae7f7e31558b15f7e45c780f9551015e2b",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/animation_ins_vs_kalman_a2qvr9.gif",
+   "url": "/images/uploads/animation_ins_vs_kalman_a2qvr9.gif",
+   "bytes": 8907440,
+   "type": "gif",
+   "ext": "gif",
+   "width": 3600,
+   "height": 1050,
+   "codec": "gif",
+   "durationSec": 21.75,
+   "bitrateKbps": 3276,
+   "fps": 20.0,
+   "frames": 435,
+   "sha1": "e826a02badcc4a9b1fe7c0fc44566c671da597f3",
+   "referencedBy": [
+    {
+     "file": "content/projects/ekf-sensor-fusion.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Replace GIF with muted looping MP4 (H.264, CRF 28, max 640 px wide, <video autoplay muted loop playsinline>) plus WebP poster of first frame; expect 5-10x smaller."
+  },
+  {
+   "path": "public/images/uploads/animation_pipeline_inspection.gif",
+   "url": "/images/uploads/animation_pipeline_inspection.gif",
+   "bytes": 139553,
+   "type": "gif",
+   "ext": "gif",
+   "width": 710,
+   "height": 947,
+   "codec": "gif",
+   "durationSec": 0.1,
+   "bitrateKbps": 11164,
+   "fps": 10.0,
+   "frames": 1,
+   "sha1": "26dab1f558d626ca61da187ffa80891f42f2d5c1",
+   "referencedBy": [
+    {
+     "file": "content/projects/ekf-sensor-fusion.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Replace GIF with muted looping MP4 (H.264, CRF 28, max 640 px wide, <video autoplay muted loop playsinline>) plus WebP poster of first frame; expect 5-10x smaller."
+  },
+  {
+   "path": "public/images/uploads/animation_pipeline_inspection_copy.gif",
+   "url": "/images/uploads/animation_pipeline_inspection_copy.gif",
+   "bytes": 14367586,
+   "type": "gif",
+   "ext": "gif",
+   "width": 1400,
+   "height": 1000,
+   "codec": "gif",
+   "durationSec": 35.75,
+   "bitrateKbps": 3215,
+   "fps": 16.67,
+   "frames": 515,
+   "sha1": "710f66076bb3ac049a432319f26f14aa855fb85d",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/batch_size_sweep_-fp16-_analysis.png",
+   "url": "/images/uploads/batch_size_sweep_-fp16-_analysis.png",
+   "bytes": 126769,
+   "type": "image",
+   "ext": "png",
+   "width": 2086,
+   "height": 742,
+   "codec": "png",
+   "sha1": "5f7c4de6b27ca688e0ce67bdddd2d994e22f6c17",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/concordia.png",
+   "url": "/images/uploads/concordia.png",
+   "bytes": 2642,
+   "type": "image",
+   "ext": "png",
+   "width": 225,
+   "height": 225,
+   "codec": "png",
+   "sha1": "aced051299291816b658d18b1c032a5f61ced876",
+   "referencedBy": [
+    {
+     "file": "content/education/concordia-beng.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/contact_map_comparison.png",
+   "url": "/images/uploads/contact_map_comparison.png",
+   "bytes": 223171,
+   "type": "image",
+   "ext": "png",
+   "width": 4661,
+   "height": 2925,
+   "codec": "png",
+   "sha1": "5db7cded103ce2468befcf718f1d62d8f33f4ad0",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/copy-of-img_5391.JPG",
+   "url": "/images/uploads/copy-of-img_5391.JPG",
+   "bytes": 6016570,
+   "type": "image",
+   "ext": "jpg",
+   "width": 5184,
+   "height": 3456,
+   "codec": "mjpeg",
+   "sha1": "4e3b6890ab7fa2e68dd6c3e19362a2d0943438c6",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/canadian-engineering-competition-cec.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/copy-of-war_3735.jpg",
+   "url": "/images/uploads/copy-of-war_3735.jpg",
+   "bytes": 1794685,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "9d8afac07798841edc7b89e366d43b86351e61a6",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/canadian-engineering-competition-cec.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/copy-of-war_3736.jpg",
+   "url": "/images/uploads/copy-of-war_3736.jpg",
+   "bytes": 1975450,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "959229bbf5d24225a7cd04794102d2c978c400f1",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/copy-of-war_3959.JPG",
+   "url": "/images/uploads/copy-of-war_3959.JPG",
+   "bytes": 2234369,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "74daad0ecf8222dd3aa92dea919dd865f42594d0",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/copy-of-war_4786.JPG",
+   "url": "/images/uploads/copy-of-war_4786.JPG",
+   "bytes": 1738282,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "db862fad1f7525f22d666a79f12c1d22be9d62a1",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/canadian-engineering-competition-cec.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/dapimage.png",
+   "url": "/images/uploads/dapimage.png",
+   "bytes": 2557761,
+   "type": "image",
+   "ext": "png",
+   "width": 1917,
+   "height": 1075,
+   "codec": "png",
+   "sha1": "e2401d56fed2e05e13efdb021e5e5445149a1900",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/deepresunetse_architecture.png",
+   "url": "/images/uploads/deepresunetse_architecture.png",
+   "bytes": 725412,
+   "type": "image",
+   "ext": "png",
+   "width": 7031,
+   "height": 2366,
+   "codec": "png",
+   "sha1": "94a943d664416b63373607e7f5eb83fb8200c950",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/dsc_0750.JPG",
+   "url": "/images/uploads/dsc_0750.JPG",
+   "bytes": 461145,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4096,
+   "height": 2730,
+   "codec": "mjpeg",
+   "sha1": "2166bf8747785c42be11c34ee4fbff1cfad7cd83",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/DSCF2999.JPG",
+   "url": "/images/uploads/DSCF2999.JPG",
+   "bytes": 11051532,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "2c00c926ea5fa11df99c7ebaa1a7575fd78dcbda",
+   "exifOrientation": 8,
+   "displayWidth": 4000,
+   "displayHeight": 6000,
+   "referencedBy": [
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover."
+  },
+  {
+   "path": "public/images/uploads/DSCF3024.JPG",
+   "url": "/images/uploads/DSCF3024.JPG",
+   "bytes": 13292719,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "e4f0293323f782196b701c649ab6b0317162f896",
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover. Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/DSCF3078.JPG",
+   "url": "/images/uploads/DSCF3078.JPG",
+   "bytes": 12382794,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "04aad6d227443c0bd8afba3dabe4c430e8dbf2ab",
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover. Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/fb_img_1739376457009.jpg",
+   "url": "/images/uploads/fb_img_1739376457009.jpg",
+   "bytes": 45719,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1080,
+   "height": 719,
+   "codec": "mjpeg",
+   "sha1": "24033f1dbf964d80deb0c90a418e3ef02fb02a78",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/fb_img_1739377286918.jpg",
+   "url": "/images/uploads/fb_img_1739377286918.jpg",
+   "bytes": 40634,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1080,
+   "height": 719,
+   "codec": "mjpeg",
+   "sha1": "49d6f6a7214f8281ab7559344016cab65d6609f6",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/quebec-engineering-competition-qec.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/fb_img_1739377378023.jpg",
+   "url": "/images/uploads/fb_img_1739377378023.jpg",
+   "bytes": 81760,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1080,
+   "height": 1623,
+   "codec": "mjpeg",
+   "sha1": "6a37c869e279da8468ec710d0d692b4ca94faec5",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/quebec-engineering-competition-qec.mdx",
+     "match": "path",
+     "roles": [
+      "body"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/hybridrna_architecture.png",
+   "url": "/images/uploads/hybridrna_architecture.png",
+   "bytes": 926819,
+   "type": "image",
+   "ext": "png",
+   "width": 7031,
+   "height": 2920,
+   "codec": "png",
+   "sha1": "f7bb10043200a27a33312d7c9fe26ec39b2a072c",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/image-8.png",
+   "url": "/images/uploads/image-8.png",
+   "bytes": 338072,
+   "type": "image",
+   "ext": "png",
+   "width": 624,
+   "height": 347,
+   "codec": "png",
+   "sha1": "557bb570a68278015bb4bb0ecb3337350a52a1f1",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/image_iot.jpg",
+   "url": "/images/uploads/image_iot.jpg",
+   "bytes": 895666,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3000,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "3c4e341288ecd6478fb5188cb4c687d4722e75d2",
+   "referencedBy": [
+    {
+     "file": "content/projects/iot-automation.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/img-20240828-wa0026.jpg",
+   "url": "/images/uploads/img-20240828-wa0026.jpg",
+   "bytes": 256579,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1152,
+   "height": 2048,
+   "codec": "mjpeg",
+   "sha1": "fc05669407986e2167194e4cd151e9a4bb8708ca",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_0668.JPG",
+   "url": "/images/uploads/img_0668.JPG",
+   "bytes": 3117994,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3984,
+   "height": 2656,
+   "codec": "mjpeg",
+   "sha1": "29dad4fc303b6ef27f9ab23043cdc0df2c81c9a2",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_0684.JPG",
+   "url": "/images/uploads/img_0684.JPG",
+   "bytes": 1496949,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3984,
+   "height": 2656,
+   "codec": "mjpeg",
+   "sha1": "638b0ac6c5fd853a06ec54d003721e65ba5ff4a3",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_20241024_121548_651.jpg",
+   "url": "/images/uploads/img_20241024_121548_651.jpg",
+   "bytes": 663342,
+   "type": "image",
+   "ext": "jpg",
+   "width": 512,
+   "height": 512,
+   "codec": "hevc",
+   "sha1": "ac869ea3c67cb5a1f8af696c9f2300d40ae441fc",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_20241024_121548_698.jpg",
+   "url": "/images/uploads/img_20241024_121548_698.jpg",
+   "bytes": 528653,
+   "type": "image",
+   "ext": "jpg",
+   "width": 512,
+   "height": 512,
+   "codec": "hevc",
+   "sha1": "88e4b9ad31a42a3e17e92e421147573949ce7ddd",
+   "referencedBy": [
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover."
+  },
+  {
+   "path": "public/images/uploads/img_20250318_001622_482.webp",
+   "url": "/images/uploads/img_20250318_001622_482.webp",
+   "bytes": 554052,
+   "type": "image",
+   "ext": "webp",
+   "width": 1080,
+   "height": 1920,
+   "codec": "webp",
+   "sha1": "bff8ba120f418d5d5dcee383786927953c67d00f",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/canadian-engineering-competition-cec.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/img_5011.mov",
+   "url": "/images/uploads/img_5011.mov",
+   "bytes": 1167466,
+   "type": "video",
+   "ext": "mov",
+   "width": 480,
+   "height": 852,
+   "codec": "h264",
+   "durationSec": 3.23,
+   "bitrateKbps": 2889,
+   "fps": 30.0,
+   "frames": 97,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "c83b668905b55f9cfc360b2fbde471c234c6b6cb",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/images/uploads/img_5381.JPG",
+   "url": "/images/uploads/img_5381.JPG",
+   "bytes": 218033,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1620,
+   "height": 1080,
+   "codec": "mjpeg",
+   "sha1": "4366186250b5502936542430264cd63052cacfd6",
+   "exifOrientation": 8,
+   "displayWidth": 1080,
+   "displayHeight": 1620,
+   "referencedBy": [
+    {
+     "file": "content/volunteer/wieee-intro-to-robotics.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/img_5384.JPG",
+   "url": "/images/uploads/img_5384.JPG",
+   "bytes": 218594,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1620,
+   "height": 1080,
+   "codec": "mjpeg",
+   "sha1": "6fdb60a8d1c84402251394363a755ed20f724bad",
+   "exifOrientation": 8,
+   "displayWidth": 1080,
+   "displayHeight": 1620,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_5397.JPG",
+   "url": "/images/uploads/img_5397.JPG",
+   "bytes": 214628,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1620,
+   "height": 1080,
+   "codec": "mjpeg",
+   "sha1": "92f9f898b22d664df88520a89616b7e856d4d22f",
+   "exifOrientation": 8,
+   "displayWidth": 1080,
+   "displayHeight": 1620,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_5398.JPG",
+   "url": "/images/uploads/img_5398.JPG",
+   "bytes": 181100,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1620,
+   "height": 1080,
+   "codec": "mjpeg",
+   "sha1": "8b29cd06492c8778e99894d823f56f0bd7ef74dc",
+   "exifOrientation": 8,
+   "displayWidth": 1080,
+   "displayHeight": 1620,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_6828.JPG",
+   "url": "/images/uploads/img_6828.JPG",
+   "bytes": 961172,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4096,
+   "height": 2730,
+   "codec": "mjpeg",
+   "sha1": "98d265b1545463b347b2befb1ab1b1a4c8466ca3",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_6946.JPG",
+   "url": "/images/uploads/img_6946.JPG",
+   "bytes": 1039523,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4096,
+   "height": 2730,
+   "codec": "mjpeg",
+   "sha1": "d86313196bf895272bca52674025c6fb502037ef",
+   "referencedBy": [
+    {
+     "file": "content/volunteer/ieee-vp-projects.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/img_7004.JPG",
+   "url": "/images/uploads/img_7004.JPG",
+   "bytes": 656568,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4096,
+   "height": 2730,
+   "codec": "mjpeg",
+   "sha1": "a02acbb96e2dd119343522a17d01125090b1c505",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7005.JPG",
+   "url": "/images/uploads/img_7005.JPG",
+   "bytes": 622824,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4096,
+   "height": 2730,
+   "codec": "mjpeg",
+   "sha1": "30225ae538ffa2e735d91b0af978e0e07bbb490d",
+   "referencedBy": [
+    {
+     "file": "content/volunteer/intro-to-microcontrollers-workshop.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/IMG_7778.JPG",
+   "url": "/images/uploads/IMG_7778.JPG",
+   "bytes": 7885409,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "bf591f3b1061efa33995d07f56b5e82b043a4bec",
+   "referencedBy": [
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "identicalTo": [
+    "public/images/uploads/img_7778_jbumzr.jpg"
+   ],
+   "recommended": "Profile hover-cycle frame: square centre crop, 480x480 (and 960x960 @2x) WebP q80, ~30-60 KB each; preload all frames on first hover."
+  },
+  {
+   "path": "public/images/uploads/img_7778_jbumzr.jpg",
+   "url": "/images/uploads/img_7778_jbumzr.jpg",
+   "bytes": 7885409,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "bf591f3b1061efa33995d07f56b5e82b043a4bec",
+   "referencedBy": [
+    {
+     "file": "content/jobs/concordia-ta.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "identicalTo": [
+    "public/images/uploads/IMG_7778.JPG"
+   ],
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/IMG_7782.JPG",
+   "url": "/images/uploads/IMG_7782.JPG",
+   "bytes": 8828653,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "85ae61661071645e80797ddf4f9bd9fe7c508386",
+   "referencedBy": [],
+   "referenced": false,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "identicalTo": [
+    "public/images/uploads/img_7782_ptlnww.jpg"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7782_ptlnww.jpg",
+   "url": "/images/uploads/img_7782_ptlnww.jpg",
+   "bytes": 8828653,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "85ae61661071645e80797ddf4f9bd9fe7c508386",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/IMG_7782.JPG"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/IMG_7789.JPG",
+   "url": "/images/uploads/IMG_7789.JPG",
+   "bytes": 7207937,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "5adeb8b719c80b2f5cc0b316cd1736f2da7d69e3",
+   "referencedBy": [
+    {
+     "file": "content/jobs/concordia-ta.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "identicalTo": [
+    "public/images/uploads/img_7789_pplt7x.jpg"
+   ],
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/img_7789_pplt7x.jpg",
+   "url": "/images/uploads/img_7789_pplt7x.jpg",
+   "bytes": 7207937,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "5adeb8b719c80b2f5cc0b316cd1736f2da7d69e3",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/IMG_7789.JPG"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7813_gwxixp.jpg",
+   "url": "/images/uploads/img_7813_gwxixp.jpg",
+   "bytes": 8283409,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "27b00985c9f0aad24f69a5c5ad1b46895425c0a7",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7815_lsrcx3.jpg",
+   "url": "/images/uploads/img_7815_lsrcx3.jpg",
+   "bytes": 8629057,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "f3ad1832a8db4440ef6cb2ae6c8d30c936b34940",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7850_c3qhy0.jpg",
+   "url": "/images/uploads/img_7850_c3qhy0.jpg",
+   "bytes": 7903347,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "7994d7352ffa6cfe6be116c0b419837ebd5ebbd7",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7862_zr63td.jpg",
+   "url": "/images/uploads/img_7862_zr63td.jpg",
+   "bytes": 8434857,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "3bdbb72ee91e434f975b6db0c18ad88ff9059de3",
+   "exifOrientation": 6,
+   "displayWidth": 4000,
+   "displayHeight": 6000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7870_toaylg.jpg",
+   "url": "/images/uploads/img_7870_toaylg.jpg",
+   "bytes": 6341986,
+   "type": "image",
+   "ext": "jpg",
+   "width": 6000,
+   "height": 4000,
+   "codec": "mjpeg",
+   "sha1": "5cc2e79ab78665a919d4aa85f99dc9c79bb90f13",
+   "exifOrientation": 6,
+   "displayWidth": 4000,
+   "displayHeight": 6000,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_7936.JPG",
+   "url": "/images/uploads/img_7936.JPG",
+   "bytes": 582185,
+   "type": "image",
+   "ext": "jpg",
+   "width": 4096,
+   "height": 2730,
+   "codec": "mjpeg",
+   "sha1": "973ba6fa02d6b1d53841ee87c9939e1859b8949e",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_9743-1.HEIC",
+   "url": "/images/uploads/img_9743-1.HEIC",
+   "bytes": 2836524,
+   "type": "image",
+   "ext": "heic",
+   "width": 640,
+   "height": 896,
+   "codec": "hevc",
+   "sha1": "fda98e5c0b00d58af0eaa72a0156195cc49068f7",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/img_9743.HEIC"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_9743.HEIC",
+   "url": "/images/uploads/img_9743.HEIC",
+   "bytes": 2836524,
+   "type": "image",
+   "ext": "heic",
+   "width": 640,
+   "height": 896,
+   "codec": "hevc",
+   "sha1": "fda98e5c0b00d58af0eaa72a0156195cc49068f7",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/img_9743-1.HEIC"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_9902.jpg",
+   "url": "/images/uploads/img_9902.jpg",
+   "bytes": 2768721,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3984,
+   "height": 2656,
+   "codec": "mjpeg",
+   "sha1": "2025918931d0a24b6b9152aa5db24f20c0f684ed",
+   "exifOrientation": 8,
+   "displayWidth": 2656,
+   "displayHeight": 3984,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/img_9980.jpg",
+   "url": "/images/uploads/img_9980.jpg",
+   "bytes": 3349174,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3984,
+   "height": 2656,
+   "codec": "mjpeg",
+   "sha1": "056c354cce3f2166fec45fb9d9640570ec133a1f",
+   "referencedBy": [
+    {
+     "file": "content/projects/forest-fire-drone.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/imraage.png",
+   "url": "/images/uploads/imraage.png",
+   "bytes": 120175,
+   "type": "image",
+   "ext": "png",
+   "width": 659,
+   "height": 775,
+   "codec": "png",
+   "sha1": "9b2ba0ff9bc2cec5ff881729d365336b9252e1f7",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/imrasage.png",
+   "url": "/images/uploads/imrasage.png",
+   "bytes": 1562153,
+   "type": "image",
+   "ext": "png",
+   "width": 1080,
+   "height": 1920,
+   "codec": "png",
+   "sha1": "b8e3e388896dff9a0f447733bb4bb91d927a9bc0",
+   "referencedBy": [
+    {
+     "file": "content/projects/6-axis-robotic-arm.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/kdsjfsdl.jpg",
+   "url": "/images/uploads/kdsjfsdl.jpg",
+   "bytes": 485922,
+   "type": "image",
+   "ext": "jpg",
+   "width": 3968,
+   "height": 2232,
+   "codec": "mjpeg",
+   "sha1": "38f9585457b41dafdc5dc5d7e59aee51288ad698",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/lab_ecp_equipment_girzoj.jpg",
+   "url": "/images/uploads/lab_ecp_equipment_girzoj.jpg",
+   "bytes": 736923,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2060,
+   "height": 2747,
+   "codec": "mjpeg",
+   "sha1": "c86f9782b180f442e7fef6d0008a5dec943d04b3",
+   "referencedBy": [
+    {
+     "file": "content/projects/linear-systems-controller.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/model_comparison.png",
+   "url": "/images/uploads/model_comparison.png",
+   "bytes": 186801,
+   "type": "image",
+   "ext": "png",
+   "width": 2386,
+   "height": 889,
+   "codec": "png",
+   "sha1": "f67c540d2f5fafb8fa273e62992cc0a3d4d2f934",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/new.png",
+   "url": "/images/uploads/new.png",
+   "bytes": 200527,
+   "type": "image",
+   "ext": "png",
+   "width": 1009,
+   "height": 764,
+   "codec": "png",
+   "sha1": "89ae7da95d270684b9c4873b9662a8a9efdea5c3",
+   "referencedBy": [
+    {
+     "file": "content/projects/6-axis-robotic-arm.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/pos_tracking_aruco_30hz_with_video_0822_0549_rgb.gif",
+   "url": "/images/uploads/pos_tracking_aruco_30hz_with_video_0822_0549_rgb.gif",
+   "bytes": 2601448,
+   "type": "gif",
+   "ext": "gif",
+   "width": 400,
+   "height": 225,
+   "codec": "gif",
+   "durationSec": 4.0,
+   "bitrateKbps": 5203,
+   "fps": 16.67,
+   "frames": 60,
+   "sha1": "fed433014e239ba20989f6295d820a78b8710fc2",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/pos_tracking_depth_30hz_with_video_0822_0553_depth.gif",
+   "url": "/images/uploads/pos_tracking_depth_30hz_with_video_0822_0553_depth.gif",
+   "bytes": 589540,
+   "type": "gif",
+   "ext": "gif",
+   "width": 400,
+   "height": 225,
+   "codec": "gif",
+   "durationSec": 2.34,
+   "bitrateKbps": 2016,
+   "fps": 16.67,
+   "frames": 35,
+   "sha1": "617482d025790cd74367b123f2931d73683416b1",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/pos_tracking_depth_30hz_with_video_0822_0553_rgb.gif",
+   "url": "/images/uploads/pos_tracking_depth_30hz_with_video_0822_0553_rgb.gif",
+   "bytes": 1529630,
+   "type": "gif",
+   "ext": "gif",
+   "width": 400,
+   "height": 225,
+   "codec": "gif",
+   "durationSec": 2.34,
+   "bitrateKbps": 5230,
+   "fps": 16.67,
+   "frames": 35,
+   "sha1": "801e163fb92ee4a264dd4c9824f71f323325fc0d",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/pos_weight_sweep_analysis.png",
+   "url": "/images/uploads/pos_weight_sweep_analysis.png",
+   "bytes": 136315,
+   "type": "image",
+   "ext": "png",
+   "width": 2086,
+   "height": 742,
+   "codec": "png",
+   "sha1": "d213eddf897bd7ce020491cf8271a9f6c0d1c19f",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/profile_pic_2.jpg",
+   "url": "/images/uploads/profile_pic_2.jpg",
+   "bytes": 594819,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1692,
+   "height": 1692,
+   "codec": "mjpeg",
+   "sha1": "2742487d144c0f2e9e162f52a0acd46c8ecf810e",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/q4_1_impulse_zero_ic_wuqot1.png",
+   "url": "/images/uploads/q4_1_impulse_zero_ic_wuqot1.png",
+   "bytes": 59237,
+   "type": "image",
+   "ext": "png",
+   "width": 1200,
+   "height": 750,
+   "codec": "png",
+   "sha1": "c3226c5699f5057c0845ee007a050b8d5eccf3f0",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/q7_1_pid_step_response_jflmfv.png",
+   "url": "/images/uploads/q7_1_pid_step_response_jflmfv.png",
+   "bytes": 61958,
+   "type": "image",
+   "ext": "png",
+   "width": 1200,
+   "height": 750,
+   "codec": "png",
+   "sha1": "d730187daac957843ef5d720072b0f5bdf80cf30",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/q8_3_pid_noise_comparison_pscxfq.png",
+   "url": "/images/uploads/q8_3_pid_noise_comparison_pscxfq.png",
+   "bytes": 157201,
+   "type": "image",
+   "ext": "png",
+   "width": 2100,
+   "height": 1050,
+   "codec": "png",
+   "sha1": "2d128d7f77a8d35859943275a0df96dcd0e42391",
+   "referencedBy": [
+    {
+     "file": "content/projects/linear-systems-controller.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/q8_5_pid_noise_comparison_eowoxz.png",
+   "url": "/images/uploads/q8_5_pid_noise_comparison_eowoxz.png",
+   "bytes": 83388,
+   "type": "image",
+   "ext": "png",
+   "width": 1800,
+   "height": 750,
+   "codec": "png",
+   "sha1": "bcd3ab0027b7752fb59900039d825882be6331d1",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot-2024-04-14-012848.png",
+   "url": "/images/uploads/screenshot-2024-04-14-012848.png",
+   "bytes": 690939,
+   "type": "image",
+   "ext": "png",
+   "width": 2109,
+   "height": 1376,
+   "codec": "png",
+   "sha1": "ff79649dbb243376166af10da1e1a111c6d3a7f7",
+   "referencedBy": [
+    {
+     "file": "content/projects/autonomous-hovercraft.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot-2024-04-14-175432.png",
+   "url": "/images/uploads/screenshot-2024-04-14-175432.png",
+   "bytes": 366717,
+   "type": "image",
+   "ext": "png",
+   "width": 1849,
+   "height": 1166,
+   "codec": "png",
+   "sha1": "837a8b8b6439c526a7d1c9fc593fee4026af3d4f",
+   "referencedBy": [
+    {
+     "file": "content/projects/autonomous-hovercraft.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot-2025-02-20-090218.png",
+   "url": "/images/uploads/screenshot-2025-02-20-090218.png",
+   "bytes": 1943957,
+   "type": "image",
+   "ext": "png",
+   "width": 3068,
+   "height": 1918,
+   "codec": "png",
+   "sha1": "a504db558cc0c0498a440ec085740864ca90cf35",
+   "referencedBy": [
+    {
+     "file": "content/projects/sumo-robot.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot-2025-10-22-032938.png",
+   "url": "/images/uploads/screenshot-2025-10-22-032938.png",
+   "bytes": 542615,
+   "type": "image",
+   "ext": "png",
+   "width": 1881,
+   "height": 1430,
+   "codec": "png",
+   "sha1": "372dc1e3ec621dfdba6e0dc391a5728011b12480",
+   "referencedBy": [
+    {
+     "file": "content/projects/sumo-robot.mdx",
+     "match": "path",
+     "roles": [
+      "body"
+     ]
+    }
+   ],
+   "referenced": true,
+   "identicalTo": [
+    "public/images/uploads/screenshot_2025-10-22_032938_zak7ne.png"
+   ],
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot_20241011_143625_gallery.jpg",
+   "url": "/images/uploads/screenshot_20241011_143625_gallery.jpg",
+   "bytes": 367404,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1080,
+   "height": 1360,
+   "codec": "mjpeg",
+   "sha1": "06dfce8deeeff26690bea23726328c32e5246366",
+   "referencedBy": [
+    {
+     "file": "content/projects/autonomous-hovercraft.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot_20241216_055757_discord.jpg",
+   "url": "/images/uploads/screenshot_20241216_055757_discord.jpg",
+   "bytes": 554267,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1080,
+   "height": 2196,
+   "codec": "mjpeg",
+   "sha1": "bf81cd6a78294f85cea9300b86bb650d0938d322",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-05-08_084745_bgxlgy.png",
+   "url": "/images/uploads/screenshot_2025-05-08_084745_bgxlgy.png",
+   "bytes": 158748,
+   "type": "image",
+   "ext": "png",
+   "width": 1041,
+   "height": 660,
+   "codec": "png",
+   "sha1": "d2192eca317f233b989211cc38efb341a4c60d5b",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-06-12_171037_uq5skj.png",
+   "url": "/images/uploads/screenshot_2025-06-12_171037_uq5skj.png",
+   "bytes": 289166,
+   "type": "image",
+   "ext": "png",
+   "width": 2079,
+   "height": 1169,
+   "codec": "png",
+   "sha1": "3c83292bf23ac7f1fc67f4bec96b6f2e86e8f464",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-06-12_173712_vbkktl.png",
+   "url": "/images/uploads/screenshot_2025-06-12_173712_vbkktl.png",
+   "bytes": 770390,
+   "type": "image",
+   "ext": "png",
+   "width": 3341,
+   "height": 1209,
+   "codec": "png",
+   "sha1": "e17732afbc802e287b94eccb6a0d2ad93677a379",
+   "referencedBy": [
+    {
+     "file": "content/jobs/cuarl-robotics-intern.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-07-22_125922_uss6tt.png",
+   "url": "/images/uploads/screenshot_2025-07-22_125922_uss6tt.png",
+   "bytes": 100225,
+   "type": "image",
+   "ext": "png",
+   "width": 827,
+   "height": 713,
+   "codec": "png",
+   "sha1": "30d5aa3ff357306629d6be03216ea71b40ab608c",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-07-24_035919_wzsovv.png",
+   "url": "/images/uploads/screenshot_2025-07-24_035919_wzsovv.png",
+   "bytes": 393616,
+   "type": "image",
+   "ext": "png",
+   "width": 1063,
+   "height": 1079,
+   "codec": "png",
+   "sha1": "9d5113a5995dca583222659febc83f73806143bb",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-07-30_122503_fqpeob.png",
+   "url": "/images/uploads/screenshot_2025-07-30_122503_fqpeob.png",
+   "bytes": 57674,
+   "type": "image",
+   "ext": "png",
+   "width": 866,
+   "height": 554,
+   "codec": "png",
+   "sha1": "5154d5819d3d063d470a48975eef222b19ff89b3",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-09-20_204036_eyc52w.png",
+   "url": "/images/uploads/screenshot_2025-09-20_204036_eyc52w.png",
+   "bytes": 226220,
+   "type": "image",
+   "ext": "png",
+   "width": 1156,
+   "height": 1369,
+   "codec": "png",
+   "sha1": "43c1e771a7b061e9d65dc3858120febb8a87f517",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-09-21_004446_yuwwa4.png",
+   "url": "/images/uploads/screenshot_2025-09-21_004446_yuwwa4.png",
+   "bytes": 148482,
+   "type": "image",
+   "ext": "png",
+   "width": 1618,
+   "height": 1124,
+   "codec": "png",
+   "sha1": "986f1fbd3296df3296daeb26326a89bed3d1243d",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/screenshot_2025-10-22_032938_zak7ne.png",
+   "url": "/images/uploads/screenshot_2025-10-22_032938_zak7ne.png",
+   "bytes": 542615,
+   "type": "image",
+   "ext": "png",
+   "width": 1881,
+   "height": 1430,
+   "codec": "png",
+   "sha1": "372dc1e3ec621dfdba6e0dc391a5728011b12480",
+   "referencedBy": [
+    {
+     "file": "content/projects/definitely-overkill-robowars-2025.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "identicalTo": [
+    "public/images/uploads/screenshot-2025-10-22-032938.png"
+   ],
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/screenshot_20250924_203647_gallery.jpg",
+   "url": "/images/uploads/screenshot_20250924_203647_gallery.jpg",
+   "bytes": 1386265,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1080,
+   "height": 2316,
+   "codec": "mjpeg",
+   "sha1": "e717f6e297f6b42daa1c3f0701f65faaa4532165",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/single-arm-auto-demo-1.gif",
+   "url": "/images/uploads/single-arm-auto-demo-1.gif",
+   "bytes": 5831947,
+   "type": "gif",
+   "ext": "gif",
+   "width": 260,
+   "height": 462,
+   "codec": "gif",
+   "durationSec": 17.82,
+   "bitrateKbps": 2618,
+   "fps": 5.56,
+   "frames": 99,
+   "sha1": "76080b24106526c0b4896c6bf570aa0801c41edc",
+   "referencedBy": [
+    {
+     "file": "content/projects/lerobot-intro-to-imitation-learning.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Replace GIF with muted looping MP4 (H.264, CRF 28, max 640 px wide, <video autoplay muted loop playsinline>) plus WebP poster of first frame; expect 5-10x smaller."
+  },
+  {
+   "path": "public/images/uploads/threshold_sweep_analysis.png",
+   "url": "/images/uploads/threshold_sweep_analysis.png",
+   "bytes": 130923,
+   "type": "image",
+   "ext": "png",
+   "width": 2086,
+   "height": 742,
+   "codec": "png",
+   "sha1": "2824d222e7dad59719f3abd7d5c6d5ddffca5207",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/tors_prvfvb.gif",
+   "url": "/images/uploads/tors_prvfvb.gif",
+   "bytes": 43296,
+   "type": "gif",
+   "ext": "gif",
+   "width": 232,
+   "height": 485,
+   "codec": "gif",
+   "durationSec": 0.1,
+   "bitrateKbps": 3464,
+   "fps": 10.0,
+   "frames": 1,
+   "sha1": "5d709f37a767962c491982154f333b9d6088023a",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/torscfg_s6ktxj.gif",
+   "url": "/images/uploads/torscfg_s6ktxj.gif",
+   "bytes": 17024,
+   "type": "gif",
+   "ext": "gif",
+   "width": 358,
+   "height": 316,
+   "codec": "gif",
+   "durationSec": 0.1,
+   "bitrateKbps": 1362,
+   "fps": 10.0,
+   "frames": 1,
+   "sha1": "f6184fbf1a8835810ce4bd11309f6cdc1c52a84d",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced GIF: do not port (or, if wanted, convert to muted looping MP4)."
+  },
+  {
+   "path": "public/images/uploads/training_metrics_deepresunetse.png",
+   "url": "/images/uploads/training_metrics_deepresunetse.png",
+   "bytes": 535115,
+   "type": "image",
+   "ext": "png",
+   "width": 4131,
+   "height": 2953,
+   "codec": "png",
+   "sha1": "e63b40145bcf3539b0a32c369977d6a345dcaa5f",
+   "referencedBy": [
+    {
+     "file": "content/projects/rna-folding-ml.mdx",
+     "match": "path",
+     "roles": [
+      "galleryImages"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/trajectory_3d_combined.png",
+   "url": "/images/uploads/trajectory_3d_combined.png",
+   "bytes": 1278463,
+   "type": "image",
+   "ext": "png",
+   "width": 2844,
+   "height": 3084,
+   "codec": "png",
+   "sha1": "25609df4078bdf7900475d5e42a59090741fee63",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/trajectory_3d_combined_he9nqs.png"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/trajectory_3d_combined_he9nqs.png",
+   "url": "/images/uploads/trajectory_3d_combined_he9nqs.png",
+   "bytes": 1278463,
+   "type": "image",
+   "ext": "png",
+   "width": 2844,
+   "height": 3084,
+   "codec": "png",
+   "sha1": "25609df4078bdf7900475d5e42a59090741fee63",
+   "referencedBy": [],
+   "referenced": false,
+   "identicalTo": [
+    "public/images/uploads/trajectory_3d_combined.png"
+   ],
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/trajectory_o6rsdg.png",
+   "url": "/images/uploads/trajectory_o6rsdg.png",
+   "bytes": 169902,
+   "type": "image",
+   "ext": "png",
+   "width": 3000,
+   "height": 3000,
+   "codec": "png",
+   "sha1": "721b2b541df9373dde9181e916dc0cb26bec7357",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/website-2-0-2.png",
+   "url": "/images/uploads/website-2-0-2.png",
+   "bytes": 3687733,
+   "type": "image",
+   "ext": "png",
+   "width": 1920,
+   "height": 1254,
+   "codec": "png",
+   "sha1": "8fb425431a5cc0767578d67f881d0e930a1ea186",
+   "referencedBy": [
+    {
+     "file": "content/extracurricular/robowars-2024.mdx",
+     "match": "path",
+     "roles": [
+      "image"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Diagram/plot/screenshot: WebP (lossless or q90), max 1600 px wide; keep text legible; small logos keep as-is."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg",
+   "url": "/images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg",
+   "bytes": 315194,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2016,
+   "height": 1512,
+   "codec": "mjpeg",
+   "sha1": "908d949673ba18d14ece77914d195b713cecb43d",
+   "referencedBy": [
+    {
+     "file": "content/projects/black-copy-robowars-2024.mdx",
+     "match": "path",
+     "roles": [
+      "coverImage"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "Photo: honour EXIF orientation, resize to max 1600 px long edge, WebP q80 (~150-300 KB); also a 640 px card thumbnail when used as 'image'."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2024-11-26-at-09-50-05_069a693e.jpg",
+   "url": "/images/uploads/whatsapp-image-2024-11-26-at-09-50-05_069a693e.jpg",
+   "bytes": 331559,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "2e7780aeb4c7cea39fc2723984dcbad4dac64a83",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2024-11-26-at-09-50-05_7e12d15b.jpg",
+   "url": "/images/uploads/whatsapp-image-2024-11-26-at-09-50-05_7e12d15b.jpg",
+   "bytes": 272466,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "3c08abf8667b64caf44c163a716678f9e7c54c9a",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2024-11-26-at-09-50-05_dabb3e87.jpg",
+   "url": "/images/uploads/whatsapp-image-2024-11-26-at-09-50-05_dabb3e87.jpg",
+   "bytes": 500349,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "65bae793e4667ffe0abb3189957be10705b14e2a",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2025-10-21-at-22-32-48_987b75f4.jpg",
+   "url": "/images/uploads/whatsapp-image-2025-10-21-at-22-32-48_987b75f4.jpg",
+   "bytes": 313565,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2000,
+   "height": 1500,
+   "codec": "mjpeg",
+   "sha1": "2d24c7e7d05c10848ab7fb981893c1ce0daf4fb9",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2025-10-21-at-22-32-52_6a5aa533.jpg",
+   "url": "/images/uploads/whatsapp-image-2025-10-21-at-22-32-52_6a5aa533.jpg",
+   "bytes": 261960,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "0b9f72f5c4eceba427d402e1a53c2874e62ccbc3",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2025-10-21-at-22-32-52_7d03a790.jpg",
+   "url": "/images/uploads/whatsapp-image-2025-10-21-at-22-32-52_7d03a790.jpg",
+   "bytes": 423879,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "694ee5827eb135f983d5d8e8a5748c1e865fd10a",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2025-10-21-at-22-32-52_8fd66ad0.jpg",
+   "url": "/images/uploads/whatsapp-image-2025-10-21-at-22-32-52_8fd66ad0.jpg",
+   "bytes": 329936,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "898791e325802651bcc0ad2747bc306265f35da5",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-image-2025-10-21-at-22-47-08_ce7fdd39.jpg",
+   "url": "/images/uploads/whatsapp-image-2025-10-21-at-22-47-08_ce7fdd39.jpg",
+   "bytes": 331922,
+   "type": "image",
+   "ext": "jpg",
+   "width": 1500,
+   "height": 2000,
+   "codec": "mjpeg",
+   "sha1": "63a9f31204cef370b905536f00a35006be306946",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/images/uploads/whatsapp-video-2025-11-10-at-17-13-59_ea31ae98-trim.mp4",
+   "url": "/images/uploads/whatsapp-video-2025-11-10-at-17-13-59_ea31ae98-trim.mp4",
+   "bytes": 7149555,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1904,
+   "height": 922,
+   "codec": "h264",
+   "durationSec": 15.92,
+   "bitrateKbps": 3592,
+   "fps": 30.02,
+   "frames": 478,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "43ff60ca459f76888ebf7a7c805e6c454601a28a",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/images/uploads/win_20231014_21_39_25_pro_zalicg.jpg",
+   "url": "/images/uploads/win_20231014_21_39_25_pro_zalicg.jpg",
+   "bytes": 1183315,
+   "type": "image",
+   "ext": "jpg",
+   "width": 2560,
+   "height": 1440,
+   "codec": "mjpeg",
+   "sha1": "5389e0b28bb2d4ff2931ef06aa6a9c17f602cf32",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced: do not port (stays in v1 repo/archive)."
+  },
+  {
+   "path": "public/noise.png",
+   "url": "/noise.png",
+   "bytes": 20023764,
+   "type": "image",
+   "ext": "png",
+   "width": 7680,
+   "height": 4320,
+   "codec": "png",
+   "sha1": "53276fa56b153921c0a65b211fa057dd3b433e77",
+   "referencedBy": [
+    {
+     "file": "components/ui/GlitchEffects.tsx",
+     "match": "path"
+    },
+    {
+     "file": "components/ui/GrainOverlay.tsx",
+     "match": "path"
+    },
+    {
+     "file": "components/ui/TimelineCard.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "DROP: film-grain texture for GrainOverlay/glitch effects; not content."
+  },
+  {
+   "path": "public/noise_light.png",
+   "url": "/noise_light.png",
+   "bytes": 41390702,
+   "type": "image",
+   "ext": "png",
+   "width": 10296,
+   "height": 11268,
+   "codec": "png",
+   "sha1": "a5b9b00924d084fa2d103f8e694b23fcf88a5558",
+   "referencedBy": [
+    {
+     "file": "components/ui/GrainOverlay.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "DROP: film-grain texture for GrainOverlay/glitch effects; not content."
+  },
+  {
+   "path": "public/pdf/473_report_achal_patel_40227663.pdf",
+   "url": "/pdf/473_report_achal_patel_40227663.pdf",
+   "bytes": 1834896,
+   "type": "pdf",
+   "ext": "pdf",
+   "sha1": "46d6653cdb247179842d4d43a804fd75fb3d7256",
+   "pages": 19,
+   "referencedBy": [
+    {
+     "file": "content/projects/ekf-sensor-fusion.mdx",
+     "match": "path",
+     "roles": [
+      "report"
+     ]
+    }
+   ],
+   "referenced": true,
+   "recommended": "KEEP as-is (copy to /pdf/)."
+  },
+  {
+   "path": "public/pdf/ml_report_rev2.pdf",
+   "url": "/pdf/ml_report_rev2.pdf",
+   "bytes": 1841506,
+   "type": "pdf",
+   "ext": "pdf",
+   "sha1": "fa63da5afdbe4f5d8bf5395a54cfc6bbe56e2423",
+   "pages": 6,
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced PDF: copy only if a page will link it (ml_report_rev2.pdf looks like the RNA folding course report and is a natural 'report' link for rna-folding-ml)."
+  },
+  {
+   "path": "public/pdf/reference-letter-cuarl.pdf",
+   "url": "/pdf/reference-letter-cuarl.pdf",
+   "bytes": 241604,
+   "type": "pdf",
+   "ext": "pdf",
+   "sha1": "8ab9e1d9ae811aab2a8c45e4fb04c210666f6a3b",
+   "pages": 1,
+   "referencedBy": [
+    {
+     "file": "app/resume/ResumePage.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "KEEP as-is (copy to /pdf/)."
+  },
+  {
+   "path": "public/projects/.gitkeep",
+   "url": "/projects/.gitkeep",
+   "bytes": 0,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/sounds/bg-music.mp3",
+   "url": "/sounds/bg-music.mp3",
+   "bytes": 7907787,
+   "type": "audio",
+   "ext": "mp3",
+   "durationSec": 197.69,
+   "bitrateKbps": 320,
+   "codec": "mp3",
+   "sha1": "96dbe17c25635586d624b0c0eb284dd23cbb9dd4",
+   "referencedBy": [
+    {
+     "file": "components/providers/SoundProvider.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "DROP: sound effects/background music are not being ported."
+  },
+  {
+   "path": "public/sounds/camera-flicker.mp3",
+   "url": "/sounds/camera-flicker.mp3",
+   "bytes": 105325,
+   "type": "audio",
+   "ext": "mp3",
+   "durationSec": 4.39,
+   "bitrateKbps": 192,
+   "codec": "mp3",
+   "sha1": "c8158f57943c2f2dd546d5a49d8a4f11e267da5c",
+   "referencedBy": [
+    {
+     "file": "components/providers/SoundProvider.tsx",
+     "match": "path"
+    },
+    {
+     "file": "components/sections/AboutPreview.tsx",
+     "match": "basename-mention"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_about_old.tsx"
+   ],
+   "recommended": "DROP: sound effects/background music are not being ported."
+  },
+  {
+   "path": "public/sounds/click-sound.mp3",
+   "url": "/sounds/click-sound.mp3",
+   "bytes": 7460,
+   "type": "audio",
+   "ext": "mp3",
+   "durationSec": 0.2,
+   "bitrateKbps": 298,
+   "codec": "aac",
+   "sha1": "f77639201d35b8351762b9f177d1ae608d84a47f",
+   "referencedBy": [
+    {
+     "file": "components/providers/SoundProvider.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "DROP: sound effects/background music are not being ported."
+  },
+  {
+   "path": "public/sounds/hover-sound.mp3",
+   "url": "/sounds/hover-sound.mp3",
+   "bytes": 250775,
+   "type": "audio",
+   "ext": "mp3",
+   "durationSec": 7.84,
+   "bitrateKbps": 256,
+   "codec": "mp3",
+   "sha1": "af3281bc5a27e001ae8150df4c5e78888c609383",
+   "referencedBy": [
+    {
+     "file": "components/providers/SoundProvider.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "recommended": "DROP: sound effects/background music are not being ported."
+  },
+  {
+   "path": "public/videos/.gitkeep",
+   "url": "/videos/.gitkeep",
+   "bytes": 169,
+   "type": "placeholder",
+   "ext": "gitkeep",
+   "sha1": "62cdc0d1333ef70c742e6e57a78bb827e05bef1c",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "DROP: scaffolding (gitkeep / CMS admin)."
+  },
+  {
+   "path": "public/videos/bg_1080p.mp4",
+   "url": "/videos/bg_1080p.mp4",
+   "bytes": 21231358,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1906,
+   "height": 1080,
+   "codec": "h264",
+   "durationSec": 30.23,
+   "bitrateKbps": 5619,
+   "fps": 59.59,
+   "frames": 1801,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "761de4e250c23f698394d98d970388ea4769bf62",
+   "referencedBy": [
+    {
+     "file": "components/sections/Hero.tsx",
+     "match": "path"
+    }
+   ],
+   "referenced": true,
+   "nonBuildRefs": [
+    "temp_hero_old.tsx"
+   ],
+   "recommended": "Hero background (local fallback; live site streams YouTube aq0iCOYylgI). For v2: re-encode H.264 720p, CRF 26-28, 30 fps, no audio, +faststart (target 2-4 MB) plus a JPEG/WebP poster frame; do not autoplay full-screen on load."
+  },
+  {
+   "path": "public/videos/hero_bg_1_1080p.mp4",
+   "url": "/videos/hero_bg_1_1080p.mp4",
+   "bytes": 10736317,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "durationSec": 33.18,
+   "bitrateKbps": 2589,
+   "fps": 59.58,
+   "frames": 1977,
+   "hasAudio": false,
+   "sha1": "92cc87fb4c0129db0a3aa4814365e0e36dfc4f59",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20240414_085822.mp4",
+   "url": "/videos/uploads/20240414_085822.mp4",
+   "bytes": 14294373,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 6.66,
+   "bitrateKbps": 17180,
+   "fps": 30.0,
+   "frames": 196,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "d9457b57a5cbefc1a07dae95d3e99c4c20292707",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20240416_034507.mp41728672007457.mp4",
+   "url": "/videos/uploads/20240416_034507.mp41728672007457.mp4",
+   "bytes": 27902715,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1080,
+   "height": 1920,
+   "codec": "h264",
+   "durationSec": 25.43,
+   "bitrateKbps": 8777,
+   "fps": 30.0,
+   "frames": 763,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "6dcee1a4df085ffa280ecd9ccce5205f9edb829e",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20240801_161636.mp4",
+   "url": "/videos/uploads/20240801_161636.mp4",
+   "bytes": 20480561,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1080,
+   "height": 1920,
+   "codec": "h264",
+   "durationSec": 9.52,
+   "bitrateKbps": 17209,
+   "fps": 30.0,
+   "frames": 285,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "87f8eb623cf357cb8f471636275d282f7e70aec7",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20240829_153629.mp4",
+   "url": "/videos/uploads/20240829_153629.mp4",
+   "bytes": 41011639,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 20.47,
+   "bitrateKbps": 16027,
+   "fps": 30.0,
+   "frames": 614,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "83b88f897b750c888632f99e124e266a8f06f278",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20241112_193246.mp4",
+   "url": "/videos/uploads/20241112_193246.mp4",
+   "bytes": 46464485,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 21.48,
+   "bitrateKbps": 17305,
+   "fps": 29.95,
+   "frames": 643,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "1d37b8953f0b750786ef5c7a812be01618fbc54d",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20241216_052709.mp4",
+   "url": "/videos/uploads/20241216_052709.mp4",
+   "bytes": 16521419,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1280,
+   "height": 720,
+   "codec": "hevc",
+   "durationSec": 12.84,
+   "bitrateKbps": 10292,
+   "fps": 30.0,
+   "frames": 385,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "510e6a0409910d58cdc219c3cd64f6347bf1c5aa",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20241220_000110.mp4",
+   "url": "/videos/uploads/20241220_000110.mp4",
+   "bytes": 21219765,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "durationSec": 9.92,
+   "bitrateKbps": 17119,
+   "fps": 30.0,
+   "frames": 293,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "b588514bc794d974d6b3b443633b466661fa7fd4",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250208_191552.mp4",
+   "url": "/videos/uploads/20250208_191552.mp4",
+   "bytes": 23539852,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 13.0,
+   "bitrateKbps": 14489,
+   "fps": 29.99,
+   "frames": 387,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "c7d04d7b4cffa9db3ba6d3fef9bad12af3925887",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250221_044841.mp4",
+   "url": "/videos/uploads/20250221_044841.mp4",
+   "bytes": 19267012,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 9.13,
+   "bitrateKbps": 16874,
+   "fps": 30.0,
+   "frames": 269,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "f7060671f7b4d791521206dd16a9ed59edb0d537",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250315_135158.mp4",
+   "url": "/videos/uploads/20250315_135158.mp4",
+   "bytes": 24989347,
+   "type": "video",
+   "ext": "mp4",
+   "width": 2400,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 9.87,
+   "bitrateKbps": 20263,
+   "fps": 30.01,
+   "frames": 296,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "e9e55aa85609a4d470e86dc420d5b4bc2a470064",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250316_151914.mp4",
+   "url": "/videos/uploads/20250316_151914.mp4",
+   "bytes": 43390032,
+   "type": "video",
+   "ext": "mp4",
+   "width": 2400,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 17.15,
+   "bitrateKbps": 20240,
+   "fps": 29.99,
+   "frames": 514,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "eb6191f740fc2d320086ff697a371aa5b2106bc7",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250807_144019.mp4",
+   "url": "/videos/uploads/20250807_144019.mp4",
+   "bytes": 17040393,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "durationSec": 9.55,
+   "bitrateKbps": 14282,
+   "fps": 29.54,
+   "frames": 282,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "77623ed92c8a4c1b0f91679a9cb0de09a35383a6",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250812_192235.mp4",
+   "url": "/videos/uploads/20250812_192235.mp4",
+   "bytes": 12067198,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 6.81,
+   "bitrateKbps": 14180,
+   "fps": 29.38,
+   "frames": 200,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "6c302b21286f65657890b8a6aa1ffe58ee1fa2f9",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250828_065026.mp4",
+   "url": "/videos/uploads/20250828_065026.mp4",
+   "bytes": 10471756,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 8.28,
+   "bitrateKbps": 10116,
+   "fps": 29.46,
+   "frames": 244,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "9f8250542320b2e7e0864ee09ea8a20c88037596",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20250925_192936.mp4",
+   "url": "/videos/uploads/20250925_192936.mp4",
+   "bytes": 65991881,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "rotation": -90,
+   "durationSec": 30.83,
+   "bitrateKbps": 17124,
+   "fps": 29.84,
+   "frames": 920,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "91d52873930b85ba4fd294897d67235ea9cab8b7",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/20251017_184059.mp4",
+   "url": "/videos/uploads/20251017_184059.mp4",
+   "bytes": 66117499,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "durationSec": 30.82,
+   "bitrateKbps": 17161,
+   "fps": 30.01,
+   "frames": 925,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "78a146352549059401c129bd8e9a2d3b0b9ad715",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/VID-20241221-WA0012.mp4",
+   "url": "/videos/uploads/VID-20241221-WA0012.mp4",
+   "bytes": 4172295,
+   "type": "video",
+   "ext": "mp4",
+   "width": 848,
+   "height": 478,
+   "codec": "h264",
+   "durationSec": 22.66,
+   "bitrateKbps": 1473,
+   "fps": 30.01,
+   "frames": 680,
+   "hasAudio": true,
+   "audioCodec": "aac",
+   "sha1": "9ba1c13b6b71e46b3bad2b45191173ed257fb781",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  },
+  {
+   "path": "public/videos/uploads/VID_397570823_173928_182.mp4",
+   "url": "/videos/uploads/VID_397570823_173928_182.mp4",
+   "bytes": 24616165,
+   "type": "video",
+   "ext": "mp4",
+   "width": 1080,
+   "height": 1920,
+   "codec": "hevc",
+   "durationSec": 42.93,
+   "bitrateKbps": 4587,
+   "fps": 30.05,
+   "frames": 1290,
+   "hasAudio": false,
+   "sha1": "ab5ac4372dadcd0e0c808f53bae0d21d77412723",
+   "referencedBy": [],
+   "referenced": false,
+   "recommended": "Unreferenced raw clip (candidate for the robot videos page only). If used: H.264 720p CRF 26, 30 fps, AAC 96k or muted, +faststart, apply rotation metadata, poster frame; otherwise leave in v1 archive."
+  }
+ ]
+}

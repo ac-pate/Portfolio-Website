@@ -1,0 +1,32 @@
+---
+// About page: plain first-person prose. Edit the text directly in this file.
+import Base from "../layouts/Base.astro";
+import { site } from "../site";
+---
+<Base title="About" description="How Achal Patel went from chip design to robot learning.">
+  <section class="wrap p-head">
+    <h1 class="t-page">About</h1>
+    <p class="t-lede">I came to Concordia for chip design and left building robots. <b>This is the short version of how that happened.</b></p>
+    <div class="prose">
+      <h2>From chips to robots</h2>
+      <p>I chose Computer Engineering on purpose, aiming at semiconductor and low-level systems work. Robotics was not the plan. I signed up for a competition just to take part, which meant I had to build a robot. That robot did not perform well. What mattered was that I immediately wanted to build a better one.</p>
+      <p>I interned at Microchip Technology, validating 800G Ethernet PHYs and receiving training on NASA's HPSC spaceflight computing architecture. At the same time I was leading and building projects through IEEE Concordia: robotics, embedded electronics, FPGA design and home automation.</p>
+      <p>After qualifying at the Quebec Engineering Competition the direction became clear. I did not want to be the person manufacturing the chip. I wanted to be the one using it to build intelligent machines. At the Canadian Engineering Competition our team won the national title by setting aside the expected approach and committing to a different one.</p>
+
+      <h2>Robot learning</h2>
+      <p>Since then I have worked only on robotics. I did a research internship at the <a href="/experience/cuarl-robotics-intern">Concordia University Aerospace Robotics Lab</a> on CRAWLR, an articulated wheel-legged rover, building ROS 2 teleoperation, MoveIt 2 pipelines and a camera-based position estimate.</p>
+      <p>My capstone, <a href="/projects/mimic">MIMIC</a>, was done with McGill's Mobile Robotics Lab. We built a low-cost bimanual mobile robot that learns tasks from human demonstration with imitation learning and vision-language-action models, and a teleoperation system for a Kinova mobile manipulator. That work has continued after the capstone as a small startup.</p>
+      <p>In Fall 2026 I followed two graduate robotics courses at McGill, and I am applying to master's programs for Fall 2027. I finish my degree at Concordia in May 2027. I want to understand world models and robot learning at the level of the mathematics, not only the tooling.</p>
+
+      <h2>How I work</h2>
+      <p>I am comfortable from hardware and firmware up to model inference, and I can take a project from CAD to a working machine. I will over-scope a project if nobody stops me early, and I sometimes put build quality ahead of shipping speed.</p>
+      <p>Tools I use most: Python and C/C++, ROS 2 with MoveIt 2 and Gazebo, PyTorch and LeRobot, and embedded boards such as ESP32, STM32 and Jetson. The CV has the full list.</p>
+
+      <h2>Outside the lab</h2>
+      <p>Running, the gym, hiking, photography and film. I like space systems more than is reasonable.</p>
+
+      <h2>Contact</h2>
+      <p>Email is best: <a href={`mailto:${site.email}`}>{site.email}</a>. I am also on <a href={site.github}>GitHub</a> and <a href={site.linkedin}>LinkedIn</a>.</p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,27 @@
+---
+// One image or video from the media manifest, with an optional caption and corner chips.
+// <Figure src="/images/uploads/x.jpg" caption="..." chip="Real robot" size="mid" />
+import { getMedia } from "../site";
+
+interface Props { src: string; alt?: string; caption?: string; chip?: string; speed?: string; size?: "wide" | "mid" | "copy" | "tall"; eager?: boolean; controls?: boolean }
+const { src, alt = "", caption, chip, speed, size = "mid", eager = false, controls } = Astro.props;
+const m = getMedia(src);
+const loop = m?.type === "video" && (controls === undefined ? m.loop : !controls);
+---
+{m && (
+  <figure class:list={["media", size === "wide" ? "" : size]}>
+    <div class="clip-media">
+      {m.type === "image" && (
+        <img src={m.src} width={m.width} height={m.height} alt={alt}
+          loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} decoding="async">
+      )}
+      {m.type === "video" && (loop
+        ? <video data-loop muted loop playsinline preload="none" poster={m.poster} width={m.width} height={m.height} aria-label={alt || undefined}><source src={m.src} type="video/mp4"></video>
+        : <video controls playsinline preload="none" poster={m.poster} width={m.width} height={m.height} aria-label={alt || undefined}><source src={m.src} type="video/mp4"></video>
+      )}
+      {chip && <span class="chip">{chip}</span>}
+      {speed && <span class="chip speed">{speed}</span>}
+    </div>
+    {(caption || Astro.slots.has("default")) && <figcaption>{caption}<slot /></figcaption>}
+  </figure>
+)}

@@ -1,0 +1,49 @@
+---
+// Detail page body shared by projects, jobs and activities:
+// title block with facts beside it, buttons, one hero image or video, the markdown body,
+// then up to 9 extra photos.
+import Figure from "./Figure.astro";
+import { getMedia } from "../site";
+
+interface Props {
+  meta?: string; title: string; lede?: string;
+  facts?: { label: string; value: string }[];
+  buttons?: { label: string; href: string }[];
+  hero?: string; heroAlt?: string; gallery?: string[];
+  back: { label: string; href: string }; next?: { label: string; href: string };
+}
+const { meta, title, lede, facts = [], buttons = [], hero, heroAlt, gallery = [], back, next } = Astro.props;
+const h = hero === "none" ? undefined : getMedia(hero);
+const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.type === "image").slice(0, 9);
+// Portrait media gets a narrow column so it does not fill the screen; landscape runs full width.
+const heroSize = h && (h.height ?? 0) > (h.width ?? 1) ? "tall" : "wide";
+---
+<article>
+  <header class:list={["wrap", "p-head", { split: facts.length > 0 }]}>
+    {meta && <p class="t-meta">{meta}</p>}
+    <h1 class="t-title">{title}</h1>
+    {lede && <p class="t-lede">{lede}</p>}
+    {buttons.length > 0 && (
+      <p class="btns">{buttons.map((b, i) => <a class:list={["btn", { primary: i === 0 }]} href={b.href}>{b.label}</a>)}</p>
+    )}
+    {facts.length > 0 && (
+      <dl class="facts">{facts.slice(0, 4).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+    )}
+  </header>
+  {h && <div class="wrap"><Figure src={hero!} alt={heroAlt || title} size={heroSize} eager /></div>}
+  <div class="wrap"><div class="prose"><slot /></div></div>
+  {shots.length > 0 && (
+    <section class="wrap section">
+      <h2 class="t-sec">More photos</h2>
+      <div class="gallery">
+        {shots.map((g) => { const m = getMedia(g)!; return (
+          <a href={m.src}><img src={m.thumb} width="560" height="420" alt={`${title}, additional photo`} loading="lazy" decoding="async"></a>
+        ); })}
+      </div>
+    </section>
+  )}
+  <p class="wrap next">
+    {next && <a href={next.href}><span>Next </span>{next.label}</a>}
+    <a href={back.href}>{back.label}</a>
+  </p>
+</article>

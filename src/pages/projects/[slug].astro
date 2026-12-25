@@ -1,0 +1,36 @@
+---
+// One page per project in src/content/projects.
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Entry from "../../components/Entry.astro";
+import LoopVideos from "../../components/LoopVideos.astro";
+import { byOrder, dateRange, getMedia } from "../../site";
+
+export async function getStaticPaths() {
+  const all = (await getCollection("projects")).sort(byOrder);
+  return all.map((project, i) => ({ params: { slug: project.id }, props: { project, next: all[i + 1] } }));
+}
+const { project, next } = Astro.props;
+const d = project.data;
+const { Content } = await render(project);
+const facts = [
+  { label: "When", value: dateRange(d.startDate, d.endDate, d.status === "in-progress") },
+  { label: "Role", value: d.role },
+  { label: "With", value: d.with || d.course },
+  { label: "Stack", value: d.stack || d.tags.slice(0, 5).join(", ") },
+].filter((f) => f.value);
+const buttons = [
+  d.report && { label: "Report (PDF)", href: getMedia(d.report)?.src ?? d.report },
+  d.demo && { label: "Project site", href: d.demo },
+  d.github && { label: "Code", href: d.github },
+].filter(Boolean) as { label: string; href: string }[];
+const hero = d.hero || d.video || d.coverImage || d.image;
+---
+<Base title={d.title} description={d.description} image={getMedia(d.coverImage)?.type === "image" ? getMedia(d.coverImage)?.src : undefined}>
+  <Entry title={d.title} lede={d.description} facts={facts} buttons={buttons} hero={hero} heroAlt={d.heroAlt}
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All projects", href: "/projects" }}
+    next={next && { label: next.data.title, href: `/projects/${next.id}` }}>
+    <Content />
+  </Entry>
+  <LoopVideos />
+</Base>

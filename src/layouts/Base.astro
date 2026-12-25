@@ -1,0 +1,60 @@
+---
+// Shared page shell: head tags, top nav, footer, and the two tiny inline scripts
+// (theme choice before first paint, theme toggle button). Every page uses this.
+import "../styles/global.css";
+import { site, nav } from "../site";
+
+interface Props { title?: string; description?: string; image?: string }
+const { title, description = site.description, image = "/img/og.jpg" } = Astro.props;
+const pageTitle = title ? `${title} · ${site.name}` : site.name;
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const isCurrent = (href: string) => path === href || path.startsWith(href + "/");
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script is:inline>
+    (function () { var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+      document.documentElement.dataset.theme = t === "light" ? "light" : "dark"; })();
+  </script>
+  <title>{pageTitle}</title>
+  <meta name="description" content={description}>
+  <meta name="theme-color" content="#141413">
+  {!Astro.url.pathname.startsWith("/404") && <link rel="canonical" href={new URL(Astro.url.pathname, site.url)}>}
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-tight-600.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:title" content={pageTitle}>
+  <meta property="og:description" content={description}>
+  <meta property="og:type" content="website">
+  <meta property="og:image" content={new URL(image, site.url)}>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav wrap">
+    <a class="nav-name" href="/">{site.name}</a>
+    <nav aria-label="Main">
+      {nav.map((n) => <a href={n.href} aria-current={isCurrent(n.href) ? "page" : undefined}>{n.label}</a>)}
+    </nav>
+    <button class="theme" type="button" aria-label="Switch to light theme">Light</button>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="wrap foot">
+    <p>{site.name} · Montreal · <a href={`mailto:${site.email}`}>email</a>{site.archiveUrl && <> · <a href={site.archiveUrl}>2025 version of this site</a></>}</p>
+    <p>Updated {site.updated}</p>
+  </footer>
+  <script is:inline>
+    (function () {
+      var b = document.querySelector(".theme"), r = document.documentElement, m = document.querySelector('meta[name="theme-color"]');
+      function paint() { var dark = r.dataset.theme !== "light"; b.textContent = dark ? "Light" : "Dark";
+        b.setAttribute("aria-label", "Switch to " + (dark ? "light" : "dark") + " theme"); m.content = dark ? "#141413" : "#FFFFFF"; }
+      b.addEventListener("click", function () { r.dataset.theme = r.dataset.theme === "light" ? "dark" : "light";
+        try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {} paint(); });
+      paint();
+    })();
+  </script>
+</body>
+</html>

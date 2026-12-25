@@ -1,0 +1,28 @@
+---
+// One page per job in src/content/jobs.
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Entry from "../../components/Entry.astro";
+import LoopVideos from "../../components/LoopVideos.astro";
+import { dateRange } from "../../site";
+
+export async function getStaticPaths() {
+  return (await getCollection("jobs")).map((job) => ({ params: { slug: job.id }, props: { job } }));
+}
+const { job } = Astro.props;
+const d = job.data;
+const { Content } = await render(job);
+const facts = [
+  { label: "When", value: dateRange(d.startDate, d.endDate, true) },
+  { label: "Where", value: [d.company, d.location].filter(Boolean).join(", ") },
+  { label: "With", value: d.with || d.role },
+  { label: "Stack", value: d.stack || d.technologies.slice(0, 5).join(", ") },
+].filter((f) => f.value);
+---
+<Base title={`${d.title}, ${d.company}`} description={d.description}>
+  <Entry title={d.title} lede={d.description} facts={facts} hero={d.hero || d.coverImage || d.image} heroAlt={d.heroAlt}
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All experience", href: "/experience" }}>
+    <Content />
+  </Entry>
+  <LoopVideos />
+</Base>
