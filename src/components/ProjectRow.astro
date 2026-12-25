@@ -1,15 +1,13 @@
 ---
-// One project in a list: thumbnail on the left, text on the right. Used on home and /projects.
-// The thumbnail is `thumb` from the entry, else its cover image; `thumb: none` gives a text-only row.
-// A video thumbnail plays as a short silent loop while on screen (the page must include LoopVideos).
+// One project in a list. Used on home, /projects and tag pages.
+// The thumbnail is `thumb` from the entry, else its image or cover; `thumb: none` gives a text-only row.
 import type { CollectionEntry } from "astro:content";
+import Row from "./Row.astro";
 import { getMedia, year } from "../site";
 
 interface Props { project: CollectionEntry<"projects"> }
 const { project } = Astro.props;
 const d = project.data;
-const href = `/projects/${project.id}`;
-const thumb = d.thumb === "none" ? undefined : getMedia(d.thumb) ?? getMedia(d.coverImage) ?? getMedia(d.image);
 const meta = [year(d.endDate ?? d.startDate ?? d.date), d.course].filter(Boolean).join(" · ");
 const links = [
   d.report && { label: "Report (PDF)", href: getMedia(d.report)?.src ?? d.report },
@@ -17,16 +15,4 @@ const links = [
   d.github && { label: "Code", href: d.github },
 ].filter(Boolean) as { label: string; href: string }[];
 ---
-<article class="row">
-  <a class="row-media" href={href} tabindex="-1" aria-hidden="true">
-    {thumb?.clip
-      ? <video class={d.thumbFit} data-loop muted loop playsinline preload="none" poster={thumb.thumb} width="560" height="350"><source src={thumb.clip} type="video/mp4"></video>
-      : thumb?.thumb && <img class={d.thumbFit} src={thumb.thumb} width="560" height="350" alt="" loading="lazy" decoding="async">}
-  </a>
-  <div>
-    <p class="t-meta">{meta}</p>
-    <h3 class="t-sub"><a href={href}>{d.title}</a></h3>
-    <p>{d.description}</p>
-    {links.length > 0 && <p class="row-links">{links.map((l) => <a href={l.href}>{l.label}</a>)}</p>}
-  </div>
-</article>
+<Row href={`/projects/${project.id}`} thumb={d.thumb || d.image || d.coverImage} fit={d.thumbFit} meta={meta} title={d.title} description={d.description} links={links} />

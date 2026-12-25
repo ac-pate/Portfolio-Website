@@ -1,9 +1,7 @@
 ---
 title: BLE RFID scanner and competition management app
 description: A competition tracking system for COEN 390. A custom RFID scanner sends wristband taps over Bluetooth Low Energy to an Android app backed by Firebase. I built the hardware and firmware.
-hero: none
 heroAlt: ''
-thumb: /images/uploads/20250402_234759.jpg
 role: Hardware and firmware, team of 5
 with: COEN 390, Concordia
 stack: ESP32-C6, BLE, embedded C++, Android Studio, Firebase
@@ -12,6 +10,17 @@ order: 16
 term: Winter 2025
 startDate: 2025-01-01
 endDate: 2025-04-23
+projectType:
+  - Academic
+github: https://github.com/ac-pate/RFIDscannerApp
+demo: ''
+featured: false
+status: completed
+image: /images/uploads/20250402_234759.jpg
+coverImage: ''
+galleryImages: []
+thumb: /images/uploads/20250402_234759.jpg
+hero: /images/uploads/20250402_234759.jpg
 tags:
   - ESP32
   - BLE
@@ -19,15 +28,8 @@ tags:
   - Firebase
   - Android Studio
   - Embedded C++
-projectType:
-  - Academic
-image: ''
-coverImage: ''
-galleryImages: []
-github: https://github.com/ac-pate/RFIDscannerApp
-demo: ''
-featured: false
-status: completed
+  - NFC
+  - Hardware Design
 ---
 This was the course project for COEN 390. It combined an embedded hardware product with an Android app and database storage.
 

@@ -1,9 +1,6 @@
 ---
 title: Canadian Engineering Competition (CEC) 2025
 description: Our crane-based dry dock lifted each boat in 2.6 s, against over 1 minute for the organizers' own run. No other team finished a cycle.
-hero: /images/uploads/copy-of-img_5391.JPG
-heroAlt: Our team of four standing together at the competition, one of us holding our robot.
-thumb: /images/uploads/copy-of-img_5391.JPG
 role: Programming and embedded control, team of 4
 with: Concordia team, representing Quebec
 stack: ESP32, C++, RemoteXY, servo motors
@@ -17,15 +14,17 @@ tags:
   - National Champion
   - Robotics
   - Hackathon
-image: /images/uploads/copy-of-img_5391.JPG
-coverImage: /images/uploads/copy-of-war_3735.jpg
-galleryImages:
-  - /images/uploads/copy-of-war_3735.jpg
-  - /images/uploads/copy-of-war_4786.JPG
-  - /images/uploads/img_20250318_001622_482.webp
 featured: true
 link: ''
 award: 1st place, national champions
+image: /images/uploads/copy-of-img_5391.JPG
+coverImage: /images/uploads/copy-of-war_3735.jpg
+galleryImages:
+  - /images/uploads/copy-of-war_4786.JPG
+  - /images/uploads/img_20250318_001622_482.webp
+thumb: /images/uploads/copy-of-img_5391.JPG
+hero: /images/uploads/copy-of-war_3735.jpg
+heroAlt: ''
 ---
 The Canadian Engineering Competition (CEC) is the national level of Canada's engineering competition circuit. After winning Englympic at the university level and placing 2nd at QEC at the provincial level, we flew to Halifax to represent Concordia and Quebec. We came home with 1st place, Concordia's first CEC win in decades.
 
@@ -61,3 +60,5 @@ The same team competed at all three levels.
 | Reliability | 100% | Not stated | 0% |
 
 The scoring was curved on performance. We got full points and every other team got zero. After the competition the organizers came over and told us they had not considered our approach when they designed the challenge.
+
+Sometimes the best solution is not the obvious one. Sometimes you just build a crane.

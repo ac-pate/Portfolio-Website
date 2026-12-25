@@ -1,9 +1,6 @@
 ---
 title: Autonomous hovercraft
 description: An autonomous hovercraft for the ENGR 290 class competition, built by a team of six that I led. A coordinator kept the craft for his office shelf.
-hero: /images/uploads/screenshot_20241011_143625_gallery.jpg
-heroAlt: The black 3D-printed hovercraft sitting on the tiled competition track between wooden walls.
-thumb: /images/uploads/screenshot_20241011_143625_gallery.jpg
 role: Team lead, team of 6
 with: ENGR 290, Concordia
 stack: C, Arduino, IMU, ultrasonic sensors, 3D printing
@@ -12,26 +9,31 @@ order: 20
 term: Winter 2024
 startDate: 2024-01-22
 endDate: 2024-05-01
+projectType:
+  - Academic
+github: ''
+demo: ''
+featured: false
+status: completed
+date: 2024-01-01
+image: /images/uploads/screenshot_20241011_143625_gallery.jpg
+coverImage: /images/uploads/screenshot-2024-04-14-175432.png
+galleryImages:
+  - /images/uploads/screenshot-2024-04-14-012848.png
+  - /images/uploads/20240325_191222.jpg
+thumb: /images/uploads/screenshot_20241011_143625_gallery.jpg
+hero: /images/uploads/screenshot-2024-04-14-175432.png
+heroAlt: ''
 tags:
   - C
   - Arduino
   - IMU
   - Ultrasonic Sensors
   - CAD
-  - 3D Printing
-projectType:
-  - Academic
-image: /images/uploads/screenshot_20241011_143625_gallery.jpg
-coverImage: ''
-galleryImages:
-  - /images/uploads/20240325_191222.jpg
-github: ''
-demo: ''
-featured: false
-status: completed
-date: 2024-01-01
+  - "3D Printing"
+  - GitHub
 ---
-ENGR 290 is Concordia's second-year team design course. The project: an autonomous hovercraft that gets through a walled course. It ran in the same term as Robowars 2024, so I came in with a head start from building Black Copy.
+ENGR 290 is the first introduction to robotics for engineering students at Concordia: microcontrollers, electronics, programming and mechanical design in one team project. The project: an autonomous hovercraft that gets through a walled course. It ran in the same term as Robowars 2024, so I came in with a head start from building Black Copy.
 
 ## What I built
 
@@ -49,4 +51,4 @@ Figure 1. The hovercraft in CAD.
 
 We missed the podium because of design flaws: the craft was a bit too large.
 
-One of the competition coordinators liked the design enough to take the hovercraft and keep it on his office shelf. It was not a prize.
+Several people called it the best-looking hovercraft in the competition. One of the competition coordinators liked the design enough to take the hovercraft and keep it on his office shelf. It was not a prize.

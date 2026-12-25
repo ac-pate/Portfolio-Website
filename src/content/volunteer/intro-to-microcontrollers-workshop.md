@@ -5,16 +5,17 @@ organization: IEEE Concordia
 startDate: 2025-01-30
 endDate: 2025-01-30
 description: I taught this 3-hour workshop that took beginners from their first blink sketch to controlling LED brightness from a phone over WiFi, covering GPIO, sensors and wireless communication.
-hero: /images/uploads/img_7005.JPG
 heroAlt: Teaching the workshop at the front of a classroom, pointing at the blackboard.
-thumb: /images/uploads/img_7005.JPG
 role: Sole instructor
 with: IEEE Concordia
 stack: ESP32, Arduino IDE, WiFi web server
+featured: false
 image: /images/uploads/img_7005.JPG
 coverImage: ''
 galleryImages: []
-featured: false
+thumb: /images/uploads/img_7005.JPG
+hero: /images/uploads/img_7005.JPG
+tags: []
 ---
 This was another IEEE Concordia bi-weekly workshop, an introduction to microcontrollers. We started from what a microcontroller is and ended with participants controlling LED brightness from their phones over WiFi.
 

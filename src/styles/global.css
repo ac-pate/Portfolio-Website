@@ -139,7 +139,7 @@ a { color: inherit; transition: color .15s, background-color .15s; }
 .prose p, .prose li { color: var(--ink); line-height: 1.6; }
 .prose p { margin: 0 0 1em; }
 .prose strong { font-weight: 500; }
-.prose a, figcaption a { color: var(--accent); text-decoration: none; }
+.prose a, figcaption a, .home-text p:not(.links) a, .row .tl-body a { color: var(--accent); text-decoration: none; }
 .prose a:hover, figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .prose ul, .prose ol { padding-left: 1.1em; margin: 0 0 1em; }
 .prose li { margin: .35em 0; }
@@ -254,8 +254,32 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .tl-body h2 { font: 500 17px/1.4 var(--text); letter-spacing: -.011em; margin: 20px 0 6px; }
 .tl-body li, .tl-body p { font-size: 17px; color: var(--ink2); line-height: 1.5; }
 
-/* Quote above the home intro and on the statement of purpose. Plain text, no rule or mark beside it. */
-.epigraph { margin: 28px 0 0; padding: 0; max-width: 30em; }
-.epigraph p { margin: 0; font: 400 21px/1.4 var(--text); font-style: italic; color: var(--ink); }
-.epigraph footer { margin-top: 6px; font-size: 15px; color: var(--ink3); }
+/* Quote from my statement of purpose: Times italic, on one line where the screen allows. */
+.epigraph { margin: 22px 0 0; padding: 0; }
+.epigraph p { margin: 0; font: italic 400 20px/1.35 "Times New Roman", Times, serif; color: var(--ink); max-width: none; }
+.epigraph footer { margin-top: 4px; font: 400 15px/1.4 "Times New Roman", Times, serif; color: var(--ink3); }
+@media (min-width: 735px) { .epigraph p { white-space: nowrap; font-size: 21px; } }
+@media (min-width: 1069px) { .epigraph p { font-size: 23px; } }
 .prose .epigraph { margin: 0 0 40px; }
+
+/* Rows: second line under the title, and rows without a picture. */
+.row.no-media { grid-template-columns: minmax(0, 1fr); }
+.row .row-sub { margin: 4px 0 0; color: var(--ink); font-size: 15px; }
+.row .tl-body { margin-top: 12px; }
+
+/* Tags at the foot of an entry: small, plain, out of the way. */
+.tags { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: var(--sec); font: 400 13px/1.5 var(--mono); max-width: var(--mid); }
+.tags span { color: var(--ink3); }
+.tags a { color: var(--ink2); text-decoration: none; }
+.tags a:hover { color: var(--ink); }
+.tags.all { margin-top: 32px; gap: 10px 22px; font-size: 14px; }
+.tags.all a span { margin-left: 6px; }
+
+/* Previous and next entry. */
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 56px; }
+.pager a { color: var(--ink); text-decoration: none; font: 600 19px/1.25 var(--display); }
+.pager a:hover { color: var(--ink2); }
+.pager a span { display: block; margin-bottom: 6px; font: 400 13px/1.4 var(--mono); color: var(--ink3); }
+.pager-next { text-align: right; }
+.pager + .next { margin-top: 40px; }
+@media print { .pager, .tags { display: none; } }

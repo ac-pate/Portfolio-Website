@@ -49,5 +49,7 @@
   {"key":"/crawlr/meet.mp4","src":"D:/Desktop/Concordia/COOP/Internship #2/crawlr-video/ieee-access/draft_outputs/full_hd/ieee_v28_sound_mix4_1080p.mp4","start":34.4,"duration":11.5,"mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":8},
   {"key":"/crawlr/inching.mp4","src":"D:/Desktop/Concordia/COOP/Internship #2/crawlr-video/ieee-access/draft_outputs/full_hd/ieee_v28_sound_mix4_1080p.mp4","start":24,"duration":10,"mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/crawlr/rl-spawn.mp4","src":"D:/Desktop/Concordia/COOP/Internship #2/crawlr-rl/out/10_showreel/scenes_v6/2_spawn.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":6},
-  {"key":"/crawlr/bogie.mp4","src":"D:/Desktop/Concordia/COOP/Internship #2/crawlr-rl/out/10_showreel/scenes_v6/4_bogie.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":3}
+  {"key":"/crawlr/bogie.mp4","src":"D:/Desktop/Concordia/COOP/Internship #2/crawlr-rl/out/10_showreel/scenes_v6/4_bogie.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":3},
+  {"key":"/images/uploads/animation_ins_vs_kalman_a2qvr9.gif","clipStart":3,"clipDur":18,"clipVf":"crop=616:386:1236:92,setpts=PTS/3"},
+  {"key":"/pdf/reference-letter-cuarl.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio_site/public/pdf/reference-letter-cuarl.pdf"}
 ]

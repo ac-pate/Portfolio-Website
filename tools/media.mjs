@@ -11,7 +11,9 @@
 //      Options: "mute": true (drop audio), "maxHeight": 720, "crf": 27, "start": s, "duration": s,
 //      "poster": seconds into the clip for the poster frame, "vf": extra ffmpeg filter applied first
 //      (for example a crop), "loop": true (plays muted in a loop like a GIF),
-//      "clipStart" / "clipDur": which part becomes the small looping thumbnail clip.
+//      "clipStart" / "clipDur" / "clipVf": which part becomes the small looping thumbnail clip
+//      (clipVf is a filter on the converted file, for example a crop or a speed-up).
+//      An entry with a key from the content files and no "src" only sets options for that file.
 //   3. tools/captured/*.mp4: screen recordings of animated figures from the project sites.
 // Outputs
 //   public/media/*            images as WebP (max 1600 px wide) plus a 560 px thumbnail,
@@ -49,7 +51,7 @@ for (const file of walk(path.join(ROOT, "src/content"))) {
   }
 }
 const extraFile = path.join(ROOT, "tools/media-extra.json");
-if (fs.existsSync(extraFile)) for (const e of JSON.parse(fs.readFileSync(extraFile, "utf8"))) jobs.set(e.key, e);
+if (fs.existsSync(extraFile)) for (const e of JSON.parse(fs.readFileSync(extraFile, "utf8"))) jobs.set(e.key, { ...jobs.get(e.key), ...e });
 
 // ---- helpers ----
 const slug = (key) => key.replace(/^\/+/, "").replace(/\.[^.]+$/, "")
@@ -97,7 +99,7 @@ async function video(job, name) {
 function clip(job, entry) {
   const out = entry.src.replace(/\.mp4$/, "-c.mp4");
   ff(["-ss", String(job.clipStart ?? 0), "-t", String(job.clipDur ?? 8), "-i", path.join(ROOT, "public", entry.src),
-    "-vf", "scale=560:-2,fps=20", "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-pix_fmt", "yuv420p", "-an",
+    "-vf", `${job.clipVf ? job.clipVf + "," : ""}scale=560:-2,fps=20`, "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-pix_fmt", "yuv420p", "-an",
     "-movflags", "+faststart", path.join(ROOT, "public", out)]);
   return out;
 }

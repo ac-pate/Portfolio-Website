@@ -1,9 +1,7 @@
 ---
 title: Englympic 2024
 description: A phone-controlled rescue robot built in 8 hours at Concordia's qualifier for the Quebec Engineering Competition. The win sent our team to provincials.
-hero: /images/uploads/20241026_171937.jpg
 heroAlt: Three small wheeled robots with wooden arms lined up on a black table at the competition.
-thumb: /images/uploads/20241026_171937.jpg
 role: Programming and embedded control, team of 4
 with: Concordia team
 stack: ESP8266, C++, RemoteXY, servo motors
@@ -18,12 +16,14 @@ tags:
   - Hackathon
   - ESP8266
   - Remote Control
-image: /images/uploads/20241026_171937.jpg
-coverImage: ''
-galleryImages: []
 featured: true
 link: ''
 award: 1st place
+image: /images/uploads/20241026_171937.jpg
+coverImage: ''
+galleryImages: []
+thumb: /images/uploads/20241026_171937.jpg
+hero: /images/uploads/20241026_171937.jpg
 ---
 Englympic is Concordia's internal engineering competition and the university-level qualifier for the Quebec Engineering Competition (QEC). The winner represents Concordia at provincials.
 

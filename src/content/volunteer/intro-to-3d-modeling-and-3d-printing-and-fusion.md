@@ -5,16 +5,17 @@ organization: IEEE Concordia
 startDate: 2024-10-16
 endDate: 2024-10-16
 description: A 3-hour workshop I taught on CAD fundamentals, the 3D printing workflow and print-in-place design. Each participant finished by designing a working wire holder.
-hero: none
 heroAlt: ''
-thumb: /images/uploads/20241008_211248.jpg
 role: Sole instructor
 with: IEEE Concordia
 stack: Fusion 360, slicer software, FDM 3D printing
-image: ''
+featured: false
+image: /images/uploads/20241008_211248.jpg
 coverImage: ''
 galleryImages: []
-featured: false
+thumb: /images/uploads/20241008_211248.jpg
+hero: /images/uploads/20241008_211248.jpg
+tags: []
 ---
 As VP Projects at IEEE Concordia, I volunteered to lead one of the bi-weekly technical workshops. This one took students with no CAD experience through the full 3D modeling and printing workflow, from Fusion 360 basics to a finished print.
 

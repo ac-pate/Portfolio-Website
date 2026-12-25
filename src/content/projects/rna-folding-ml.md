@@ -1,10 +1,7 @@
 ---
 title: RNA secondary structure prediction
 description: A DeepResUNet-Transformer hybrid for predicting which bases in an RNA sequence pair. It had the highest F1 score on both Kaggle leaderboards in a class of PhD and Master's students.
-hero: none
 heroAlt: ''
-thumb: /images/uploads/hybridrna_architecture.png
-thumbFit: contain
 role: Solo entry
 with: COEN 432, Concordia
 stack: PyTorch, Kaggle
@@ -13,6 +10,24 @@ order: 10
 term: Fall 2025
 startDate: 2025-10-01
 endDate: 2025-12-01
+projectType:
+  - Academic
+github: https://github.com/ac-pate/Evolutionary-Algorithms-and-Machine-Learning
+demo: ''
+featured: true
+status: completed
+date: 2025-09-01
+image: /images/uploads/hybridrna_architecture.png
+coverImage: /images/uploads/deepresunetse_architecture.png
+galleryImages:
+  - /images/uploads/training_metrics_deepresunetse.png
+  - /images/uploads/contact_map_comparison.png
+  - /images/uploads/batch_size_sweep_-fp16-_analysis.png
+  - /images/uploads/threshold_sweep_analysis.png
+  - /images/uploads/pos_weight_sweep_analysis.png
+  - /images/uploads/model_comparison.png
+thumb: /images/uploads/hybridrna_architecture.png
+hero: /images/uploads/deepresunetse_architecture.png
 tags:
   - PyTorch
   - U-Net
@@ -20,20 +35,8 @@ tags:
   - Transformers
   - Kaggle
   - Bioinformatics
-projectType:
-  - Academic
-image: /images/uploads/hybridrna_architecture.png
-coverImage: ''
-galleryImages:
-  - /images/uploads/training_metrics_deepresunetse.png
-  - /images/uploads/batch_size_sweep_-fp16-_analysis.png
-  - /images/uploads/threshold_sweep_analysis.png
-  - /images/uploads/pos_weight_sweep_analysis.png
-github: https://github.com/ac-pate/Evolutionary-Algorithms-and-Machine-Learning
-demo: ''
-featured: true
-status: completed
-date: 2025-09-01
+  - Machine Learning
+  - Python
 ---
 This was the course project for COEN 432 (Evolutionary Algorithms and Machine Learning), run as a Kaggle competition. Given an RNA sequence, a string of A, U, G and C nucleotides, the model has to predict how it folds: which bases pair with which. The output is a contact map. RNA structure determines function, so this prediction matters for drug design, genetic research and understanding disease mechanisms.
 

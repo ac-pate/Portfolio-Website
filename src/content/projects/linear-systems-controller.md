@@ -1,9 +1,7 @@
 ---
 title: State feedback control of a torsional plant
 description: State-feedback controllers and observers for a 2-DOF torsional apparatus that simulates satellite docking. ELEC 481 course project in modern control theory.
-hero: none
 heroAlt: ''
-thumb: /images/uploads/lab_ecp_equipment_girzoj.jpg
 role: ''
 with: ELEC 481 Linear Systems, Concordia
 stack: MATLAB, Simulink
@@ -21,14 +19,17 @@ tags:
   - PID
 projectType:
   - Academic
-image: ''
-coverImage: ''
 github: ''
 demo: ''
 report: ''
 featured: false
 status: completed
 date: 2025-09-01
+image: /images/uploads/lab_ecp_equipment_girzoj.jpg
+coverImage: /images/uploads/q8_3_pid_noise_comparison_pscxfq.png
+galleryImages: []
+thumb: /images/uploads/lab_ecp_equipment_girzoj.jpg
+hero: /images/uploads/q8_3_pid_noise_comparison_pscxfq.png
 ---
 This was the course project for ELEC 481 (Linear Systems), on control design with state-space methods.
 

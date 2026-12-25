@@ -1,9 +1,6 @@
 ---
 title: 6-axis robotic arm
 description: A modular, 3D-printed 6-axis arm built around a cycloidal actuator we designed, run on ROS 2 with Gazebo, MoveIt 2 and our own URDFs and controller interfaces.
-hero: /images/uploads/imrasage.png
-heroAlt: Render of the blue and black 6-axis arm on its round base.
-thumb: /images/uploads/imrasage.png
 role: Project lead, team of 6
 with: IEEE Concordia
 stack: ROS 2, MoveIt 2, Gazebo, ESP32, Jetson Nano, MediaPipe
@@ -11,22 +8,27 @@ order: 17
 term: Summer 2024
 startDate: 2024-07-25
 endDate: 2025-04-01
+projectType:
+  - IEEE Concordia
+github: ''
+demo: ''
+featured: false
+status: completed
+date: 2024-06-01
+image: /images/uploads/imrasage.png
+coverImage: /images/uploads/new.png
+galleryImages: []
+thumb: /images/uploads/imrasage.png
+hero: /images/uploads/new.png
+heroAlt: ''
 tags:
   - ROS 2
   - Python
   - Inverse Kinematics
   - Computer Vision
   - Jetson Nano
-  - 3D Printing
-projectType:
-  - IEEE Concordia
-image: /images/uploads/imrasage.png
-coverImage: ''
-github: ''
-demo: ''
-featured: false
-status: completed
-date: 2024-06-01
+  - "3D Printing"
+  - ROS2
 ---
 I led a team of 6 IEEE Concordia students building a 3D-printed 6-axis arm around a cycloidal actuator we designed. A cycloidal actuator is a compact gear reduction that gives high torque for its size. The team came from mechanical, electrical and software engineering.
 

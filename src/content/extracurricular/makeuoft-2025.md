@@ -1,9 +1,7 @@
 ---
 title: MakeUofT 2025
 description: My second year at Canada's largest make-a-thon. We built a hat that guides visually impaired users to objects by vibration, using depth sensing and voice commands.
-hero: /images/uploads/20250216_125707.jpg
 heroAlt: A monitor showing the depth camera's colour-coded depth map beside the camera view of people at the table, with a terminal below.
-thumb: /images/uploads/20250216_125707.jpg
 role: Team member
 with: Hackathon team
 stack: Intel RealSense, Jetson Nano, YOLO World, Whisper, Arduino Nano
@@ -12,6 +10,14 @@ startDate: 2025-02-15
 endDate: 2025-02-16
 type: competition
 location: University of Toronto, Toronto, ON
+featured: false
+link: https://github.com/ac-pate/MakeUofT
+award: ''
+image: /images/uploads/20250216_060005.jpg
+coverImage: /images/uploads/20250216_125707.jpg
+galleryImages: []
+thumb: /images/uploads/20250216_060005.jpg
+hero: /images/uploads/20250216_125707.jpg
 tags:
   - Intel RealSense
   - Jetson Nano
@@ -19,12 +25,8 @@ tags:
   - Whisper
   - Arduino Nano
   - Accessibility
-image: ''
-coverImage: /images/uploads/20250216_125707.jpg
-galleryImages: []
-featured: false
-link: https://github.com/ac-pate/MakeUofT
-award: ''
+  - OpenCV
+  - Hackathon
 ---
 I went back to MakeUofT for a second year. This time we built a wearable navigation aid for visually impaired users that combines depth sensing, object detection and haptic feedback, meaning guidance by vibration.
 

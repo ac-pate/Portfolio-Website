@@ -1,9 +1,7 @@
 ---
 title: Definitely Overkill, Robowars 2025
 description: A 3 kg sumo robot carrying a Jetson Orin Nano, an Intel RealSense depth camera, YOLO inference and brushless motors. I built it for fun as my second entry in Robowars 2025.
-hero: /images/uploads/20250517_010628.jpg
 heroAlt: A monitor showing the robot's camera view with a detection box around a yellow opponent robot, next to the matching depth map.
-thumb: /images/uploads/20250517_010628.jpg
 role: Solo build
 with: IEEE Concordia Robowars
 stack: Jetson Orin Nano, Intel RealSense, YOLO, OpenCV, ROS, Foxglove
@@ -11,6 +9,18 @@ order: 14
 term: Winter 2025
 startDate: 2025-01-01
 endDate: 2025-05-17
+projectType:
+  - Personal
+  - Competition
+github: https://github.com/ac-pate/Definitely-Overkill---Robowars-2025
+demo: ''
+featured: true
+status: completed
+image: /images/uploads/screenshot_2025-10-22_032938_zak7ne.png
+coverImage: /images/uploads/20250517_010628.jpg
+galleryImages: []
+thumb: /images/uploads/screenshot_2025-10-22_032938_zak7ne.png
+hero: /images/uploads/20250517_010628.jpg
 tags:
   - Jetson Orin Nano
   - Intel RealSense
@@ -18,16 +28,12 @@ tags:
   - Point Cloud
   - Brushless Motors
   - Foxglove
-projectType:
-  - Personal
-  - Competition
-image: ''
-coverImage: /images/uploads/20250517_010628.jpg
-galleryImages: []
-github: https://github.com/ac-pate/Definitely-Overkill---Robowars-2025
-demo: ''
-featured: true
-status: completed
+  - Robotics
+  - OpenCV
+  - Embedded Systems
+  - CAD
+  - "3D Printing"
+  - ROS
 ---
 Most sumo robots run on a microcontroller with IR sensors. I brought a Jetson Orin Nano, an Intel RealSense depth camera and YOLO object detection to a 3 kg sumo fight. It was my second entry in Robowars 2025, alongside Back with Vengeance. None of it was necessary. I built it for fun, to see what happens when modern AI hardware meets a classic robotics problem.
 

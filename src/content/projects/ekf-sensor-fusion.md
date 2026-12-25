@@ -1,9 +1,7 @@
 ---
 title: Extended Kalman filter for IMU and GNSS fusion
 description: An Extended Kalman Filter that fuses IMU and GNSS data to estimate vehicle position. Course project for Autonomy for Mobile Robots.
-hero: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
 heroAlt: Animated trajectory plots comparing the path from inertial data alone with the path from the Kalman filter.
-thumb: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
 role: Individual project
 with: Autonomy for Mobile Robots, Concordia
 stack: MATLAB
@@ -21,14 +19,17 @@ tags:
   - State Estimation
 projectType:
   - Academic
-image: ''
-coverImage: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
 github: ''
 demo: ''
 featured: true
 status: completed
 report: ''
 date: 2024-09-01
+image: /images/uploads/animation_pipeline_inspection.gif
+coverImage: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
+galleryImages: []
+thumb: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
+hero: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
 ---
 This was the course project for Autonomy for Mobile Robots (ELEC 473). I implemented an Extended Kalman Filter for sensor fusion, which means combining several noisy sensors into one better estimate.
 
@@ -40,4 +41,4 @@ The second part was the filter. I wrote the Extended Kalman Filter myself, fused
 
 Figure 1. The two pipeline inspection vehicles whose trajectories I reconstructed.
 
-The full method and results are in the report.
+

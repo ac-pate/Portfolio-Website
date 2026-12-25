@@ -382,7 +382,8 @@
   "thumb": "/media/single-arm-auto-demo-1-t.webp",
   "width": 260,
   "height": 462,
-  "duration": 17.8
+  "duration": 17.8,
+  "clip": "/media/single-arm-auto-demo-1-c.mp4"
  },
  "/images/uploads/20250604_000350.jpg": {
   "type": "image",
@@ -993,5 +994,9 @@
   "width": 1280,
   "height": 720,
   "duration": 6.5
+ },
+ "/pdf/reference-letter-cuarl.pdf": {
+  "type": "file",
+  "src": "/media/pdf-reference-letter-cuarl.pdf"
  }
 }

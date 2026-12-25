@@ -1,9 +1,7 @@
 ---
 title: IEEEXtreme 18.0
 description: My first hackathon, a 24-hour global programming competition organized by IEEE. I competed on a team, mostly in Python and C++.
-hero: none
 heroAlt: ''
-thumb: none
 role: Team member
 with: IEEE
 stack: Python, C++
@@ -18,12 +16,14 @@ tags:
   - C++
   - Algorithms
   - 24-Hour
-image: ''
-coverImage: ''
-galleryImages: []
 featured: false
 link: https://ieeextreme.org/
 award: ''
+image: ''
+coverImage: ''
+galleryImages: []
+thumb: none
+hero: none
 ---
 IEEEXtreme is a global programming competition organized by IEEE. It runs for 24 hours straight, at the same time in every time zone. Teams of students solve algorithmic problems that are released progressively and get harder, with points based on difficulty and solve time, against thousands of teams worldwide.
 

@@ -1,9 +1,7 @@
 ---
 title: First policies on an SO-101 arm
 description: A summer spent on imitation learning, VLA models and the Hugging Face LeRobot tools, to understand how robots learn from human demonstration. It became the starting point for MIMIC.
-hero: none
 heroAlt: ''
-thumb: /images/uploads/20250604_000350.jpg
 role: One of 2, no fixed roles
 with: Personal project with a friend
 stack: LeRobot, Hugging Face, PyTorch, ACT
@@ -11,6 +9,17 @@ order: 13
 term: Summer 2025
 startDate: 2025-05-18
 endDate: 2025-07-26
+projectType:
+  - Personal
+github: ''
+demo: ''
+featured: true
+status: completed
+image: /images/uploads/single-arm-auto-demo-1.gif
+coverImage: /images/uploads/20250604_000350.jpg
+galleryImages: []
+thumb: /images/uploads/single-arm-auto-demo-1.gif
+hero: /images/uploads/20250604_000350.jpg
 tags:
   - LeRobot
   - Hugging Face
@@ -18,15 +27,8 @@ tags:
   - ACT
   - VLA
   - PyTorch
-projectType:
-  - Personal
-image: ''
-coverImage: ''
-galleryImages: []
-github: ''
-demo: ''
-featured: true
-status: completed
+  - Computer Vision
+  - Machine Learning
 ---
 The day after Robowars 2025 ended, a friend and I started this project. There was no competition deadline and no course requirement. We wanted to understand how current robots learn from human demonstrations, and we spent the summer on imitation learning, vision-language-action (VLA) models and the tools that make them accessible.
 

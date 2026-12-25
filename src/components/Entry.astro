@@ -1,18 +1,19 @@
 ---
 // Detail page body shared by projects, jobs and activities:
 // title block with facts beside it, buttons, one hero image or video, the markdown body,
-// then up to 9 extra photos.
+// then up to 9 extra photos, the tags, and links to the previous and next entry.
 import Figure from "./Figure.astro";
-import { getMedia } from "../site";
+import { getMedia, tagSlug } from "../site";
 
 interface Props {
   meta?: string; title: string; lede?: string;
   facts?: { label: string; value: string }[];
   buttons?: { label: string; href: string }[];
   hero?: string; heroAlt?: string; gallery?: string[];
-  back: { label: string; href: string }; next?: { label: string; href: string };
+  tags?: string[];
+  back: { label: string; href: string }; next?: { label: string; href: string }; prev?: { label: string; href: string };
 }
-const { meta, title, lede, facts = [], buttons = [], hero, heroAlt, gallery = [], back, next } = Astro.props;
+const { meta, title, lede, facts = [], buttons = [], hero, heroAlt, gallery = [], tags = [], back, next, prev } = Astro.props;
 const h = hero === "none" ? undefined : getMedia(hero);
 const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.type === "image").slice(0, 9);
 // Portrait media gets a narrow column so it does not fill the screen; landscape runs full width.
@@ -42,8 +43,12 @@ const heroSize = h && (h.height ?? 0) > (h.width ?? 1) ? "tall" : "wide";
       </div>
     </section>
   )}
-  <p class="wrap next">
-    {next && <a href={next.href}><span>Next </span>{next.label}</a>}
-    <a href={back.href}>{back.label}</a>
-  </p>
+  {tags.length > 0 && (
+    <p class="wrap tags"><span>Tags</span>{tags.map((t) => <a href={`/tags/${tagSlug(t)}`}>{t}</a>)}</p>
+  )}
+  <nav class="wrap pager" aria-label="More entries">
+    {prev ? <a class="pager-prev" href={prev.href}><span>Previous</span>{prev.label}</a> : <span></span>}
+    {next ? <a class="pager-next" href={next.href}><span>Next</span>{next.label}</a> : <span></span>}
+  </nav>
+  <p class="wrap next"><a href={back.href}>{back.label}</a></p>
 </article>

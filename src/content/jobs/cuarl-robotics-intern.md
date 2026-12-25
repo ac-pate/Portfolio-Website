@@ -5,12 +5,18 @@ location: Montreal, QC
 startDate: 2025-05-01
 endDate: 2026-09-04
 description: Teleoperation, onboard pose tracking, a wheel sinkage tool and a reinforcement learning simulation for CRAWLR, a wheel-legged rover built to study locomotion in soft planetary soil.
-hero: /images/uploads/20250806_180732-1.gif
-heroAlt: Me crouching beside the CRAWLR rover on the lab floor while it moves under teleoperation.
-thumb: /images/uploads/20250806_180732-1.gif
 role: Research intern, then research assistant
 with: Dr. Krzysztof Skonieczny
 stack: ROS 2, ros2_control, MoveIt 2, Gazebo, ZED SDK, OpenCV
+type: research
+featured: true
+term: Summer 2025 to Summer 2026
+image: /images/uploads/20250806_180732-1.gif
+coverImage: /images/uploads/screenshot_2025-06-12_173712_vbkktl.png
+galleryImages: []
+thumb: /images/uploads/20250806_180732-1.gif
+hero: /images/uploads/screenshot_2025-06-12_173712_vbkktl.png
+heroAlt: ''
 technologies:
   - ROS 2
   - Python
@@ -22,13 +28,7 @@ technologies:
   - Xacro
   - Docker
   - OpenCV
-type: research
-image: /images/uploads/20250806_180732-1.gif
-coverImage: ''
-galleryImages:
-  - /images/uploads/20250827_191149.jpg
-featured: true
-term: Summer 2025 to Summer 2026
+  - ROS2
 ---
 CRAWLR (Concordia Robotic Articulated Wheel-Legged Rover) is a rover at Concordia's Aerospace Robotics Lab, built to study ways of moving through soft soil where ordinary wheels sink. It has 16 actuators. I joined Dr. Krzysztof Skonieczny's lab as an intern in May 2025, stayed on part time through the fall, came back for a research assistant contract in August 2026, and have kept working on the rover since.
 

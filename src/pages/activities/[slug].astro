@@ -4,13 +4,14 @@ import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Entry from "../../components/Entry.astro";
 import LoopVideos from "../../components/LoopVideos.astro";
-import { dateRange } from "../../site";
+import { byNewest, dateRange, entryTags } from "../../site";
 
 export async function getStaticPaths() {
   const a = await getCollection("extracurricular"), b = await getCollection("volunteer");
-  return [...a, ...b].map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  const all = [...a.sort(byNewest), ...b.sort(byNewest)]; // same order as the Activities page
+  return all.map((entry, i) => ({ params: { slug: entry.id }, props: { entry, prev: all[i - 1], next: all[i + 1] } }));
 }
-const { entry } = Astro.props;
+const { entry, prev, next } = Astro.props;
 const d = entry.data as any;
 const { Content } = await render(entry);
 const facts = [
@@ -23,7 +24,9 @@ const buttons = d.link && /^https?:/.test(d.link) ? [{ label: "Event page", href
 ---
 <Base title={d.title} description={d.description}>
   <Entry title={d.title} lede={d.description} facts={facts} buttons={buttons} hero={d.hero || d.coverImage || d.image} heroAlt={d.heroAlt}
-    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All activities", href: "/activities" }}>
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All activities", href: "/activities" }}
+    tags={entryTags(d)} prev={prev && { label: prev.data.title, href: `/activities/${prev.id}` }}
+    next={next && { label: next.data.title, href: `/activities/${next.id}` }}>
     <Content />
   </Entry>
   <LoopVideos />

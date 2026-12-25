@@ -1,0 +1,30 @@
+---
+// One entry in a list: thumbnail on the left, text on the right. Used for projects, experience,
+// activities and tag pages. A video thumbnail plays as a short silent loop while on screen
+// (the page must include LoopVideos). `thumb` is a media key; "none" or empty gives a text-only row.
+import { getMedia } from "../site";
+
+interface Props {
+  href?: string; thumb?: string; fit?: string; meta?: string; title: string; sub?: string; description?: string;
+  links?: { label: string; href: string }[];
+}
+const { href, thumb, fit = "cover", meta, title, sub, description, links = [] } = Astro.props;
+const m = thumb && thumb !== "none" ? getMedia(thumb) : undefined;
+---
+<article class:list={["row", { "no-media": !m }]}>
+  {m && (
+    <a class="row-media" href={href} tabindex="-1" aria-hidden="true">
+      {m.clip
+        ? <video class={fit} data-loop muted loop playsinline preload="none" poster={m.thumb} width="560" height="350"><source src={m.clip} type="video/mp4"></video>
+        : <img class={fit} src={m.thumb} width="560" height="350" alt="" loading="lazy" decoding="async">}
+    </a>
+  )}
+  <div>
+    {meta && <p class="t-meta">{meta}</p>}
+    <h3 class="t-sub">{href ? <a href={href}>{title}</a> : title}</h3>
+    {sub && <p class="row-sub">{sub}</p>}
+    {description && <p>{description}</p>}
+    <slot />
+    {links.length > 0 && <p class="row-links">{links.map((l) => <a href={l.href}>{l.label}</a>)}</p>}
+  </div>
+</article>

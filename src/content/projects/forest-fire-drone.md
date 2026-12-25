@@ -1,9 +1,7 @@
 ---
 title: Hovering drone
 description: An IEEE Concordia drone that began as a competition entry and ended as an autonomous hovering platform. We learned ArduPilot, optical flow and PID tuning on the way.
-hero: /images/uploads/img_9980.jpg
 heroAlt: Two students holding the drone and its controller at an outdoor booth on campus.
-thumb: /images/uploads/20240922_065554.jpg
 role: One of 2 main builders, team of 4
 with: IEEE Concordia
 stack: ArduPilot, optical flow sensor, PID tuning
@@ -20,20 +18,22 @@ tags:
 projectType:
   - Personal
   - IEEE Concordia
-image: /images/uploads/20241001_221609.jpg
-coverImage: /images/uploads/img_9980.jpg
-galleryImages:
-  - /images/uploads/20241001_221609.jpg
-  - /images/uploads/20240801_161751.jpg
-  - /images/uploads/20240801_162018.jpg
-  - /images/uploads/20240824_094925.jpg
-  - /images/uploads/20240922_065409.jpg
-  - /images/uploads/20250208_160918.jpg
 github: ''
 demo: ''
 featured: true
 status: completed
 date: 2024-07-01
+image: /images/uploads/20241001_221609.jpg
+coverImage: /images/uploads/img_9980.jpg
+galleryImages:
+  - /images/uploads/20240801_161751.jpg
+  - /images/uploads/20240801_162018.jpg
+  - /images/uploads/20240824_094925.jpg
+  - /images/uploads/20240922_065409.jpg
+  - /images/uploads/20240922_065554.jpg
+  - /images/uploads/20250208_160918.jpg
+thumb: /images/uploads/20241001_221609.jpg
+hero: /images/uploads/img_9980.jpg
 ---
 This project started as an entry for the NARC UAV competition: a forest fire prevention drone with autonomous mission planning. To compete we needed drone licenses, competition applications and funding to send a team to Ontario. None of that came through, so we cut the scope to something we could finish: a stable platform that hovers on its own.
 

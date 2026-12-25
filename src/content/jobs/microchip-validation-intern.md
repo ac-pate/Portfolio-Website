@@ -6,9 +6,7 @@ term: Fall 2024
 startDate: 2024-09-03
 endDate: 2024-12-20
 description: Validated hardware for 800G Ethernet PHYs with 112G PAM4 SerDes, the chips behind high-speed data center links.
-hero: /images/uploads/20241004_100549.jpg
 heroAlt: A desk with three monitors and a whiteboard with a block diagram sketched on it.
-thumb: /images/uploads/20241220_165225.jpg
 role: Co-op intern
 with: ''
 stack: Pytest, SystemVerilog, Jenkins, Bitbucket, Linux
@@ -20,13 +18,14 @@ technologies:
   - CI/CD
   - Jenkins
 type: internship
+featured: true
 image: /images/uploads/20241220_165225.jpg
 coverImage: /images/uploads/20241004_100549.jpg
 galleryImages:
-  - /images/uploads/20241220_165225.jpg
   - /images/uploads/20241213_074714.jpg
   - /images/uploads/20241220_151604.jpg
-featured: true
+thumb: /images/uploads/20241220_165225.jpg
+hero: /images/uploads/20241004_100549.jpg
 ---
 I spent the Fall 2024 co-op term at Microchip Technology in Montreal.
 

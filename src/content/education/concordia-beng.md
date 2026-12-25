@@ -21,6 +21,11 @@ coursework:
   - Digital Electronics
   - Probability & Statistics
 image: /images/uploads/concordia.png
+coverImage: ''
+galleryImages: []
+thumb: /images/uploads/concordia.png
+hero: /images/uploads/concordia.png
+tags: []
 ---
 ## Competitions and awards
 
@@ -28,7 +33,6 @@ image: /images/uploads/concordia.png
 - 2nd place, QEC 2025 (Quebec Engineering Competition)
 - 1st place, Englympic 2024 (QEC qualifiers)
 - 4th place, Robowars 2024 (autonomous sumo robot)
-- 3rd place, autonomous hovercraft class competition
 - IEEEXtreme 18.0, global 24-hour programming competition
 
 ## Relevant courses

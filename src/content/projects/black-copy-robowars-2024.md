@@ -1,9 +1,6 @@
 ---
 title: Black Copy, Robowars 2024
 description: My first robotics project. I built this autonomous sumo robot solo, from CAD to code, and it placed 4th at Robowars 2024.
-hero: /images/uploads/20240317-p1933148.jpg
-heroAlt: Black Copy, a black 3D-printed sumo robot with its name embossed on the front and two motors on top.
-thumb: /images/uploads/20240317-p1933148.jpg
 role: Solo build
 with: IEEE Concordia Robowars
 stack: C++, PWM motor control, CAD, 3D printing
@@ -11,23 +8,27 @@ order: 21
 term: Winter 2024
 startDate: 2024-01-23
 endDate: 2024-03-23
+projectType:
+  - Personal
+  - Competition
+github: https://github.com/ac-pate/Black-Copy----Autonomous-SumoBot
+demo: ''
+featured: false
+status: completed
+image: /images/uploads/20240317-p1933148.jpg
+coverImage: /images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg
+galleryImages: []
+thumb: /images/uploads/20240317-p1933148.jpg
+hero: /images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg
+heroAlt: ''
 tags:
   - C++
   - PWM
   - Motor Control
   - Embedded Systems
   - CAD
-  - 3D Printing
-projectType:
-  - Personal
-  - Competition
-image: /images/uploads/20240317-p1933148.jpg
-coverImage: ''
-galleryImages: []
-github: https://github.com/ac-pate/Black-Copy----Autonomous-SumoBot
-demo: ''
-featured: false
-status: completed
+  - "3D Printing"
+  - Robotics
 ---
 Black Copy was my first robotics project: an autonomous sumo robot for Robowars 2024. Teams are the norm at Robowars. I built this one alone, and did the mechanical design, the electronics and the programming myself. It was ambitious and chaotic, and it was my way into robotics, embedded systems and engineering competitions.
 

@@ -1,9 +1,6 @@
 ---
 title: Robowars 2024
 description: My first robotics competition. I entered solo with Black Copy, a sumo robot I built with no prior experience.
-hero: /images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg
-heroAlt: Black Copy in the sumo ring at Robowars 2024 with the crowd standing around it.
-thumb: /images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg
 role: Solo entry
 with: IEEE Concordia
 stack: C++, PWM motor control, CAD, 3D printing
@@ -18,12 +15,15 @@ tags:
   - Autonomous
   - Embedded Systems
   - Solo Build
-image: /images/uploads/website-2-0-2.png
-coverImage: ''
-galleryImages: []
 featured: false
 link: ''
 award: 4th place
+image: /images/uploads/website-2-0-2.png
+coverImage: ''
+galleryImages: []
+thumb: /images/uploads/website-2-0-2.png
+hero: /images/uploads/website-2-0-2.png
+heroAlt: ''
 ---
 Robowars is IEEE Concordia's annual autonomous sumo robot competition. Two robots face off in a ring, and the goal is to push the opponent out or be the last one standing.
 

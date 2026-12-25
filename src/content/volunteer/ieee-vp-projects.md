@@ -5,22 +5,23 @@ organization: IEEE Concordia Student Branch
 startDate: 2024-05-01
 endDate: 2025-05-01
 description: I started 6 club projects and 4 competition teams and raised about $11,000 for them.
-hero: /images/uploads/20241023_215846.jpg
-heroAlt: The IEEE Concordia lab bench at night with a lit sign spelling the club's name in rainbow colours.
-thumb: /images/uploads/20241023_215846.jpg
 role: Vice President of Projects
 with: IEEE Concordia Student Branch
 stack: ''
+featured: true
 image: /images/uploads/20241023_215846.jpg
 coverImage: /images/uploads/DSCF3078.JPG
 galleryImages:
-  - /images/uploads/DSCF3024.JPG
-  - /images/uploads/DSCF3078.JPG
-  - /images/uploads/img_6946.JPG
-  - /images/uploads/20250201_122258.jpg
   - /images/uploads/20241102_140321.jpg
   - /images/uploads/20250121_211857.jpg
-featured: true
+  - /images/uploads/20250201_122258.jpg
+  - /images/uploads/20250131_231039.jpg
+  - /images/uploads/DSCF3024.JPG
+  - /images/uploads/img_6946.JPG
+thumb: /images/uploads/20241023_215846.jpg
+hero: /images/uploads/DSCF3078.JPG
+heroAlt: ''
+tags: []
 ---
 From May 2024 to May 2025 I ran IEEE Concordia's technical projects. I created projects, recruited teams, found the funding and mentored students, from first-years learning to solder to senior students leading their own teams.
 

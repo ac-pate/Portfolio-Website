@@ -4,13 +4,13 @@ import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Entry from "../../components/Entry.astro";
 import LoopVideos from "../../components/LoopVideos.astro";
-import { byOrder, dateRange, getMedia } from "../../site";
+import { byOrder, dateRange, entryTags, getMedia } from "../../site";
 
 export async function getStaticPaths() {
   const all = (await getCollection("projects")).sort(byOrder);
-  return all.map((project, i) => ({ params: { slug: project.id }, props: { project, next: all[i + 1] } }));
+  return all.map((project, i) => ({ params: { slug: project.id }, props: { project, prev: all[i - 1], next: all[i + 1] } }));
 }
-const { project, next } = Astro.props;
+const { project, prev, next } = Astro.props;
 const d = project.data;
 const { Content } = await render(project);
 const facts = [
@@ -29,6 +29,7 @@ const hero = d.hero || d.video || d.coverImage || d.image;
 <Base title={d.title} description={d.description} image={getMedia(d.coverImage)?.type === "image" ? getMedia(d.coverImage)?.src : undefined}>
   <Entry title={d.title} lede={d.description} facts={facts} buttons={buttons} hero={hero} heroAlt={d.heroAlt}
     gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All projects", href: "/projects" }}
+    tags={entryTags(d)} prev={prev && { label: prev.data.title, href: `/projects/${prev.id}` }}
     next={next && { label: next.data.title, href: `/projects/${next.id}` }}>
     <Content />
   </Entry>

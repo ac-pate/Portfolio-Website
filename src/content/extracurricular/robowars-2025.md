@@ -1,9 +1,7 @@
 ---
 title: Robowars 2025
 description: I entered two sumo robots. One ran a state machine on a Teensy, the other ran YOLO on a Jetson with a depth camera.
-hero: /images/uploads/20250517_105750.jpg
 heroAlt: The black sumo ring at Robowars 2025 seen from above, with two robots on it and spectators behind a barrier.
-thumb: /images/uploads/20250517_105750.jpg
 role: Solo entry, 2 robots
 with: IEEE Concordia
 stack: Teensy 4.0, VESC, Jetson Orin Nano, Intel RealSense, YOLO
@@ -12,6 +10,14 @@ startDate: 2025-05-17
 endDate: 2025-05-17
 type: competition
 location: Concordia University, Montreal
+featured: true
+link: ''
+award: ''
+image: /images/uploads/20250517_105750.jpg
+coverImage: ''
+galleryImages: []
+thumb: /images/uploads/20250517_105750.jpg
+hero: /images/uploads/20250517_105750.jpg
 tags:
   - Sumo
   - Autonomous
@@ -19,12 +25,7 @@ tags:
   - Computer Vision
   - Embedded Systems
   - CAD
-image: /images/uploads/20250517_105750.jpg
-coverImage: ''
-galleryImages: []
-featured: true
-link: ''
-award: ''
+  - Robotics
 ---
 Robowars is IEEE Concordia's annual autonomous sumo robot competition. After learning the basics with Black Copy in 2024, I came back with two robots.
 
@@ -38,4 +39,4 @@ Robowars is IEEE Concordia's annual autonomous sumo robot competition. After lea
 | Sensing | ToF distance sensors | RGB-D camera + YOLO |
 | Control | State machine | ML inference pipeline |
 
-Both robots competed. I have no placing to report for either one. Building them in parallel showed me the tradeoffs between classical embedded control and a learned perception pipeline at first hand. Running two builds at once was also more than I could handle well.
+Both robots competed and performed well. They were two stages of my learning: one refined the traditional approach, and the other explored what is possible with modern AI hardware. Building them in parallel showed me the tradeoffs between classical embedded control and a learned perception pipeline at first hand. Running two builds at once was also more than I could handle well.

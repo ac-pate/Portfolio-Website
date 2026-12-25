@@ -1,7 +1,9 @@
 ---
-// Work experience and education as one plain dated list each.
+// Work experience and education, each entry with its thumbnail.
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
+import Row from "../../components/Row.astro";
+import LoopVideos from "../../components/LoopVideos.astro";
 import { byNewest, dateRange } from "../../site";
 
 const jobs = (await getCollection("jobs")).sort(byNewest);
@@ -9,34 +11,21 @@ const schools = await Promise.all((await getCollection("education")).sort(byNewe
 ---
 <Base title="Experience" description="Research, industry and teaching experience of Achal Patel.">
   <header class="wrap p-head"><h1 class="t-page">Experience</h1></header>
-  <section class="wrap section" style="padding-top:56px">
+  <section class="wrap group">
     <h2 class="t-sec">Work</h2>
-    <ol class="tl">
-      {jobs.map((j) => (
-        <li>
-          <p class="t-meta">{dateRange(j.data.startDate, j.data.endDate, true)}</p>
-          <div>
-            <h3><a href={`/experience/${j.id}`}>{j.data.title}</a></h3>
-            <p class="tl-org">{[j.data.company, j.data.location].filter(Boolean).join(" · ")}</p>
-            <p>{j.data.description}</p>
-          </div>
-        </li>
-      ))}
-    </ol>
+    {jobs.map((j) => (
+      <Row href={`/experience/${j.id}`} thumb={j.data.thumb || j.data.image || j.data.coverImage} meta={dateRange(j.data.startDate, j.data.endDate, true)}
+        title={j.data.title} sub={[j.data.company, j.data.location].filter(Boolean).join(" · ")} description={j.data.description} />
+    ))}
   </section>
-  <section class="wrap section">
+  <section class="wrap group">
     <h2 class="t-sec">Education</h2>
-    <ol class="tl">
-      {schools.map((s) => (
-        <li>
-          <p class="t-meta">{dateRange(s.data.startDate, s.data.endDate, true)}</p>
-          <div>
-            <h3>{[s.data.degree, s.data.field].filter(Boolean).join(", ")}</h3>
-            <p class="tl-org">{[s.data.institution, s.data.location].filter(Boolean).join(" · ")}</p>
-            <div class="prose tl-body"><s.Body /></div>
-          </div>
-        </li>
-      ))}
-    </ol>
+    {schools.map((s) => (
+      <Row thumb={s.data.thumb || s.data.image} fit="contain" meta={dateRange(s.data.startDate, s.data.endDate, true)}
+        title={[s.data.degree, s.data.field].filter(Boolean).join(", ")} sub={[s.data.institution, s.data.location].filter(Boolean).join(" · ")}>
+        <div class="prose tl-body"><s.Body /></div>
+      </Row>
+    ))}
   </section>
+  <LoopVideos />
 </Base>

@@ -1,0 +1,12 @@
+---
+// Every tag, most used first.
+import Base from "../../layouts/Base.astro";
+import { tagIndex } from "./_all";
+const tags = await tagIndex();
+---
+<Base title="Tags" description="Tools and topics across Achal Patel's projects and experience.">
+  <header class="wrap p-head">
+    <h1 class="t-page">Tags</h1>
+    <p class="tags all">{tags.map((t) => <a href={`/tags/${t.slug}`}>{t.name}<span>{t.items.length}</span></a>)}</p>
+  </header>
+</Base>

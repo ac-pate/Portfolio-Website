@@ -1,9 +1,7 @@
 ---
 title: Black Copy Back with Vengeance, Robowars 2025
 description: The sequel to my first sumo robot, rebuilt with brushless motors on VESCs, a Teensy 4.0, Time-of-Flight sensors and a finite state machine.
-hero: none
 heroAlt: ''
-thumb: /images/uploads/screenshot-2025-02-20-090218.png
 role: Solo build
 with: IEEE Concordia Robowars
 stack: Teensy 4.0, VESC, embedded C++, Time-of-Flight sensors, Fusion 360
@@ -11,6 +9,19 @@ order: 15
 term: Winter 2025
 startDate: 2024-11-01
 endDate: 2025-05-17
+projectType:
+  - Personal
+  - Competition
+github: ''
+demo: ''
+featured: true
+status: completed
+date: 2025-02-01
+image: /images/uploads/screenshot-2025-02-20-090218.png
+coverImage: ''
+galleryImages: []
+thumb: /images/uploads/screenshot-2025-02-20-090218.png
+hero: /images/uploads/screenshot-2025-02-20-090218.png
 tags:
   - Teensy 4.0
   - VESC
@@ -18,15 +29,8 @@ tags:
   - Time of Flight
   - State Machine
   - Embedded C++
-projectType:
-  - Personal
-  - Competition
-image: ''
-github: ''
-demo: ''
-featured: true
-status: completed
-date: 2025-02-01
+  - CAD
+  - Advanced 3D Printing
 ---
 After learning the basics on my first sumo robot, I rebuilt Black Copy from the ground up and upgraded every subsystem. It was one of two robots I entered in Robowars 2025. Definitely Overkill went the computer vision route. This one was about clean state machine logic, responsive sensors and brushless power.
 

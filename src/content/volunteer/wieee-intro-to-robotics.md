@@ -5,16 +5,17 @@ organization: IEEE Concordia x Women in Engineering (WIE)
 startDate: 2025-10-11
 endDate: 2025-10-11
 description: A beginner robot racing competition with over 120 participants. I designed and taught the robotics crash course, wrote the sample code and helped shape the format.
-hero: /images/uploads/img_5381.JPG
 heroAlt: Presenting a slide on pulse width modulation at the front of a lecture hall during the kickoff workshop.
-thumb: /images/uploads/img_5381.JPG
 role: Technical lead and workshop instructor
 with: IEEE Concordia and Women in Engineering
 stack: ESP8266, ESP32, RemoteXY
+featured: true
 image: /images/uploads/img_5381.JPG
 coverImage: ''
 galleryImages: []
-featured: true
+thumb: /images/uploads/img_5381.JPG
+hero: /images/uploads/img_5381.JPG
+tags: []
 ---
 Formula WIEEE was a beginner robotics competition co-hosted by IEEE Concordia and Women in Engineering. The name is a mashup of "WIE" and "IEEE", and the theme was inspired by F1. Teams had four weeks to build phone-controlled racing cars from provided kits. Over 120 people took part.
 

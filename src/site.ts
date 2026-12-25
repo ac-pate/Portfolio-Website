@@ -55,3 +55,12 @@ export const clock = (s = 0) => `${Math.floor(s / 60)}:${String(Math.round(s % 6
 /** Projects in display order: hand-set `order` first, then newest first. */
 export const byOrder = <T extends { data: { order: number; startDate?: Date; endDate?: Date; date?: Date } }>(a: T, b: T) =>
   a.data.order - b.data.order || byNewest(a, b);
+
+// Tags. An entry's tags are its `tags` (projects, activities) or `technologies` (jobs).
+// Every tag links to /tags/<slug>, which lists everything that carries it.
+export const tagSlug = (t: string) => t.toLowerCase().replace(/\+/g, "p").replace(/#/g, "sharp").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").replace(/^ros-?2$/, "ros2");
+export const entryTags = (d: any): string[] => {
+  const seen = new Set<string>();
+  return [...(d.tags ?? []), ...(d.technologies ?? [])].map((t: any) => String(t).trim())
+    .filter((t) => t && tagSlug(t) && !seen.has(tagSlug(t)) && !!seen.add(tagSlug(t)));
+};

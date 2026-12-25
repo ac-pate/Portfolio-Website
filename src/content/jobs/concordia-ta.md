@@ -6,9 +6,6 @@ term: Summer 2024
 startDate: 2024-05-01
 endDate: 2026-06-30
 description: Labs, tutorials and marking for SOEN 228 System Hardware, COEN 313 Digital Systems Design II and MIAE 215 Programming for Mechanical and Industrial Engineers, from Summer 2024 to Summer 2026.
-hero: /images/uploads/img_7778_jbumzr.jpg
-heroAlt: Hands wiring a breadboard circuit during a lab session.
-thumb: /images/uploads/img_7778_jbumzr.jpg
 role: Lab instructor, tutor and marker
 with: ''
 stack: VHDL, C++, FPGA, breadboard digital logic
@@ -19,11 +16,13 @@ technologies:
   - FPGA
   - Microcontrollers
 type: part-time
+featured: true
 image: /images/uploads/img_7778_jbumzr.jpg
 coverImage: /images/uploads/IMG_7789.JPG
-galleryImages:
-  - /images/uploads/IMG_7789.JPG
-featured: true
+galleryImages: []
+thumb: /images/uploads/img_7778_jbumzr.jpg
+hero: /images/uploads/IMG_7789.JPG
+heroAlt: ''
 ---
 I worked as a teaching assistant at Concordia from Summer 2024 to Summer 2026, across three courses.
 

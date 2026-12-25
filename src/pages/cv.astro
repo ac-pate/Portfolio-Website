@@ -4,26 +4,28 @@
 // Skills and awards are written by hand below.
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
-import { byNewest, byOrder, dateRange, year } from "../site";
+import { byNewest, byOrder, dateRange, getMedia, year } from "../site";
 
 const PDF = "https://github.com/ac-pate/LaTeX-Resume/releases/latest/download/resume.pdf";
+const letter = getMedia("/pdf/reference-letter-cuarl.pdf")?.src; // carried over from the old site
 const jobs = (await getCollection("jobs")).sort(byNewest);
 const schools = (await getCollection("education")).sort(byNewest);
 const projects = (await getCollection("projects")).sort(byOrder).slice(0, 5);
 const awards = (await getCollection("extracurricular")).filter((c) => c.data.award).sort(byNewest);
 const skills = [
   ["Languages", "Python, C and C++, Bash, MATLAB, VHDL, SystemVerilog"],
-  ["Robotics", "ROS 2, ros2_control, MoveIt 2, Nav2, Gazebo, URDF, LeRobot, ArduPilot"],
-  ["Learning", "PyTorch, Hugging Face, imitation learning, vision-language-action models, reinforcement learning"],
-  ["Perception", "Kalman filtering and sensor fusion, stereo vision, ArUco tracking, OpenCV, ZED and RealSense cameras"],
-  ["Embedded", "ESP32, STM32, Teensy, Jetson, FPGA, CAN, SPI, I2C, UART, BLE, MQTT"],
-  ["Tools", "Linux, Git, Docker, Fusion 360, KiCad, 3D printing"],
+  ["Robotics", "ROS 2, ros2_control, ros2_canopen, MoveIt 2, Nav2, Gazebo, URDF and Xacro, LeRobot, ArduPilot"],
+  ["Learning", "PyTorch, TensorFlow, Hugging Face, imitation learning and behaviour cloning, vision-language-action models, reinforcement learning, transformers, YOLO"],
+  ["Perception", "Kalman filtering (EKF, UKF) and sensor fusion, SLAM, visual odometry, stereo vision, point clouds, ArUco tracking, OpenCV, ZED and RealSense cameras"],
+  ["Embedded", "ESP32, STM32, Teensy, Arduino, Raspberry Pi, Jetson, Coral TPU, FPGA, VESC and motor drivers, encoders"],
+  ["Protocols", "CAN, SPI, I2C, UART, Ethernet, MQTT, BLE, WiFi, Zigbee"],
+  ["Tools", "Linux, Git, Docker, Fusion 360, KiCad, 3D printing, Home Assistant, Node-RED, Firebase, Android Studio, Grafana, InfluxDB"],
 ];
 ---
 <Base title="CV" description="Curriculum vitae of Achal Patel.">
   <header class="wrap p-head">
     <h1 class="t-page">CV</h1>
-    <p class="btns"><a class="btn primary" href={PDF}>Download PDF</a></p>
+    <p class="btns"><a class="btn primary" href={PDF}>Download PDF</a>{letter && <a class="btn" href={letter}>Reference letter, CUARL (PDF)</a>}</p>
   </header>
 
   <section class="wrap section" style="padding-top:56px">

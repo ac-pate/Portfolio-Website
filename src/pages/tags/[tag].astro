@@ -1,0 +1,23 @@
+---
+// One page per tag: every project, job and activity that carries it.
+import Base from "../../layouts/Base.astro";
+import Row from "../../components/Row.astro";
+import LoopVideos from "../../components/LoopVideos.astro";
+import { tagIndex } from "./_all";
+
+export async function getStaticPaths() {
+  return (await tagIndex()).map((t) => ({ params: { tag: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+---
+<Base title={t.name} description={`Projects and experience of Achal Patel tagged ${t.name}.`}>
+  <header class="wrap p-head">
+    <p class="t-meta">Tag</p>
+    <h1 class="t-page">{t.name}</h1>
+  </header>
+  <section class="wrap group">
+    {t.items.map((e) => <Row href={e.href} thumb={e.thumb} fit={e.fit} meta={e.meta} title={e.title} sub={e.sub} description={e.description} />)}
+  </section>
+  <p class="wrap next"><a href="/tags">All tags</a></p>
+  <LoopVideos />
+</Base>

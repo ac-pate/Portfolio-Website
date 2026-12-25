@@ -1,9 +1,6 @@
 ---
 title: Quebec Engineering Competition (QEC) 2025
 description: A phone-controlled forklift robot, built in 8 hours, that carried trailers across three bridges. The result qualified us for the Canadian Engineering Competition.
-hero: /images/uploads/fb_img_1739377286918.jpg
-heroAlt: Our forklift robot, on yellow wheels with a purple lifting frame, driving on the competition course.
-thumb: /images/uploads/fb_img_1739377286918.jpg
 role: Programming and embedded control, team of 4
 with: Concordia team
 stack: ESP8266, C++, RemoteXY, servo motors
@@ -18,16 +15,18 @@ tags:
   - Robotics
   - Hackathon
   - ESP8266
-image: /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg
-coverImage: /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg
-galleryImages:
-  - /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg
-  - /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg
-  - /images/uploads/20250118_182754.jpg
-  - /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-243.jpg
 featured: true
 link: ''
 award: 2nd place
+image: /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg
+coverImage: /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg
+galleryImages:
+  - /images/uploads/20250118_182754.jpg
+  - /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-243.jpg
+  - /images/uploads/fb_img_1739377286918.jpg
+thumb: /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg
+hero: /images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg
+heroAlt: ''
 ---
 After winning Englympic, we represented Concordia at the Quebec Engineering Competition (QEC), the provincial level of Canada's engineering competition circuit. Teams from universities across Quebec compete in 8-hour design challenges.
 

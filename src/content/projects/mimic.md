@@ -13,6 +13,19 @@ order: 1
 startDate: 2025-09-01
 endDate: 2026-04-17
 date: 2025-09-01
+projectType:
+  - Research
+  - Capstone
+image: ''
+coverImage: /mimic/hero.jpg
+video: /hands/mimic-working.mp4
+github: https://github.com/The-Mimic-Robotics
+demo: https://the-mimic-robotics.github.io/
+report: https://the-mimic-robotics.github.io/assets/mimic-capstone-final-report.pdf
+featured: true
+status: completed
+galleryImages:
+  - /images/uploads/20250827_191149.jpg
 tags:
   - Imitation Learning
   - VLA Models
@@ -22,18 +35,7 @@ tags:
   - Mobile Robotics
   - ROS 2
   - ESP32
-projectType:
-  - Research
-  - Capstone
-image: ''
-coverImage: /mimic/hero.jpg
-galleryImages: []
-video: /hands/mimic-working.mp4
-github: https://github.com/The-Mimic-Robotics
-demo: https://the-mimic-robotics.github.io/
-report: https://the-mimic-robotics.github.io/assets/mimic-capstone-final-report.pdf
-featured: true
-status: completed
+  - Robotics
 ---
 MIMIC was my capstone project at Concordia (ENGR 490), done by a team of six from September 2025 to April 2026. We were supervised by Dr. Krzysztof Skonieczny at Concordia's Aerospace Robotics Lab, and by Dr. David Meger and Dr. Chris Yee Wong at McGill. We set out to train current imitation learning policies on a robot we built ourselves, and to bring a Kinova MOVO at McGill's Mobile Robotics Lab back into working order.
 
@@ -105,6 +107,16 @@ I co-led the team. I owned the base electronics and its ESP32 controller, power 
 ![The six of us standing behind the MOVO and MIMIC at the capstone demo](/mimic/team.jpg)
 
 Figure 9. The team with both robots at the capstone demo.
+
+## How it started
+
+MIMIC is a direct continuation of my summer of [first policies on an SO-101 arm](/projects/lerobot-intro-to-imitation-learning). The first thing we built in August 2025 was the mecanum base.
+
+![The mecanum base driving sideways and forward on the lab floor from an Xbox controller](/images/uploads/20250827_224916-1.gif)
+
+Figure 10. The base that became MIMIC, on its first drive.
+
+We worked on two robots on purpose. Our own platform cost about $2,000, was always available and could take risks. The MOVO is worth more than $100,000, sat in a lab with scheduled time, and could not be risked. The low-cost platform mirrors the MOVO's architecture so that what we developed on one transfers to the other. The team was interdisciplinary: two mechanical engineering students, three in electrical and computer engineering, and one in computer science.
 
 ## After the capstone
 
