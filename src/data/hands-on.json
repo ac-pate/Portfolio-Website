@@ -1,17 +1,10 @@
 [
-  { "key": "/hands/axe-teleop-movo.mp4", "title": "Teleoperating the Kinova MOVO", "caption": "Both MOVO arms follow a pair of Axe4 teleoperation arms at the capstone demo.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/movo-bimanual.mp4", "title": "MOVO from a game controller", "caption": "Both arms of the MOVO driven from a handheld controller in the lab.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/movo-first-motion.mp4", "title": "First arm motion on the MOVO", "caption": "An arm moves from a controller for the first time after the software bring-up.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/movo-controller.mp4", "title": "MOVO arm, first person", "caption": "A MOVO arm driven in Cartesian space from a handheld controller.", "chip": "Kinova MOVO", "year": "2026" },
+  { "key": "/hands/axe-teleop-movo.mp4", "title": "Teleoperating the Kinova MOVO", "caption": "At the capstone showcase, both MOVO arms follow the pair of teleoperation arms we designed.", "chip": "Kinova MOVO", "year": "2026" },
+  { "key": "/hands/movo-bimanual.mp4", "title": "MOVO from a game controller", "caption": "Both arms fully operational and controlled together from one handheld controller.", "chip": "Kinova MOVO", "year": "2026" },
+  { "key": "/hands/movo-first-motion.mp4", "title": "First arm motion on the MOVO", "caption": "The arm runs our custom homing package during the software bring-up.", "chip": "Kinova MOVO", "year": "2026" },
   { "key": "/hands/movo-gripper.mp4", "title": "MOVO arm and gripper test", "caption": "The arm reaches out and the three-finger gripper opens and closes.", "chip": "Kinova MOVO", "year": "2026" },
   { "key": "/hands/mimic-working.mp4", "title": "MIMIC on the full task", "caption": "X-VLA picks a piece, hands it to the other arm and places it on the board.", "chip": "MIMIC", "year": "2026" },
-  { "key": "/hands/xvla-lowlight.mp4", "title": "MIMIC with the lights off", "caption": "The same policy places a piece in a dark room lit by a flashlight.", "chip": "MIMIC", "year": "2026" },
-  { "key": "/hands/voice-to-action.mp4", "title": "Talking to MIMIC", "caption": "The speech interface plays tic-tac-toe out loud. Pieces are placed by hand in this clip.", "chip": "MIMIC", "year": "2026" },
-  { "key": "/hands/handover-loop.mp4", "title": "Block handover", "caption": "Two SO-101 arms pass a block from one gripper to the other on a workbench.", "chip": "SO-101", "year": "2025" },
-  { "key": "/images/uploads/single-arm-auto-demo-1.gif", "title": "Single arm pick and place", "caption": "One SO-101 arm picks up a block and drops it in a box under a learned policy.", "chip": "SO-101", "year": "2025" },
-  { "key": "/images/uploads/20250827_224916-1.gif", "title": "Mecanum base, first drive", "caption": "The base that became MIMIC drives sideways and forward from an Xbox controller.", "chip": "MIMIC base", "year": "2025" },
+  { "key": "/hands/handover-loop.mp4", "title": "Block handover", "caption": "An early MIMIC policy passes a block from one arm to the other on the workbench.", "chip": "MIMIC", "year": "2025" },
   { "key": "/images/uploads/20250806_180732-1.gif", "title": "Driving CRAWLR", "caption": "The wheel-legged rover driven across the lab from a joystick.", "chip": "CRAWLR rover", "year": "2025" },
-  { "key": "/hands/crawlr-floor.mp4", "title": "CRAWLR on the lab floor", "caption": "The rover rolls across the lab under teleoperation.", "chip": "CRAWLR rover", "year": "2025" },
-  { "key": "/hands/hovercraft-track.mp4", "title": "Hovercraft on the course", "caption": "The hovercraft moves down a walled track.", "chip": "Hovercraft", "year": "2024" },
-  { "key": "/hands/hovercraft-release.mp4", "title": "Hovercraft lift test", "caption": "The hovercraft lifts off a wood floor and drifts once released.", "chip": "Hovercraft", "year": "2024" }
+  { "key": "/hands/hovercraft-track.mp4", "title": "Hovercraft on the course", "caption": "The hovercraft moves down a walled track.", "chip": "Hovercraft", "year": "2024" }
 ]

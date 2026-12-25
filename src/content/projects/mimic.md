@@ -108,6 +108,6 @@ Figure 9. The team with both robots at the capstone demo.
 
 ## After the capstone
 
-The project continued as MISC Robotics, an early-stage startup I co-founded with two teammates. Its first product direction is the teleoperation arm.
+The capstone grew into MISC Robotics, a startup I co-founded as CTO with two teammates, backed by Concordia's Innovation Fund with a first award of $10,000 in December 2025. McGill became our first customer, ordering robot arms for teaching. At the fund's Demo Day on 25 May 2026 we won the next seed round, a $20,000 Judges' Award, along with the Most Innovative Project award.
 
 I also reused the capstone data and the X-VLA policy in [Dream Arena](/projects/dream-arena), a world model for testing the policy without the robot.

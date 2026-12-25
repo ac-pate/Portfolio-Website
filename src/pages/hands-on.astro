@@ -1,9 +1,10 @@
 ---
 // Videos of me with robots. The list lives in src/data/hands-on.json:
 //   { "key": "<media key from tools/media-extra.json>", "title": "...", "caption": "...", "chip": "Real robot", "year": "2026" }
-// The first clip is shown full width.
+// The first clip is shown full width. Clips start muted when scrolled to; pausing one keeps it paused.
 import Base from "../layouts/Base.astro";
 import { clock, getMedia } from "../site";
+import LoopVideos from "../components/LoopVideos.astro";
 import clips from "../data/hands-on.json";
 
 const list = (clips as { key: string; title: string; caption?: string; chip?: string; year?: string }[])
@@ -12,12 +13,12 @@ const list = (clips as { key: string; title: string; caption?: string; chip?: st
 <Base title="Hands on" description="Videos of Achal Patel building, driving and teaching robots.">
   <section class="wrap p-head">
     <h1 class="t-page">Hands on</h1>
-    <p class="t-lede">Robots I have built, driven or taught.</p>
+    <p class="t-lede">Robots I have built, driven or taught. <b>Clips play as you reach them, and pausing one keeps it paused.</b></p>
     <div class="vgrid">
       {list.map((c) => (
         <figure class:list={["clip", (c.m!.width ?? 16) >= (c.m!.height ?? 9) ? "land" : "port"]}>
           <div class="clip-media">
-            <video controls playsinline preload="none" poster={c.m!.poster} width={c.m!.width} height={c.m!.height}>
+            <video data-auto controls muted loop playsinline preload="none" poster={c.m!.poster} width={c.m!.width} height={c.m!.height}>
               <source src={c.m!.src} type="video/mp4">
             </video>
             {c.chip && <span class="chip">{c.chip}</span>}
@@ -27,4 +28,5 @@ const list = (clips as { key: string; title: string; caption?: string; chip?: st
       ))}
     </div>
   </section>
+  <LoopVideos />
 </Base>

@@ -3,7 +3,8 @@ title: RNA secondary structure prediction
 description: A DeepResUNet-Transformer hybrid for predicting which bases in an RNA sequence pair. It had the highest F1 score on both Kaggle leaderboards in a class of PhD and Master's students.
 hero: none
 heroAlt: ''
-thumb: none
+thumb: /images/uploads/hybridrna_architecture.png
+thumbFit: contain
 role: Solo entry
 with: COEN 432, Concordia
 stack: PyTorch, Kaggle

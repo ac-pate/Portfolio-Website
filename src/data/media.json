@@ -154,7 +154,8 @@
   "thumb": "/media/20250806-180732-1-t.webp",
   "width": 654,
   "height": 368,
-  "duration": 5.3
+  "duration": 5.3,
+  "clip": "/media/20250806-180732-1-c.mp4"
  },
  "/images/uploads/screenshot_2025-06-12_173712_vbkktl.png": {
   "type": "image",
@@ -286,7 +287,8 @@
   "thumb": "/media/animation-ins-vs-kalman-a2qvr9-t.webp",
   "width": 1852,
   "height": 540,
-  "duration": 21.8
+  "duration": 21.8,
+  "clip": "/media/animation-ins-vs-kalman-a2qvr9-c.mp4"
  },
  "/images/uploads/20241001_221609.jpg": {
   "type": "image",
@@ -569,16 +571,6 @@
   "width": 1270,
   "height": 720,
   "duration": 30.2
- },
- "/hands/axe-teleop-movo.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-axe-teleop-movo.mp4",
-  "poster": "/media/hands-axe-teleop-movo-p.webp",
-  "thumb": "/media/hands-axe-teleop-movo-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 24.2
  },
  "/hands/movo-bimanual.mp4": {
   "type": "video",
@@ -918,5 +910,88 @@
   "thumb": "/media/fleetdeck-checker-t.webp",
   "width": 1019,
   "height": 194
+ },
+ "/hands/axe-teleop-movo.mp4": {
+  "type": "video",
+  "loop": false,
+  "src": "/media/hands-axe-teleop-movo.mp4",
+  "poster": "/media/hands-axe-teleop-movo-p.webp",
+  "thumb": "/media/hands-axe-teleop-movo-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 19
+ },
+ "/dream/arch-anim.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/dream-arch-anim.mp4",
+  "poster": "/media/dream-arch-anim-p.webp",
+  "thumb": "/media/dream-arch-anim-t.webp",
+  "width": 1016,
+  "height": 586,
+  "duration": 15.9,
+  "clip": "/media/dream-arch-anim-c.mp4"
+ },
+ "/cadence/fig2.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/cadence-fig2.mp4",
+  "poster": "/media/cadence-fig2-p.webp",
+  "thumb": "/media/cadence-fig2-t.webp",
+  "width": 800,
+  "height": 800,
+  "duration": 8.4,
+  "clip": "/media/cadence-fig2-c.mp4"
+ },
+ "/fleetdeck/map-run.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/fleetdeck-map-run.mp4",
+  "poster": "/media/fleetdeck-map-run-p.webp",
+  "thumb": "/media/fleetdeck-map-run-t.webp",
+  "width": 1216,
+  "height": 760,
+  "duration": 15.4,
+  "clip": "/media/fleetdeck-map-run-c.mp4"
+ },
+ "/crawlr/meet.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-meet.mp4",
+  "poster": "/media/crawlr-meet-p.webp",
+  "thumb": "/media/crawlr-meet-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 11.5
+ },
+ "/crawlr/inching.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-inching.mp4",
+  "poster": "/media/crawlr-inching-p.webp",
+  "thumb": "/media/crawlr-inching-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 10
+ },
+ "/crawlr/rl-spawn.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-rl-spawn.mp4",
+  "poster": "/media/crawlr-rl-spawn-p.webp",
+  "thumb": "/media/crawlr-rl-spawn-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 9.5
+ },
+ "/crawlr/bogie.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-bogie.mp4",
+  "poster": "/media/crawlr-bogie-p.webp",
+  "thumb": "/media/crawlr-bogie-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 6.5
  }
 }

@@ -4,7 +4,8 @@ term: Fall 2026
 description: A small video world model trained from scratch on my capstone data, used to run and score the capstone's X-VLA policy without the robot.
 hero: /dream/closed-loop.mp4
 heroAlt: Generated camera views of the robot arms moving over the board while the policy runs inside the world model.
-thumb: /dream/closed-loop.mp4
+thumb: /dream/arch-anim.mp4
+thumbFit: contain
 role: Sole author
 with: COMP 765, McGill
 stack: PyTorch, Cosmos tokenizer, diffusion transformer, X-VLA
@@ -51,9 +52,9 @@ Figure 1. MIMIC, the robot the recordings came from.
 
 The model takes the last 4 steps from 3 cameras, plus the robot's actions, and generates the next frames. Images go through NVIDIA's frozen Cosmos tokenizer. A diffusion transformer with 16 layers and about 174M parameters is trained with flow matching and samples in 8 steps. During training I add noise to the context frames, so that the model learns to work from its own imperfect outputs. It trained for 150,000 steps on a single A100 in about 2 days. The approach follows Ctrl-World, with about 75 times fewer episodes and a model about 9 times smaller.
 
-![Architecture diagram: the past 4 steps pass through a tokenizer into a diffusion transformer, flow sampling produces the next frames, and the X-VLA policy closes the loop](/dream/arch.png)
+![Architecture diagram: the past 4 steps pass through a tokenizer into a diffusion transformer, flow sampling produces the next frames, and the X-VLA policy closes the loop](/dream/arch-anim.mp4)
 
-Figure 2. One dream step, and the policy in the loop.
+Figure 2. One dream step, and the policy in the loop (animated).
 
 ## Results
 

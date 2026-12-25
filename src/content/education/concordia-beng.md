@@ -40,6 +40,6 @@ image: /images/uploads/concordia.png
 - Control Systems
 - Digital Electronics
 - Probability & Statistics
-- Autonomy for Mobile Robots (ELEC 484)
+- Autonomy for Mobile Robots (ELEC 473)
 - Linear Systems (ELEC 481)
 - Evolutionary Algorithms and Machine Learning (COEN 432)

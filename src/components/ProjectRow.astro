@@ -1,6 +1,7 @@
 ---
 // One project in a list: thumbnail on the left, text on the right. Used on home and /projects.
 // The thumbnail is `thumb` from the entry, else its cover image; `thumb: none` gives a text-only row.
+// A video thumbnail plays as a short silent loop while on screen (the page must include LoopVideos).
 import type { CollectionEntry } from "astro:content";
 import { getMedia, year } from "../site";
 
@@ -18,7 +19,9 @@ const links = [
 ---
 <article class="row">
   <a class="row-media" href={href} tabindex="-1" aria-hidden="true">
-    {thumb?.thumb && <img src={thumb.thumb} width="560" height="350" alt="" loading="lazy" decoding="async">}
+    {thumb?.clip
+      ? <video class={d.thumbFit} data-loop muted loop playsinline preload="none" poster={thumb.thumb} width="560" height="350"><source src={thumb.clip} type="video/mp4"></video>
+      : thumb?.thumb && <img class={d.thumbFit} src={thumb.thumb} width="560" height="350" alt="" loading="lazy" decoding="async">}
   </a>
   <div>
     <p class="t-meta">{meta}</p>

@@ -4,7 +4,7 @@ term: Fall 2026
 description: An operator types a mission for 5 simulated vessels. A locally hosted language model drafts a plan, code checks and repairs it, and the operator approves it in a browser console.
 hero: /fleetdeck/demo.mp4
 heroAlt: Screen recording of the operator console as a mission is typed, planned, checked and approved.
-thumb: /fleetdeck/demo.mp4
+thumb: /fleetdeck/map-run.mp4
 role: Sole author
 with: COMP 598, McGill
 stack: PettingZoo MPE2, DSPy, Ollama, React, TypeScript

@@ -106,7 +106,8 @@ a { color: inherit; transition: color .15s, background-color .15s; }
 /* ---------- project rows ---------- */
 .row { display: grid; gap: 16px; margin-top: 48px; }
 @media (min-width: 735px) { .row { grid-template-columns: 280px minmax(0, 1fr); gap: 36px; align-items: start; } }
-.row-media img { display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--r-media); background: var(--band); }
+.row-media img, .row-media video { display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--r-media); background: var(--band); }
+.row-media .contain { object-fit: contain; }
 .row .t-meta { margin: 0 0 6px; }
 .row h3 a { color: var(--ink); text-decoration: none; }
 .row h3 a:hover { color: var(--ink2); }
@@ -174,8 +175,6 @@ figcaption b { font-weight: 600; color: var(--ink); }
 .clip-media { position: relative; border-radius: var(--r-media); overflow: hidden; background: var(--band); }
 .chip { position: absolute; left: 10px; top: 10px; font: 500 12px/1 var(--text); padding: 5px 7px; border-radius: var(--r-chip); background: rgba(20, 20, 19, .78); color: #EDEBE6; pointer-events: none; }
 .chip.speed { left: auto; right: 10px; font-family: var(--mono); font-weight: 400; }
-.nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, max-content)); gap: 32px 48px; margin-block: 48px; }
-.nums p { margin: 8px 0 0; font-size: 15px; color: var(--ink2); max-width: 16em; }
 
 /* ---------- timeline ---------- */
 .tl { list-style: none; margin: 28px 0 0; padding: 0; max-width: var(--mid); }
@@ -250,10 +249,13 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 /* Compact text-only rows for older projects. */
 .tl.compact > li { margin-top: 28px; }
 /* Home numbers line. */
-.nums a { color: inherit; text-decoration: none; display: block; }
-.nums a:hover .t-num { color: var(--ink2); }
-.nums .t-num { transition: color .15s; }
 .skills-k { margin: 0; font-size: 15px; color: var(--ink3); }
 .tl-body { margin-top: 12px; }
 .tl-body h2 { font: 500 17px/1.4 var(--text); letter-spacing: -.011em; margin: 20px 0 6px; }
 .tl-body li, .tl-body p { font-size: 17px; color: var(--ink2); line-height: 1.5; }
+
+/* Quote above the home intro and on the statement of purpose. Plain text, no rule or mark beside it. */
+.epigraph { margin: 28px 0 0; padding: 0; max-width: 30em; }
+.epigraph p { margin: 0; font: 400 21px/1.4 var(--text); font-style: italic; color: var(--ink); }
+.epigraph footer { margin-top: 6px; font-size: 15px; color: var(--ink3); }
+.prose .epigraph { margin: 0 0 40px; }

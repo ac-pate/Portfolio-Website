@@ -4,7 +4,8 @@ term: Fall 2026
 description: A deterministic rule for choosing where the next robot goes in connected multi-robot coverage. It needed 15.2 deployments against 41.0 for random placement over 300 paired runs.
 hero: /cadence/five-rules.gif
 heroAlt: Five placement rules covering the same grid map side by side from the same start.
-thumb: /cadence/five-rules.gif
+thumb: /cadence/fig2.mp4
+thumbFit: contain
 role: Sole author
 with: COMP 598, McGill
 stack: Python
@@ -43,9 +44,9 @@ I wrote a rule called `ray_frontier`. For each candidate corner it casts rays in
 
 Figure 1. How `ray_frontier` scores one corner.
 
-![Four snapshots from one run, each showing the candidate corners shaded by score and the corner that was chosen](/cadence/trace.png)
+![One run on a dungeon map: at each decision the candidate corners are shaded by score, the best one is starred, an agent is placed there and new cells appear](/cadence/fig2.mp4)
 
-Figure 2. Four decisions from one run.
+Figure 2. Every decision of one run on map dungeon_12, 11 deployments, at 4 times speed.
 
 ## Result
 

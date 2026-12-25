@@ -35,7 +35,7 @@ const skills = [
           <div>
             <h3>{[s.data.degree, s.data.field].filter(Boolean).join(", ")}</h3>
             <p class="tl-org">{[s.data.institution, s.data.location].filter(Boolean).join(" · ")}</p>
-            <p>Graduate robotics courses followed at McGill in Fall 2026: COMP 765 (World Models for Robotic Decision Making and Control) and COMP 598.</p>
+            <p>Graduate robotics courses audited at McGill in Fall 2026, with the full graduate projects completed in both: COMP 765 (World Models for Robotic Decision Making and Control) and COMP 598 (LLMs and Foundation Models for Robotics).</p>
           </div>
         </li>
       ))}
@@ -45,6 +45,14 @@ const skills = [
   <section class="wrap section">
     <h2 class="t-sec">Experience</h2>
     <ol class="tl">
+      <li>
+        <p class="t-meta">Dec 2025 to now</p>
+        <div>
+          <h3><a href="/projects/mimic">Co-founder and CTO</a></h3>
+          <p class="tl-org">MISC Robotics · Montreal, QC</p>
+          <p>Startup that grew out of the MIMIC capstone, backed by Concordia's Innovation Fund. McGill is the first customer, ordering robot arms for teaching. Won a $20,000 Judges' Award and the Most Innovative Project award at the May 2026 Demo Day.</p>
+        </div>
+      </li>
       {jobs.map((j) => (
         <li>
           <p class="t-meta">{dateRange(j.data.startDate, j.data.endDate, true)}</p>

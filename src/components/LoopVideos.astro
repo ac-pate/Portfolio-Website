@@ -1,16 +1,27 @@
 ---
-// Plays muted looping videos only while at least half on screen. Include once on pages that have them.
+// Plays videos only while at least half on screen. Include once on pages that have them.
+//   video[data-loop]  silent loops (figures, thumbnails)
+//   video[data-auto]  clips with controls: they start muted when scrolled to, and once the
+//                     viewer pauses one it stays paused until they press play again.
 ---
 <script is:inline>
   (function () {
-    var vids = document.querySelectorAll("video[data-loop]");
+    var vids = document.querySelectorAll("video[data-loop], video[data-auto]");
     if (!vids.length || !("IntersectionObserver" in window)) return;
     var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        if (e.intersectionRatio >= 0.5 && !still) e.target.play().catch(function () {}); else e.target.pause();
+        var v = e.target;
+        if (e.intersectionRatio >= 0.5 && !still && !v._stopped) { v._auto = true; v.play().catch(function () {}); }
+        else if (!v.paused) { v._auto = true; v.pause(); }
       });
     }, { threshold: [0, 0.5] });
-    vids.forEach(function (v) { if (still) v.controls = true; io.observe(v); });
+    vids.forEach(function (v) {
+      if (still) v.controls = true;
+      // A pause or play that did not come from the observer is the viewer's choice.
+      v.addEventListener("pause", function () { if (!v._auto && !v.ended) v._stopped = true; v._auto = false; });
+      v.addEventListener("play", function () { if (!v._auto) v._stopped = false; v._auto = false; });
+      io.observe(v);
+    });
   })();
 </script>

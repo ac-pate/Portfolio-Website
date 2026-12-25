@@ -1,10 +1,11 @@
 ---
-// Home: name, short bio, links, portrait with the hover flicker, selected work, updates.
+// Home: name, the quote from my statement of purpose, short bio, links, portrait with the hover flicker, selected work, updates.
 // Selected work = the first 4 projects by `order` (set in each project file).
 // Updates come from src/data/updates.json.
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import ProjectRow from "../components/ProjectRow.astro";
+import LoopVideos from "../components/LoopVideos.astro";
 import { byOrder, site } from "../site";
 import updates from "../data/updates.json";
 
@@ -15,11 +16,17 @@ const FRAMES = 9; // must match tools/portrait.mjs
   <section class="home wrap">
     <div class="home-text">
       <h1 class="t-page">{site.name}</h1>
-      <p class="t-lede">Final-year computer engineering student at Concordia University, Montreal. <b>I work on robot learning: imitation learning policies, and world models for testing them.</b></p>
-      <p>For my capstone I co-led a team of 6 that built MIMIC, a two-armed mobile robot, and trained vision-language-action policies on our own demonstrations, supervised at McGill's Mobile Robotics Lab and Concordia's Aerospace Robotics Lab. In Fall 2026 I followed two graduate robotics courses at McGill and trained a video world model on the capstone data. <b>I am applying to master's programs in robot learning for Fall 2027.</b></p>
+      <blockquote class="epigraph">
+        <p>Things work until they don't. Things don't work until they do.</p>
+        <footer>Rodney Brooks</footer>
+      </blockquote>
+      <p class="t-lede">Final-year computer engineering student at Concordia University, Montreal. <b>I work on robot learning, and I judge every idea on real hardware.</b></p>
+      <p>As cars became useful, they also became common. I believe robots will follow the same path, and once they are robust and useful enough to be everywhere, they should learn from their own experience, at a scale that no lab could ever teleoperate. My research interest is getting robot learning to that point, with policies that hold up in the real world, transfer across robot bodies, run on the robot's own compute, and improve from the data the robot collects while it works.</p>
+      <p>A robot can fail mechanically, electrically, in software or statistically, and it does not tell you which, so I have made a habit of learning every layer, from the motor driver to the model. For my capstone I co-led a team of six that built <a href="/projects/mimic">MIMIC</a>, a two-armed mobile robot, and trained vision-language-action policies on our own demonstrations. It grew into MISC Robotics, a startup I co-founded as CTO. <b>I am applying to master's programs in robot learning for Fall 2027.</b></p>
       <p class="links">
         <a href={`mailto:${site.email}`}>Email</a>
         <a href="/cv">CV</a>
+        <a href="/sop">SOP</a>
         <a href={site.github}>GitHub</a>
         <a href={site.linkedin}>LinkedIn</a>
       </p>
@@ -27,14 +34,6 @@ const FRAMES = 9; // must match tools/portrait.mjs
     <figure class="portrait" style={`--frames:${FRAMES};--flick:${FRAMES * 0.2}s`} data-sprite="/img/portrait-frames.webp">
       <img src="/img/portrait.webp" width="480" height="600" alt="Achal Patel" fetchpriority="high">
     </figure>
-  </section>
-
-  <section class="wrap">
-    <div class="nums">
-      <a href="/projects/mimic"><span class="t-num">5 of 15</span><p>full pick, handover and place runs on the real robot, in a room the policy had not seen</p></a>
-      <a href="/projects/dream-arena"><span class="t-num">4 of 30</span><p>runs completed by the same policy inside a learned video model of that robot</p></a>
-      <a href="/projects/cadence-corner-selection"><span class="t-num">15.2 vs 41.0</span><p>robot deployments to cover a map, my corner rule against random choice</p></a>
-    </div>
   </section>
 
   <section class="wrap section">
@@ -47,11 +46,12 @@ const FRAMES = 9; // must match tools/portrait.mjs
     <div class="wrap">
       <h2 class="t-sec">Updates</h2>
       <ul class="updates">
-        {updates.slice(0, 5).map((u) => <li><span class="t-meta">{u.date}</span><span set:html={u.text} /></li>)}
+        {updates.slice(0, 6).map((u) => <li><span class="t-meta">{u.date}</span><span set:html={u.text} /></li>)}
       </ul>
     </div>
   </section>
 
+  <LoopVideos />
   <script is:inline>
     // Portrait flicker: the sprite is fetched on first hover, then CSS steps through it while hovered.
     (function () {

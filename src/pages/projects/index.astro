@@ -1,16 +1,17 @@
 ---
-// All projects. Recent research and graduate course work get full rows with a thumbnail;
-// older work is a compact dated list. Order comes from `order` in each entry, then date.
+// All projects, each with its thumbnail. Order comes from `order` in each entry, then date.
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import ProjectRow from "../../components/ProjectRow.astro";
-import { byOrder, year } from "../../site";
+import LoopVideos from "../../components/LoopVideos.astro";
+import { byOrder } from "../../site";
 
 const all = (await getCollection("projects")).sort(byOrder);
 type P = (typeof all)[number];
 const recent = (p: P) => p.data.order < 10;
 const isCourse = (p: P) => p.data.projectType.some((t) => /academic|course/i.test(t));
-const older = [
+const groups = [
+  { title: "Research and graduate coursework", items: all.filter(recent) },
   { title: "Undergraduate coursework", items: all.filter((p) => !recent(p) && isCourse(p)) },
   { title: "Clubs and personal builds", items: all.filter((p) => !recent(p) && !isCourse(p)) },
 ].filter((g) => g.items.length);
@@ -18,27 +19,13 @@ const older = [
 <Base title="Projects" description="Robotics, machine learning and embedded projects by Achal Patel.">
   <header class="wrap p-head">
     <h1 class="t-page">Projects</h1>
-    <p class="t-lede">Things I have built, from course work to research. <b>Each page has the writeup, the numbers and the files.</b></p>
+    <p class="t-lede">Things I have built, from course work to research. <b>Each page has the writeup and the files.</b></p>
   </header>
-  <section class="wrap group">
-    <h2 class="t-sec">Research and graduate coursework</h2>
-    {all.filter(recent).map((p) => <ProjectRow project={p} />)}
-  </section>
-  {older.map((g) => (
+  {groups.map((g) => (
     <section class="wrap group">
       <h2 class="t-sec">{g.title}</h2>
-      <ol class="tl compact">
-        {g.items.map((p) => (
-          <li>
-            <p class="t-meta">{year(p.data.endDate ?? p.data.startDate ?? p.data.date)}</p>
-            <div>
-              <h3><a href={`/projects/${p.id}`}>{p.data.title}</a></h3>
-              {p.data.course && <p class="tl-org">{p.data.course}</p>}
-              <p>{p.data.description}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
+      {g.items.map((p) => <ProjectRow project={p} />)}
     </section>
   ))}
+  <LoopVideos />
 </Base>

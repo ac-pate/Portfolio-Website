@@ -3,7 +3,7 @@ title: Definitely Overkill, Robowars 2025
 description: A 3 kg sumo robot carrying a Jetson Orin Nano, an Intel RealSense depth camera, YOLO inference and brushless motors. I built it for fun as my second entry in Robowars 2025.
 hero: /images/uploads/20250517_010628.jpg
 heroAlt: A monitor showing the robot's camera view with a detection box around a yellow opponent robot, next to the matching depth map.
-thumb: none
+thumb: /images/uploads/20250517_010628.jpg
 role: Solo build
 with: IEEE Concordia Robowars
 stack: Jetson Orin Nano, Intel RealSense, YOLO, OpenCV, ROS, Foxglove

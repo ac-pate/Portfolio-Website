@@ -1,6 +1,6 @@
 ---
 title: Autonomous hovercraft
-description: An autonomous hovercraft for the ENGR 290 class competition, built by a team of six that I led. We finished 4th, and a coordinator kept the craft for his office shelf.
+description: An autonomous hovercraft for the ENGR 290 class competition, built by a team of six that I led. A coordinator kept the craft for his office shelf.
 hero: /images/uploads/screenshot_20241011_143625_gallery.jpg
 heroAlt: The black 3D-printed hovercraft sitting on the tiled competition track between wooden walls.
 thumb: /images/uploads/screenshot_20241011_143625_gallery.jpg
@@ -47,6 +47,6 @@ Figure 1. The hovercraft in CAD.
 
 ## Result
 
-We finished 4th and missed the podium because of design flaws: the craft was a bit too large.
+We missed the podium because of design flaws: the craft was a bit too large.
 
 One of the competition coordinators liked the design enough to take the hovercraft and keep it on his office shelf. It was not a prize.
