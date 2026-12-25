@@ -304,6 +304,23 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .fig-pair .port { width: min(100%, 240px); }
 @media (min-width: 735px) { .fig-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .fig-pair p.cap { margin-bottom: 0; } }
 
-/* A thin accent edge on a thumbnail while the pointer is over it. */
-.row-media img, .row-media video, .gallery img { transition: box-shadow .15s ease; }
-.row-media:hover img, .row-media:hover video, .row:has(h3 a:hover) .row-media img, .row:has(h3 a:hover) .row-media video, .gallery a:hover img { box-shadow: 0 0 0 2px var(--accent); }
+/* A thin accent edge on a thumbnail while the pointer is over it. It is drawn as an inset outline,
+   in the same place as the light-mode hairline, so it sits flush on every image and video. */
+.row-media:hover img, .row-media:hover video, .row:has(h3 a:hover) .row-media img, .row:has(h3 a:hover) .row-media video, .gallery a:hover img,
+[data-theme="light"] .row-media:hover img, [data-theme="light"] .row:has(h3 a:hover) .row-media img, [data-theme="light"] .gallery a:hover img { outline: 1.5px solid var(--accent); outline-offset: -1.5px; }
+
+/* ---------- slide deck viewer ---------- */
+.entry-top { margin-top: 40px; }
+.talk { max-width: var(--mid); }
+.talk-stage { position: relative; background: var(--band); border-radius: var(--r-media); overflow: hidden; cursor: pointer; }
+.talk-slide { position: absolute; inset: 0; }
+.talk-slide img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.talk-slide video { position: absolute; object-fit: cover; }
+.talk-bar { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.talk-bar .btn { cursor: pointer; }
+.talk-bar .btn:disabled { opacity: .4; cursor: default; }
+.talk-count { font-size: 14px; color: var(--ink2); font-variant-numeric: tabular-nums; min-width: 4.5em; text-align: center; }
+.talk-count b { font-weight: 400; color: var(--ink); }
+.talk-full { margin-left: auto; }
+.talk:fullscreen { max-width: none; background: #000; display: flex; flex-direction: column; justify-content: center; padding: 16px; }
+.talk:fullscreen .talk-stage { max-height: calc(100vh - 90px); margin-inline: auto; width: min(100%, calc((100vh - 90px) * 1.7778)); border-radius: 0; }

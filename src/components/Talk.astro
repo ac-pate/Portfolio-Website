@@ -1,0 +1,64 @@
+---
+// A slide deck shown in the page: one slide at a time, with Previous and Next buttons,
+// arrow keys, and a full screen button. Slides are images; clips on a slide play as silent loops
+// in the place they had in the original deck. Data comes from src/data/talks/<id>.json
+// (made by tools/build-talk.py from a PowerPoint file).
+interface Props { id: string }
+const { id } = Astro.props;
+const decks = import.meta.glob("../data/talks/*.json", { eager: true }) as Record<string, any>;
+const deck = decks[`../data/talks/${id}.json`]?.default ?? decks[`../data/talks/${id}.json`];
+const slides = (deck?.slides ?? []).filter((s: any) => !s.placeholder);
+---
+{slides.length > 0 && (
+  <section class="talk" data-talk aria-roledescription="slide deck" aria-label={deck.title}>
+    <div class="talk-stage" style={`aspect-ratio:${deck.aspect}`}>
+      {slides.map((s: any, i: number) => (
+        <div class="talk-slide" hidden={i !== 0} aria-label={`Slide ${i + 1} of ${slides.length}`}>
+          <img src={s.img} alt={s.alt} loading={i < 2 ? "eager" : "lazy"} decoding="async">
+          {s.media.map((m: any) => (
+            <video muted loop playsinline preload="none" poster={m.poster} data-src={m.src}
+              style={`left:${m.x}%;top:${m.y}%;width:${m.w}%;height:${m.h}%`}></video>
+          ))}
+        </div>
+      ))}
+    </div>
+    <div class="talk-bar">
+      <button type="button" class="btn" data-prev aria-label="Previous slide">Previous</button>
+      <span class="talk-count" aria-live="polite"><b data-n>1</b> / {slides.length}</span>
+      <button type="button" class="btn primary" data-next aria-label="Next slide">Next</button>
+      <button type="button" class="btn talk-full" data-full>Full screen</button>
+    </div>
+  </section>
+)}
+<script is:inline>
+  document.querySelectorAll("[data-talk]").forEach((t) => {
+    const slides = [...t.querySelectorAll(".talk-slide")], n = t.querySelector("[data-n]");
+    let i = 0;
+    const show = (k) => {
+      i = Math.max(0, Math.min(slides.length - 1, k));
+      slides.forEach((s, j) => {
+        s.hidden = j !== i;
+        s.querySelectorAll("video").forEach((v) => {
+          if (j === i) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+        });
+      });
+      n.textContent = i + 1;
+      t.querySelector("[data-prev]").disabled = i === 0;
+      t.querySelector("[data-next]").disabled = i === slides.length - 1;
+    };
+    t.querySelector("[data-prev]").onclick = () => show(i - 1);
+    t.querySelector("[data-next]").onclick = () => show(i + 1);
+    t.querySelector(".talk-stage").onclick = (e) => {
+      const r = e.currentTarget.getBoundingClientRect();
+      show(i + (e.clientX - r.left < r.width / 3 ? -1 : 1));
+    };
+    t.querySelector("[data-full]").onclick = () => (document.fullscreenElement ? document.exitFullscreen() : t.requestFullscreen?.());
+    document.addEventListener("keydown", (e) => {
+      const r = t.getBoundingClientRect();
+      if (!document.fullscreenElement && (r.bottom < 0 || r.top > innerHeight)) return;
+      if (e.key === "ArrowRight" || e.key === "PageDown") show(i + 1);
+      if (e.key === "ArrowLeft" || e.key === "PageUp") show(i - 1);
+    });
+    show(0);
+  });
+</script>

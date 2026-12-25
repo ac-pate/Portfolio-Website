@@ -82,5 +82,10 @@
   {"key":"/reports/rna-folding-ml.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/rna-folding-ml.pdf"},
   {"key":"/reports/linear-systems-controller.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/linear-systems-controller.pdf"},
   {"key":"/reports/pervasive-computing-for-health.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/pervasive-computing-for-health.pdf"},
-  {"key":"/reports/crawlr-engr412.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/crawlr-engr412.pdf"}
+  {"key":"/reports/crawlr-engr412.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/crawlr-engr412.pdf"},
+  {"key":"/crawlr/mujoco.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-mujoco.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
+  {"key":"/talks/dreamer-cover.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/public/talks/dreamer/slide-01.webp"},
+  {"key":"/rna/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/rna-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":1},
+  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":7},
+  {"key":"/innovation-fund/award-thumb.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/if-thumb.jpg"}
 ]

@@ -3,6 +3,7 @@
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Entry from "../../components/Entry.astro";
+import Talk from "../../components/Talk.astro";
 import LoopVideos from "../../components/LoopVideos.astro";
 import { plain, byOrder, dateRange, entryTags, getMedia } from "../../site";
 
@@ -32,6 +33,7 @@ const hero = d.hero || d.video || d.coverImage || d.image;
     gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All projects", href: "/projects" }}
     tags={entryTags(d)} prev={prev && { label: prev.data.title, href: `/projects/${prev.id}` }}
     next={next && { label: next.data.title, href: `/projects/${next.id}` }}>
+    {d.talk && <Talk slot="top" id={d.talk} />}
     <Content />
   </Entry>
   <LoopVideos />

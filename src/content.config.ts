@@ -46,6 +46,8 @@ const projects = defineCollection({
     report: text.default(""),
     // A research paper: a link (arXiv, publisher) or a PDF path. Shows as a "Paper" button.
     paper: text.default(""),
+    // A slide deck to show at the top of the page: the name of a file in src/data/talks (without .json).
+    talk: text.default(""),
     video: text.default(""),
     featured: z.boolean().default(false),
     status: text.default("completed"),

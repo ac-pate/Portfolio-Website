@@ -18,7 +18,7 @@ demo: ''
 featured: false
 status: completed
 date: 2026-01-28
-thumb: /coen498/walking-signal.png
+thumb: /coen498/thumb.mp4
 hero: /coen498/walking-signal.png
 tags:
   - Machine Learning

@@ -1156,7 +1156,8 @@
   "thumb": "/media/crawlr-floor-close-t.webp",
   "width": 720,
   "height": 720,
-  "duration": 12
+  "duration": 12,
+  "clip": "/media/crawlr-floor-close-c.mp4"
  },
  "/crawlr/floor-wide.mp4": {
   "type": "video",
@@ -1257,5 +1258,51 @@
  "/reports/crawlr-engr412.pdf": {
   "type": "file",
   "src": "/media/reports-crawlr-engr412.pdf"
+ },
+ "/crawlr/mujoco.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-mujoco.mp4",
+  "poster": "/media/crawlr-mujoco-p.webp",
+  "thumb": "/media/crawlr-mujoco-t.webp",
+  "width": 1280,
+  "height": 652,
+  "duration": 15.4
+ },
+ "/talks/dreamer-cover.webp": {
+  "type": "image",
+  "src": "/media/talks-dreamer-cover.webp",
+  "thumb": "/media/talks-dreamer-cover-t.webp",
+  "width": 1600,
+  "height": 900
+ },
+ "/rna/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/rna-thumb.mp4",
+  "poster": "/media/rna-thumb-p.webp",
+  "thumb": "/media/rna-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 12,
+  "clip": "/media/rna-thumb-c.mp4"
+ },
+ "/coen498/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/coen498-thumb.mp4",
+  "poster": "/media/coen498-thumb-p.webp",
+  "thumb": "/media/coen498-thumb-t.webp",
+  "width": 1088,
+  "height": 680,
+  "duration": 8,
+  "clip": "/media/coen498-thumb-c.mp4"
+ },
+ "/innovation-fund/award-thumb.jpg": {
+  "type": "image",
+  "src": "/media/innovation-fund-award-thumb.webp",
+  "thumb": "/media/innovation-fund-award-thumb-t.webp",
+  "width": 1300,
+  "height": 812
  }
 }

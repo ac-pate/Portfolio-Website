@@ -17,7 +17,7 @@ tags:
 featured: true
 link: https://www.concordia.ca/news/stories/2026/06/15/three-student-led-startups-receive-20k-awards-at-gina-cody-school-demo-day.html
 award: $20,000 Judges' Award, Most Innovative Award
-thumb: /innovation-fund/award.jpg
+thumb: /innovation-fund/award-thumb.jpg
 hero: /innovation-fund/demo-day-group.jpg
 heroAlt: Teams and judges standing together in front of a slide reading GCS Innovation Fund, 6th Demo Day
 ---

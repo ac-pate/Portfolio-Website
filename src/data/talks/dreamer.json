@@ -1,11 +1,11 @@
 {
-  "title": "Title slide: Dream to Control: Learning Behaviors by Latent Imagination, by Hafner, Lillicrap, Ba and Norouzi. Presented by Achal Patel for COMP 598. A strip of DeepMind Control Suite tasks plays underneath.",
+  "title": "Dream to Control: Learning Behaviors by Latent Imagination",
   "aspect": 1.7778,
   "slides": [
     {
       "n": 1,
       "img": "/talks/dreamer/slide-01.webp",
-      "alt": "Title slide: Dream to Control: Learning Behaviors by Latent Imagination, by Hafner, Lillicrap, Ba and Norouzi. Presented by Achal Patel for COMP 598. A strip of DeepMind Control Suite tasks plays underneath.",
+      "alt": "Title slide. Dream to Control: Learning Behaviors by Latent Imagination, by Danijar Hafner, Timothy Lillicrap, Jimmy Ba and Mohammad Norouzi. Presented by Achal Patel for COMP 598. A strip of five DeepMind Control tasks plays underneath.",
       "notes": "",
       "media": [
         {
@@ -23,7 +23,7 @@
     {
       "n": 2,
       "img": "/talks/dreamer/slide-02.webp",
-      "alt": "Slide 2",
+      "alt": "First page of the Dreamer paper with the abstract highlighted, above the same strip of control tasks.",
       "notes": "",
       "media": [
         {
@@ -41,7 +41,7 @@
     {
       "n": 3,
       "img": "/talks/dreamer/slide-03.webp",
-      "alt": "Reinforcement Learning",
+      "alt": "Reinforcement Learning. The agent-environment loop diagram (state, reward, action) next to a clip of a puppy being trained for a treat.",
       "notes": "You know this loop. The agent acts, the environment gives back a state and a reward, and you want the most reward over time. Here, the state is pixels. Technically that's a POMDP: an MDP where you're half blind.",
       "media": [
         {
@@ -59,7 +59,7 @@
     {
       "n": 4,
       "img": "/talks/dreamer/slide-04.webp",
-      "alt": "Robot Learning Today",
+      "alt": "Robot Learning Today. Left: simulation-based robot learning, a grid of simulated robots. Right: real-world data for robot learning, a robot arm sorting objects on a table.",
       "notes": "",
       "media": [
         {
@@ -79,15 +79,15 @@
           "y": 33.097,
           "w": 42.972,
           "h": 42.972,
-          "audio": true,
-          "loop": false
+          "audio": false,
+          "loop": true
         }
       ]
     },
     {
       "n": 5,
       "img": "/talks/dreamer/slide-05.webp",
-      "alt": "Just dream.",
+      "alt": "Just dream. And learn in that dream. Imagined rollouts of a walking agent, beside a meme: reject collecting 10 million real environment steps, prefer dreaming about the environment and learning there.",
       "notes": "",
       "media": [
         {
@@ -105,28 +105,28 @@
     {
       "n": 6,
       "img": "/talks/dreamer/slide-06.webp",
-      "alt": "What we already know",
+      "alt": "What we already know from the RL lecture slides: a 12-stop map from MDPs, returns and value functions through Q-learning, policy gradients and actor-critic to model-based RL and world models, ending at Dreamer.",
       "notes": "MDP: states, actions, rewards, transitions.\nReturn: total future reward. Policy: the rule for picking actions.\nPOMDP: you only see observations.\nV(s): expected return from here.\nBellman: value now equals reward now plus value next.\nn-step and TD(λ): look a few steps ahead, then trust your estimate.\nQ-learning: learn Q(s,a), pick the max.\nREINFORCE: the basic policy gradient. Play an episode, then make the actions that led to high return more likely. Simple, but very noisy.\nActor-critic: the actor acts, the critic grades.\nDDPG / SAC: actor-critic for continuous actions. The critic learns Q(s,a), and the actor follows the gradient of Q with respect to its action. SAC adds an entropy bonus to keep exploring. Dreamer does the same trick, but through 15 imagined steps.\nModel-based: learn the transitions, then plan.\nWorld models: learn how the environment works, so you can predict and imagine it.\nDreamer looks at Q-learning and says: nah. Everything else on this map, it reuses.",
       "media": []
     },
     {
       "n": 7,
       "img": "/talks/dreamer/slide-07.webp",
-      "alt": "MDPs",
+      "alt": "MDPs. Highlighted excerpts from the paper's sections on control with world models and latent imagination, with two memes about MDPs being everywhere and Sutton, 1991.",
       "notes": "",
       "media": []
     },
     {
       "n": 8,
       "img": "/talks/dreamer/slide-08.webp",
-      "alt": "What we already know",
+      "alt": "The lecture map again: what we already know from the RL lecture slides, ending at Dreamer.",
       "notes": "MDP: states, actions, rewards, transitions.\nReturn: total future reward. Policy: the rule for picking actions.\nPOMDP: you only see observations.\nV(s): expected return from here.\nBellman: value now equals reward now plus value next.\nn-step and TD(λ): look a few steps ahead, then trust your estimate.\nQ-learning: learn Q(s,a), pick the max.\nREINFORCE: the basic policy gradient. Play an episode, then make the actions that led to high return more likely. Simple, but very noisy.\nActor-critic: the actor acts, the critic grades.\nDDPG / SAC: actor-critic for continuous actions. The critic learns Q(s,a), and the actor follows the gradient of Q with respect to its action. SAC adds an entropy bonus to keep exploring. Dreamer does the same trick, but through 15 imagined steps.\nModel-based: learn the transitions, then plan.\nWorld models: learn how the environment works, so you can predict and imagine it.\nDreamer looks at Q-learning and says: nah. Everything else on this map, it reuses.",
       "media": []
     },
     {
       "n": 9,
       "img": "/talks/dreamer/slide-09.webp",
-      "alt": "World Model:",
+      "alt": "World Model: predict next state from current action. A sketch-rnn drawing demo plays beside the first page of the World Models paper by Ha and Schmidhuber.",
       "notes": "",
       "media": [
         {
@@ -144,14 +144,14 @@
     {
       "n": 10,
       "img": "/talks/dreamer/slide-10.webp",
-      "alt": "Dreamer in one picture",
+      "alt": "Dreamer in one picture: learn the world, imagine the world, learn behavior in imagination, act in the world, collect experience. Below, the paper's three-panel figure: learn dynamics from experience, learn behavior in imagination, act in the environment.",
       "notes": "",
       "media": []
     },
     {
       "n": 11,
       "img": "/talks/dreamer/slide-11.webp",
-      "alt": "Learning the World Model (PlaNet)",
+      "alt": "Learning the World Model (PlaNet). Representation, transition and reward model equations, with an animation of encoding images, computing latent states and predicting rewards.",
       "notes": "",
       "media": [
         {
@@ -169,14 +169,14 @@
     {
       "n": 12,
       "img": "/talks/dreamer/slide-12.webp",
-      "alt": "Long-Term Video Prediction",
+      "alt": "Long-Term Video Prediction. True frames against model predictions out to 50 steps for two control tasks.",
       "notes": "",
       "media": []
     },
     {
       "n": 13,
       "img": "/talks/dreamer/slide-13.webp",
-      "alt": "Learninig Behaviors by Latent Imagination",
+      "alt": "Learning Behaviors by Latent Imagination. Animation: encode one image, then imagine ahead in latent space, predicting rewards and actions.",
       "notes": "",
       "media": [
         {
@@ -194,112 +194,112 @@
     {
       "n": 14,
       "img": "/talks/dreamer/slide-14.webp",
-      "alt": "Value estimation: Scoring a dream",
+      "alt": "Value estimation: scoring a dream. The V_R, V_N^k and V_lambda equations with plain-language explanations, a confused-math meme, and the note: just Bellman equations, running inside the dream.",
       "notes": "V_R is the goldfish, and it's the \"no value\" ablation.\nV_N^k: small k leans on the critic, big k leans on the dream. That's the n-step return from lecture.\nV_λ blends every k. That's TD(λ).\nIt's the Bellman equation, running inside a hallucination.",
       "media": []
     },
     {
       "n": 15,
       "img": "/talks/dreamer/slide-15.webp",
-      "alt": "Actor and critic",
+      "alt": "Actor and critic. The action model and value model equations, the learning objectives (equations 7 and 8), and a meme labelled Critic and Actor.",
       "notes": "Two small networks live inside the dream. The reparameterization trick means the sampled action is a differentiable function of the network output, so we can backprop through it.",
       "media": []
     },
     {
       "n": 16,
       "img": "/talks/dreamer/slide-16.webp",
-      "alt": "Comparison to other actor critic",
+      "alt": "Comparison to other actor-critic methods: A3C and PPO use the critic as a baseline, DDPG and SAC backprop through Q for one step, Dreamer backprops through V over 15 imagined steps. No Q-function needed.",
       "notes": "One-liner comparison. Because Dreamer differentiates through the dynamics, a state-value V is enough. It never needs Q(s,a).",
       "media": []
     },
     {
       "n": 17,
       "img": "/talks/dreamer/slide-17.webp",
-      "alt": "Training the world model",
+      "alt": "Training the world model. The reconstruction, reward and KL terms of the loss, each with a plain-language reading.",
       "notes": "This is the ELBO-style loss from PlaNet. Reconstruct, predict reward, and keep the imagination model close to the perception model.",
       "media": []
     },
     {
       "n": 18,
       "img": "/talks/dreamer/slide-18.webp",
-      "alt": "Representation learning:",
+      "alt": "Representation learning: what should the state remember? Reward only fails, contrastive solves about half the tasks, reconstruction is best. Learning curves for eight tasks.",
       "notes": "These are three training signals for the world model. Rewards are sparse, so reward-only is too weak. Contrastive is a matching game instead of drawing. Reconstruction wins.\nIt wins by spending half its brain painting the checkerboard floor.",
       "media": []
     },
     {
       "n": 19,
       "img": "/talks/dreamer/slide-19.webp",
-      "alt": "Experiments",
+      "alt": "Experiments. 20 DeepMind Control tasks from 64 by 64 pixels, same hyperparameters, 5 seeds, one V100 GPU. Images of the cup, acrobot, hopper, walker and quadruped tasks.",
       "notes": "Sparse rewards, contacts, 3D. Baselines are D4PG, A3C (state inputs!), and PlaNet re-run with the same action repeat.",
       "media": []
     },
     {
       "n": 20,
       "img": "/talks/dreamer/slide-20.webp",
-      "alt": "823",
+      "alt": "Results. Average score 823 for Dreamer at 5M steps, 786 for D4PG at 100M steps, 332 for PlaNet at 5M steps. Bar chart of per-task returns.",
       "notes": "That's 20× less data than D4PG, with a higher average.",
       "media": []
     },
     {
       "n": 21,
       "img": "/talks/dreamer/slide-21.webp",
-      "alt": "Does the critic matter?",
+      "alt": "Does the critic matter? Return against imagination horizon on four tasks: without a value model performance collapses at short horizons, Dreamer stays flat.",
       "notes": "Remove the value model and you're back to a goldfish. Dreamer stays robust even at short horizons.",
       "media": []
     },
     {
       "n": 22,
       "img": "/talks/dreamer/slide-22.webp",
-      "alt": "Fine print",
+      "alt": "Fine print. Baselines copied from another paper with different step budgets, A3C got true state, only 5 seeds, best on average only, Atari and DMLab in the appendix. With a meme: Dreamer beats every baseline, more than 5 seeds, right?",
       "notes": "Great paper. Very optimistic marketing department.",
       "media": []
     },
     {
       "n": 23,
       "img": "/talks/dreamer/slide-23.webp",
-      "alt": "Limitations",
+      "alt": "Limitations. Weak on discrete-action games, per-domain hyperparameters, capacity spent redrawing pixels, still needs online interaction at 64 by 64, naive exploration, policy can exploit errors in its own dream.",
       "notes": "Keep these numbers in mind. The next three papers each knock one out.",
       "media": []
     },
     {
       "n": 24,
       "img": "/talks/dreamer/slide-24.webp",
-      "alt": "DreamerV2 · ICLR 2021",
+      "alt": "DreamerV2, ICLR 2021. Fixes weakness on discrete games with discrete latents; first world-model agent at human level on 55 Atari games.",
       "notes": "The imagination part learns fast, while perception isn't dragged toward a bad guess.",
       "media": []
     },
     {
       "n": 25,
       "img": "/talks/dreamer/slide-25.webp",
-      "alt": "DreamerV3 · 2023 (Nature 2025)",
+      "alt": "DreamerV3, 2023 (Nature 2025). Fixes per-domain tuning: one set of hyperparameters across 150+ tasks, first to mine diamonds in Minecraft from scratch. With a meme about using the same hyperparameters on every domain.",
       "notes": "The tricks are normalization, balancing and transformations. That makes it robust across very different reward scales.",
       "media": []
     },
     {
       "n": 26,
       "img": "/talks/dreamer/slide-26.webp",
-      "alt": "Dreamer 4 · 2025",
+      "alt": "Dreamer 4, 2025. Fixes the need for online interaction: a scalable transformer world model trained on recorded Minecraft play gets diamonds purely offline.",
       "notes": "The dream got so good it doesn't need reality anymore.",
       "media": []
     },
     {
       "n": 27,
       "img": "/talks/dreamer/slide-27.webp",
-      "alt": "World models in 2026",
+      "alt": "World models in 2026. The Dreamer line, JEPA, video world simulators such as Genie 3 and NVIDIA Cosmos, and planning-centric methods such as MuZero and TD-MPC2.",
       "notes": "Dreamer was the proof that you can learn to act entirely inside a learned model.\nJEPA is Dreamer, if Dreamer refused to draw.",
       "media": []
     },
     {
       "n": 28,
       "img": "/talks/dreamer/slide-28.webp",
-      "alt": "Conclusion",
+      "alt": "Conclusion. Learn the world. Dream the future. Backprop through the dream. Benchmarks: not too bad. Idea: foundational. With a distracted-boyfriend meme about AI labs in 2026 and world models.",
       "notes": "The benchmarks are a little sus. The idea is foundational.",
       "media": []
     },
     {
       "n": 29,
       "img": "/talks/dreamer/slide-29.webp",
-      "alt": "Slide 29",
+      "alt": "Closing meme: No questions?",
       "notes": "",
       "media": []
     },
@@ -308,56 +308,64 @@
       "img": "/talks/dreamer/slide-30.webp",
       "alt": "The cost of trial and error",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 31,
       "img": "/talks/dreamer/slide-31.webp",
       "alt": "Heading here",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 32,
       "img": "/talks/dreamer/slide-32.webp",
       "alt": "Heading here",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 33,
       "img": "/talks/dreamer/slide-33.webp",
       "alt": "Heading here",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 34,
       "img": "/talks/dreamer/slide-34.webp",
       "alt": "Heading here",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 35,
       "img": "/talks/dreamer/slide-35.webp",
       "alt": "Big statement.",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 36,
       "img": "/talks/dreamer/slide-36.webp",
       "alt": "Heading here",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     },
     {
       "n": 37,
       "img": "/talks/dreamer/slide-37.webp",
       "alt": "Reinforcement learning",
       "notes": "",
-      "media": []
+      "media": [],
+      "placeholder": true
     }
   ]
 }

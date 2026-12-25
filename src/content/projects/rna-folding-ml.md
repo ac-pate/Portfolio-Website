@@ -27,7 +27,7 @@ galleryImages:
   - /images/uploads/threshold_sweep_analysis.png
   - /images/uploads/pos_weight_sweep_analysis.png
   - /images/uploads/model_comparison.png
-thumb: /images/uploads/hybridrna_architecture.png
+thumb: /rna/thumb.mp4
 hero: /images/uploads/deepresunetse_architecture.png
 tags:
   - PyTorch
