@@ -1619,6 +1619,13 @@
   "width": 265,
   "height": 573
  },
+ "/coen498/running-signal.png": {
+  "type": "image",
+  "src": "/media/coen498-running-signal.webp",
+  "thumb": "/media/coen498-running-signal-t.webp",
+  "width": 835,
+  "height": 367
+ },
  "/rna/thumb.mp4": {
   "type": "video",
   "loop": true,
@@ -1627,7 +1634,7 @@
   "thumb": "/media/rna-thumb-t.webp",
   "width": 1120,
   "height": 700,
-  "duration": 9.7,
+  "duration": 5.1,
   "clip": "/media/rna-thumb-c.mp4"
  },
  "/coen498/thumb.mp4": {
@@ -1638,7 +1645,7 @@
   "thumb": "/media/coen498-thumb-t.webp",
   "width": 1120,
   "height": 700,
-  "duration": 12.4,
+  "duration": 6,
   "clip": "/media/coen498-thumb-c.mp4"
  },
  "/talks/dreamer-thumb.mp4": {
@@ -1651,12 +1658,5 @@
   "height": 700,
   "duration": 10,
   "clip": "/media/talks-dreamer-thumb-c.mp4"
- },
- "/coen498/running-signal.png": {
-  "type": "image",
-  "src": "/media/coen498-running-signal.webp",
-  "thumb": "/media/coen498-running-signal-t.webp",
-  "width": 835,
-  "height": 367
  }
 }

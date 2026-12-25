@@ -1,12 +1,12 @@
-"""List thumbnail for the COEN 498 entry: four real plots drawn one after another.
+"""List thumbnail for the COEN 498 entry: a 2x2 grid of four real plots that draw at the same time.
 
-  1. Report Fig. 10  signal restoration, running (EarSet P2, left ear)      two lines drawn left to right
-  2. Report Fig. 13  HeartPy beat detection at rest (cleaned_ppg_data.csv)  line with beats popping in, BPM score
-  3. Assignment 1    activity class distribution (df_train.csv)             bars growing
-  4. Entry Fig. 5    SVM F1 over window size and overlap (tutorial 3 grid)  heatmap filling in, best score
+  top left      Report Fig. 10  signal restoration, running (EarSet P2, left ear)
+  top right     Report Fig. 13  HeartPy beat detection at rest (cleaned_ppg_data.csv)
+  bottom left   Assignment 1    activity class distribution (df_train.csv)
+  bottom right  Entry Fig. 5    SVM F1 over window size and overlap (tutorial 3 grid search)
 
 Run:  python tools/captured/coen-thumb.py
-Needs numpy, pandas, scipy, matplotlib, heartpy, pillow and ffmpeg on PATH.
+Needs numpy, pandas, scipy, matplotlib, heartpy and ffmpeg on PATH.
 """
 import shutil
 import subprocess
@@ -18,9 +18,6 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.patches import FancyBboxPatch
-from PIL import Image
 from scipy import signal
 
 COURSE = Path("D:/Desktop/Classes/Winter 2026/COEN 498")
@@ -28,16 +25,9 @@ OUT = Path(__file__).resolve().parent / "coen-thumb.mp4"
 FRAMES = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("D:/ClaudeTemp/claude/s/959315674182/scratchpad/coen/frames")
 
 W, H, FPS = 1120, 700, 30
-BG, AXC, TXT, MUTED = "#111214", "#8E8E93", "#F2F2F7", "#A1A1A8"
-BLUE, ORANGE, GREEN, RED, PURPLE, TEAL, PINK = "#2997FF", "#FF9F0A", "#30D158", "#FF453A", "#BF5AF2", "#64D2FF", "#FF375F"
-DRAW, HOLD, FADE = 2.2, 0.7, 0.2          # seconds per plot
-ND, NH, NF = round(DRAW * FPS), round(HOLD * FPS), round(FADE * FPS)
-
-plt.rcParams.update({
-    "font.family": "DejaVu Sans", "text.color": TXT,
-    "axes.edgecolor": AXC, "axes.labelcolor": MUTED,
-    "xtick.color": MUTED, "ytick.color": MUTED,
-})
+DRAW, HOLD = 4.0, 2.0
+ND, NH = round(DRAW * FPS), round(HOLD * FPS)
+TITLE = 16        # default matplotlib title style, sized for a 560 px wide thumbnail
 
 
 # ---------------------------------------------------------------- data
@@ -80,126 +70,85 @@ def heat_data():
 
 
 # ---------------------------------------------------------------- drawing
-def new_fig(title, sub):
-    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor=BG)
-    ax = fig.add_axes([0.105, 0.145, 0.81, 0.615], facecolor=BG)
-    fig.text(0.105, 0.885, title, fontsize=30, fontweight="bold", color=TXT, va="center")
-    fig.text(0.105, 0.812, sub, fontsize=18, color=MUTED, va="center")
-    for s in ("top", "right"):
-        ax.spines[s].set_visible(False)
-    for s in ("left", "bottom"):
-        ax.spines[s].set_linewidth(1.2)
-    ax.tick_params(labelsize=17, length=5, width=1.2, pad=7)
-    return fig, ax
-
-
 def ease(p):
     p = min(max(p, 0.0), 1.0)
     return p * p * (3 - 2 * p)
 
 
-def plot_lines(p, d):
+def bare(ax):
+    ax.set_xticks([]); ax.set_yticks([])
+
+
+def plot_lines(ax, p, d):
     t, raw, clean = d
-    fig, ax = new_fig("Pulse signal while running", "in-ear sensor, before and after motion cleaning")
     n = max(2, int(round(p * len(t))))
-    ax.plot(t[:n], clean[:n], color=ORANGE, lw=3.4, solid_capstyle="round")
-    ax.plot(t[:n], raw[:n], color=BLUE, lw=2.6, solid_capstyle="round")
-    if n < len(t):
-        ax.plot([t[n - 1]], [raw[n - 1]], "o", color=BLUE, ms=9)
-        ax.plot([t[n - 1]], [clean[n - 1]], "o", color=ORANGE, ms=9)
-    lim = 1.12 * max(np.abs(raw).max(), np.abs(clean).max())
-    ax.set_xlim(0, 10); ax.set_ylim(-lim, lim)
-    ax.set_xticks([0, 5, 10]); ax.set_xticklabels(["0 s", "5 s", "10 s"]); ax.set_yticks([])
-    ax.spines["left"].set_visible(False)
-    fig.text(0.915, 0.885, "raw", fontsize=21, fontweight="bold", color=BLUE, ha="right", va="center")
-    fig.text(0.915, 0.812, "cleaned", fontsize=21, fontweight="bold", color=ORANGE, ha="right", va="center")
-    return fig
+    ax.plot(t[:n], raw[:n], color="tab:blue", lw=2.2, label="raw")
+    ax.plot(t[:n], clean[:n], color="tab:orange", lw=2.2, label="cleaned")
+    lim = 1.1 * max(np.abs(raw).max(), np.abs(clean).max())
+    ax.set_xlim(0, 10); ax.set_ylim(-lim, lim * 1.45)
+    ax.legend(loc="upper right", ncol=2, fontsize=14, frameon=False, handlelength=1.4, columnspacing=1.2)
+    ax.set_title("Pulse signal, running", fontsize=TITLE)
+    bare(ax)
 
 
-def plot_beats(p, d):
+def plot_beats(ax, p, d):
     t, y, peaks, rejected, bpm = d
     t0 = 2.0                                  # skip the filter start-up spike so the beats are visible
-    fig, ax = new_fig("Beat detection at rest", "every pulse found by the HeartPy reference")
     sel = t >= t0
     tt, yy = t[sel], y[sel]
-    n = max(2, int(round(min(p / 0.92, 1.0) * len(tt))))
-    ax.plot(tt[:n], yy[:n], color=GREEN, lw=2.8, solid_capstyle="round")
+    n = max(2, int(round(min(p / 0.95, 1.0) * len(tt))))
+    ax.plot(tt[:n], yy[:n], color="tab:green", lw=1.8)
     tnow = tt[n - 1]
-    shown = 0
     for pk in peaks:
         if t[pk] < t0 or t[pk] > tnow:
             continue
-        age = min((tnow - t[pk]) / 0.7, 1.0)     # pop in
-        bad = int(pk) in rejected
-        ax.plot([t[pk]], [y[pk]], "o", color=RED if bad else PURPLE, ms=6 + 9 * ease(age),
-                mec=BG, mew=1.5, zorder=5)
-        shown += 0 if bad else 1
+        age = ease(min((tnow - t[pk]) / 0.7, 1.0))     # pop in
+        ax.plot([t[pk]], [y[pk]], "o", color="tab:red" if int(pk) in rejected else "tab:purple",
+                ms=3 + 4.5 * age, zorder=5)
     lo, hi = yy.min(), yy.max()
-    ax.set_xlim(t0, 30.3); ax.set_ylim(lo - 0.25 * (hi - lo), hi + 0.22 * (hi - lo))
-    ax.set_xticks([10, 20, 30]); ax.set_xticklabels(["10 s", "20 s", "30 s"]); ax.set_yticks([])
-    ax.spines["left"].set_visible(False)
-    a = ease((p - 0.9) / 0.1)
-    fig.text(0.915, 0.885, f"{bpm:.1f} bpm", fontsize=30, fontweight="bold", color=PURPLE,
-             ha="right", va="center", alpha=a)
-    fig.text(0.915, 0.812, f"{shown} beats", fontsize=18, color=MUTED, ha="right", va="center")
-    return fig
+    ax.set_xlim(t0 - 0.4, 30.4); ax.set_ylim(lo - 0.12 * (hi - lo), hi + 0.5 * (hi - lo))
+    if p >= 0.97:
+        ax.text(0.97, 0.94, f"{bpm:.1f} bpm", transform=ax.transAxes, ha="right", va="top", fontsize=16)
+    ax.set_title("Beat detection", fontsize=TITLE)
+    bare(ax)
 
 
-def plot_bars(p, d):
+def plot_bars(ax, p, d):
     names, counts = d
-    fig, ax = new_fig("What the wrist was doing", "33 days of smartwatch data, samples per activity")
-    cols = [BLUE, ORANGE, GREEN, PURPLE, RED, TEAL, PINK]
+    cols = ["tab:blue", "tab:orange", "tab:green", "tab:red", "tab:purple", "tab:brown", "tab:pink"]
     k = len(names)
     for i in range(k):
         q = ease(p * 2.0 - 1.0 * i / (k - 1))   # staggered growth
-        ax.bar(i, counts[i] * q, width=0.66, color=cols[i % len(cols)], zorder=3)
-        if q > 0.98:
-            ax.text(i, counts[i] + counts.max() * 0.025, f"{100 * counts[i] / counts.sum():.0f}%",
-                    ha="center", va="bottom", fontsize=17, color=TXT, fontweight="bold")
-    ax.set_xlim(-0.6, k - 0.4); ax.set_ylim(0, counts.max() * 1.16)
-    ax.set_xticks(range(k)); ax.set_xticklabels(names, fontsize=18, color=TXT)
-    ax.tick_params(axis="x", length=0, pad=10)
-    ax.set_yticks([]); ax.spines["left"].set_visible(False)
-    return fig
+        ax.barh(i, counts[i] * q, height=0.7, color=cols[i % len(cols)])
+    ax.set_ylim(k - 0.4, -0.6); ax.set_xlim(0, counts.max() * 1.05)
+    ax.set_yticks(range(k)); ax.set_yticklabels(names, fontsize=13)
+    ax.tick_params(axis="y", length=0)
+    ax.set_xticks([])
+    ax.set_title("Activity classes", fontsize=TITLE)
 
 
-CMAP = LinearSegmentedColormap.from_list("site", ["#1B2B45", "#1F5FA8", BLUE, "#7CC4FF"])
-
-
-def plot_heat(p, piv):
-    fig, ax = new_fig("Tuning the classifier", "F1 score by window size and overlap")
+def plot_heat(ax, p, piv):
     vals = piv.values
     r, c = vals.shape
-    lo, hi = vals.min(), vals.max()
     order = np.argsort(vals, axis=None)        # fill from worst to best
-    best = order[-1]
+    shown = np.full(vals.shape, np.nan)
+    alpha = np.zeros(vals.shape)
     for rank, flat in enumerate(order):
         i, j = divmod(int(flat), c)
-        q = ease((p / 0.85 * (len(order) + 0.4) - rank) / 1.4)
-        if q <= 0:
-            continue
-        col = CMAP((vals[i, j] - lo) / (hi - lo))
-        s = 0.5 + 0.44 * q                      # cell grows to full size
-        ax.add_patch(FancyBboxPatch((j - s / 2, i - s / 2), s, s, boxstyle="round,pad=0,rounding_size=0.05",
-                                    fc=col, ec="none", alpha=q, zorder=2))
-        dark = (vals[i, j] - lo) / (hi - lo) > 0.8
-        ax.text(j, i, f"{vals[i, j]:.3f}", ha="center", va="center", fontsize=23, fontweight="bold",
-                color="#0B1A2B" if dark else TXT, alpha=q, zorder=4)
-    a = ease((p - 0.9) / 0.1)
-    if a > 0:
-        i, j = divmod(int(best), c)
-        ax.add_patch(FancyBboxPatch((j - 0.47, i - 0.47), 0.94, 0.94, boxstyle="round,pad=0,rounding_size=0.05",
-                                    fc="none", ec=ORANGE, lw=5, alpha=a, zorder=6))
-        fig.text(0.915, 0.885, f"best F1 {vals.max():.2f}", fontsize=30, fontweight="bold", color=ORANGE,
-                 ha="right", va="center", alpha=a)
-    ax.set_xlim(-0.55, c - 0.45); ax.set_ylim(r - 0.45, -0.55)
-    ax.set_xticks(range(c)); ax.set_xticklabels([f"window {w}" for w in piv.columns], fontsize=17)
-    ax.set_yticks(range(r)); ax.set_yticklabels([str(o) for o in piv.index], fontsize=17)
-    ax.tick_params(length=0, pad=10)
-    for s in ax.spines.values():
-        s.set_visible(False)
-    fig.text(0.05, 0.4525, "overlap", fontsize=17, color=MUTED, rotation=90, ha="center", va="center")
-    return fig
+        q = ease((p / 0.9 * (len(order) + 0.4) - rank) / 1.4)
+        if q > 0:
+            shown[i, j] = vals[i, j]; alpha[i, j] = q
+    pad = 0.35 * (vals.max() - vals.min())
+    ax.imshow(shown, cmap="Blues", vmin=vals.min() - pad, vmax=vals.max() + pad, alpha=alpha, aspect="auto")
+    mid = (vals.min() + vals.max()) / 2
+    for i in range(r):
+        for j in range(c):
+            if alpha[i, j] > 0:
+                ax.text(j, i, f"{vals[i, j]:.2f}", ha="center", va="center", fontsize=15,
+                        color="white" if vals[i, j] > mid else "black", alpha=alpha[i, j])
+    ax.set_xlim(-0.5, c - 0.5); ax.set_ylim(r - 0.5, -0.5)
+    ax.set_title(f"Grid search, best F1 {vals.max():.2f}", fontsize=TITLE)
+    bare(ax)
 
 
 # ---------------------------------------------------------------- render
@@ -209,22 +158,17 @@ def main():
     FRAMES.mkdir(parents=True)
     plots = [(plot_lines, fig10_data()), (plot_beats, fig13_data()),
              (plot_bars, bars_data()), (plot_heat, heat_data())]
-    bg = Image.new("RGB", (W, H), BG)
+    plt.rcdefaults()
+    fig, axes = plt.subplots(2, 2, figsize=(W / 100, H / 100), dpi=100, facecolor="white")
+    fig.subplots_adjust(left=0.115, right=0.965, top=0.9, bottom=0.06, wspace=0.26, hspace=0.3)
     k = 0
-    for fn, data in plots:
-        last = None
-        for f in range(ND + 1):
-            fig = fn(f / ND, data)
-            path = FRAMES / f"f{k:04d}.png"
-            fig.savefig(path, dpi=100, facecolor=BG)
-            plt.close(fig)
-            last = path; k += 1
-        final = Image.open(last).convert("RGB")
-        assert final.size == (W, H), final.size
-        for _ in range(NH - 1):
-            final.save(FRAMES / f"f{k:04d}.png"); k += 1
-        for f in range(1, NF + 1):
-            Image.blend(final, bg, f / NF).save(FRAMES / f"f{k:04d}.png"); k += 1
+    for f in range(ND + 1):
+        for ax, (fn, data) in zip(axes.flat, plots):
+            ax.clear()
+            fn(ax, f / ND, data)
+        fig.savefig(FRAMES / f"f{k:04d}.png", dpi=100, facecolor="white"); k += 1
+    for _ in range(NH - 1):
+        shutil.copy(FRAMES / f"f{ND:04d}.png", FRAMES / f"f{k:04d}.png"); k += 1
     print("frames", k, "seconds", k / FPS)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(FRAMES / "f%04d.png"),
                     "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p",
