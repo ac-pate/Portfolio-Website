@@ -6,21 +6,39 @@
 @font-face { font-family: "Inter Tight"; src: url("/fonts/inter-tight-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
 
 /* ---------- tokens ---------- */
-:root, [data-theme="dark"] {
+/* Light is the default (no saved choice, or no script). The dark block must stay after it.
+   Each theme has one blue and a scale made from it: the same colour at different strengths.
+   --blue-rgb is the base; --a1..--a4 are the strengths of the four tints (dark needs more to show). */
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --page: #FFFFFF; --band: #F5F5F7; --fill: #E8E8ED; --hair: #D2D2D7;
+  --ink: #1D1D1F; --ink2: #5E5E63; --ink3: #6E6E73;
+  --accent: #0071E3; --accent-quiet: #B8D6F7;
+  --inverse-bg: #1D1D1F; --inverse-ink: #FFFFFF;
+  --blue-rgb: 0 113 227; --blue: #0071E3; --blue-ink: #0066CC; --blue-half: #80B8F1;
+  --blue-solid: #0071E3; --blue-solid-hover: #0068D1; --blue-solid-press: #005BB8;
+  --a1: .04; --a2: .08; --a3: .12; --a4: .20;
+  --shadow-media: 0 1px 2px rgb(0 0 0 / .04), 0 10px 24px -14px rgb(0 0 0 / .16);
+  --shadow-lift: 0 2px 4px rgb(var(--blue-rgb) / .06), 0 18px 36px -14px rgb(var(--blue-rgb) / .34);
+  --shadow-btn: 0 8px 18px -8px rgb(var(--blue-rgb) / .55);
+}
+[data-theme="dark"] {
   color-scheme: dark;
   --page: #141413; --band: #1C1C1B; --fill: #272725; --hair: #3A3936;
   --ink: #EDEBE6; --ink2: #A3A09A; --ink3: #908D86;
   --accent: #2997FF; --accent-quiet: #1F4E80;
   --inverse-bg: #EDEBE6; --inverse-ink: #141413;
-}
-[data-theme="light"] {
-  color-scheme: light;
-  --page: #FFFFFF; --band: #F5F5F3; --fill: #EAEAE7; --hair: #D6D5D1;
-  --ink: #1D1D1F; --ink2: #68686C; --ink3: #76767A;
-  --accent: #0071E3; --accent-quiet: #B8D6F7;
-  --inverse-bg: #1D1D1F; --inverse-ink: #FFFFFF;
+  --blue-rgb: 41 151 255; --blue: #2997FF; --blue-ink: #4DA8FF; --blue-half: #1F5C99;
+  --blue-solid: #0071E3; --blue-solid-hover: #0068D1; --blue-solid-press: #005BB8;
+  --a1: .07; --a2: .13; --a3: .19; --a4: .32;
+  --shadow-media: 0 1px 2px rgb(0 0 0 / .3), 0 12px 26px -14px rgb(0 0 0 / .7);
+  --shadow-lift: 0 2px 6px rgb(0 0 0 / .4), 0 18px 40px -14px rgb(var(--blue-rgb) / .42);
+  --shadow-btn: 0 8px 20px -8px rgb(var(--blue-rgb) / .6);
 }
 :root {
+  --blue-4: rgb(var(--blue-rgb) / var(--a1)); --blue-8: rgb(var(--blue-rgb) / var(--a2));
+  --blue-12: rgb(var(--blue-rgb) / var(--a3)); --blue-20: rgb(var(--blue-rgb) / var(--a4));
+  --ease: cubic-bezier(.28, .11, .32, 1);
   --display: "Inter Tight", "Inter", "Helvetica Neue", Arial, sans-serif;
   --text: "Inter", "Helvetica Neue", Arial, sans-serif;
   --mono: var(--text); /* dates and small labels use the text font */
@@ -328,6 +346,104 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 /* YouTube embed (portrait short) */
 .prose .yt { width: min(300px, 100%); aspect-ratio: 9 / 16; margin: 32px 0 12px; border-radius: var(--r-media); overflow: hidden; background: var(--band); }
 .yt iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* =====================================================================
+   THEME INTERACTION LAYER  (start)
+   Everything is quiet at rest. Blue shows up when you point, press, tab or scroll,
+   and always as a strength of the one blue from the tokens at the top:
+   --blue-4/8/12/20 fills and rings, --blue-half lines, --blue-ink text, --blue-solid fills.
+   The same rules serve both themes; only the tokens differ.
+   ===================================================================== */
+::selection { background: var(--blue-20); color: var(--ink); }
+.band { --accent: var(--blue-ink); } /* links on the grey band need the deeper blue to stay readable */
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.btn:focus-visible, .theme:focus-visible { outline-offset: 2px; box-shadow: 0 0 0 5px var(--blue-20); }
+
+/* nav: a soft fill behind the link you point at, a steady one behind the page you are on */
+.nav nav { isolation: isolate; }
+.nav nav a { position: relative; }
+.nav nav a::before { content: ""; position: absolute; z-index: -1; inset: 7px -10px; border-radius: 8px; background: var(--blue-8); opacity: 0; transform: scale(.94); transition: opacity .25s var(--ease), transform .25s var(--ease), background-color .25s var(--ease); }
+.nav nav a:hover::before { opacity: 1; transform: none; }
+.nav nav a[aria-current="page"]::before { opacity: 1; transform: none; background: var(--blue-4); }
+.nav nav a[aria-current="page"]:hover::before { background: var(--blue-8); }
+.nav nav a:active::before { background: var(--blue-12); }
+.nav nav a:focus-visible { outline: none; }
+.nav nav a:focus-visible::before { opacity: 1; transform: none; box-shadow: 0 0 0 2px var(--blue), 0 0 0 5px var(--blue-20); }
+@media (max-width: 734px) { .nav nav a::before { inset: 5px -8px; } }
+
+/* theme switch: sun in light, moon in dark; they turn into each other */
+.theme { position: relative; align-self: center; flex: none; width: 36px; height: 36px; min-height: 0; border-radius: 50%; justify-content: center; color: var(--ink); background: var(--band); transition: color .2s, background-color .25s var(--ease), box-shadow .25s var(--ease); }
+.theme svg { position: absolute; width: 18px; height: 18px; transition: opacity .3s var(--ease), transform .45s var(--ease); }
+.theme .i-moon, [data-theme="dark"] .theme .i-sun { opacity: 0; transform: rotate(-90deg) scale(.4); }
+[data-theme="dark"] .theme .i-moon { opacity: 1; transform: none; }
+.theme:hover { color: var(--blue-ink); background: var(--blue-8); }
+.theme:active { background: var(--blue-12); }
+@media (max-width: 734px) { .nav .theme { min-height: 0; } }
+
+/* text links outside prose: the word goes blue and a paler line of the same blue fades in under it */
+.links a, .row-links a, .more a, .next a, .foot a, .prose a, figcaption a, .updates a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: transparent; transition: color .2s, text-decoration-color .25s; }
+.links a:hover, .row-links a:hover, .more a:hover, .next a:hover, .foot a:hover { color: var(--blue-ink); text-decoration-color: var(--blue-half); }
+.prose a:hover, figcaption a:hover, .updates a:hover { text-decoration-color: var(--blue-half); text-underline-offset: 4px; }
+.links a:active, .row-links a:active, .more a:active, .next a:active { color: var(--blue); }
+
+/* list rows: the picture lifts on a blue shadow and takes the blue edge, the title follows */
+.row-media { display: block; border-radius: var(--r-media); transition: transform .35s var(--ease); }
+.row-media img, .row-media video, .gallery img { box-shadow: var(--shadow-media); transition: box-shadow .35s var(--ease), outline-color .2s; }
+.row-media:hover, .row:has(h3 a:hover) .row-media, .gallery a:hover { transform: translateY(-3px); }
+.row-media:hover img, .row-media:hover video, .row:has(h3 a:hover) .row-media img, .row:has(h3 a:hover) .row-media video, .gallery a:hover img { box-shadow: var(--shadow-lift); }
+.row h3 a, .tl h3 a, .pager a { transition: color .2s; }
+.row h3 a:hover, .row:has(.row-media:hover) h3 a, .tl h3 a:hover, .pager a:hover { color: var(--blue-ink); }
+.gallery a { display: block; border-radius: var(--r-media); transition: transform .35s var(--ease); }
+
+/* still pictures and clips in a writeup: a little depth so white pages are not flat */
+.entry-cover img, .entry-cover video, figure.media .clip-media, .prose p > img, .prose p > video, .talk-stage, .prose .yt { box-shadow: var(--shadow-media); }
+
+/* buttons: the dark one fills with blue, the grey ones take a tint and a ring */
+.btn { transition: background-color .25s var(--ease), color .2s, box-shadow .25s var(--ease), transform .15s var(--ease), opacity .2s; }
+.btn:not(:disabled):hover { background: var(--blue-12); color: var(--blue-ink); box-shadow: inset 0 0 0 1px var(--blue-20); }
+.btn:not(:disabled):active { background: var(--blue-20); transform: scale(.97); }
+.btn.primary:not(:disabled):hover { background: var(--blue-solid); color: #fff; opacity: 1; box-shadow: var(--shadow-btn); }
+.btn.primary:not(:disabled):active { background: var(--blue-solid-press); box-shadow: none; }
+
+/* tags: a tinted chip appears behind the one you point at (no shift: padding is cancelled by margin) */
+.tags a { padding: 2px 8px; margin: -2px -8px; border-radius: 6px; transition: color .2s, background-color .25s var(--ease); }
+.tags a:hover { color: var(--blue-ink); background: var(--blue-8); }
+.tags a:active { background: var(--blue-12); }
+
+/* previous / next entry: an arrow that leans the way you are going */
+.pager-prev span::before { content: "\2190"; display: inline-block; margin-right: 6px; transition: transform .3s var(--ease), color .2s; }
+.pager-next span::after { content: "\2192"; display: inline-block; margin-left: 6px; transition: transform .3s var(--ease), color .2s; }
+.pager-prev:hover span::before { transform: translateX(-4px); color: var(--blue); }
+.pager-next:hover span::after { transform: translateX(4px); color: var(--blue); }
+
+/* slide viewer: progress in blue under the slide, the stage answers the pointer */
+.talk-stage { transition: box-shadow .35s var(--ease); }
+.talk-stage:hover { box-shadow: var(--shadow-lift); }
+.talk-prog { height: 3px; margin-top: 12px; border-radius: 2px; background: var(--fill); overflow: hidden; }
+.talk-prog i { display: block; height: 100%; width: 0; border-radius: 2px; background: var(--blue); transition: width .4s var(--ease); }
+.talk-count b { color: var(--blue-ink); font-weight: 500; }
+.talk:fullscreen .talk-prog { width: min(100%, calc((100vh - 90px) * 1.7778)); margin-inline: auto; background: #2a2a2c; }
+
+/* small things: table rows, code, list bullets, the portrait */
+tbody tr { transition: background-color .2s; }
+tbody tr:hover td { background: var(--blue-4); }
+.prose :not(pre) > code { background: var(--blue-8); }
+.prose ul > li::marker { color: var(--blue-half); }
+.portrait { transition: box-shadow .5s var(--ease); }
+.portrait:hover { box-shadow: 0 0 0 3px var(--blue-20), 0 0 0 9px var(--blue-8); }
+
+/* entries below the fold ease in once as they are scrolled to (class set by the script in Base.astro) */
+.rv { opacity: 0; transform: translateY(14px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.rv.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rv { opacity: 1; transform: none; }
+  .row-media:hover, .row:has(h3 a:hover) .row-media, .gallery a:hover, .btn:not(:disabled):active { transform: none; }
+  .theme svg { transition: none; }
+  .pager-prev:hover span::before, .pager-next:hover span::after { transform: none; }
+}
+@media print { .rv { opacity: 1; transform: none; } .theme, .talk-bar, .talk-prog { display: none; } }
+/* THEME INTERACTION LAYER  (end) */
 
 /* ---------- home: clips under the portrait ---------- */
 .side-clips { display: none; }

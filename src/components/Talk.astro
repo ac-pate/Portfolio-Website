@@ -22,6 +22,7 @@ const slides = (deck?.slides ?? []).filter((s: any) => !s.placeholder);
         </div>
       ))}
     </div>
+    <div class="talk-prog" aria-hidden="true"><i data-prog></i></div>
     <div class="talk-bar">
       <button type="button" class="btn" data-prev aria-label="Previous slide">Previous</button>
       <span class="talk-count" aria-live="polite"><b data-n>1</b> / {slides.length}</span>
@@ -43,6 +44,7 @@ const slides = (deck?.slides ?? []).filter((s: any) => !s.placeholder);
         });
       });
       n.textContent = i + 1;
+      t.querySelector("[data-prog]").style.width = ((i + 1) / slides.length) * 100 + "%";
       t.querySelector("[data-prev]").disabled = i === 0;
       t.querySelector("[data-next]").disabled = i === slides.length - 1;
     };
