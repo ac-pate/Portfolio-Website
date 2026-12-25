@@ -28,7 +28,7 @@ date: 2024-09-01
 image: /images/uploads/animation_pipeline_inspection.gif
 coverImage: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
 galleryImages: []
-thumb: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
+thumb: /ekf/pipeline.gif
 hero: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
 ---
 This was the course project for Autonomy for Mobile Robots (ELEC 473). I implemented an Extended Kalman Filter for sensor fusion, which means combining several noisy sensors into one better estimate.
