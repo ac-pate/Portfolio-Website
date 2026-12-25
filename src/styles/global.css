@@ -334,7 +334,7 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 @media (min-width: 735px) { .side-clips { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; } }
 .side-clips a { display: block; border-radius: 10px; overflow: hidden; background: var(--band); transition: transform .25s ease, box-shadow .25s ease; }
 .side-clips video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
-.side-clips a:hover, .side-clips a:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 1.5px var(--accent), 0 10px 24px color-mix(in srgb, var(--accent) 22%, transparent); }
+.side-clips a:hover, .side-clips a:focus-visible { transform: translateY(-2px); box-shadow: 0 0 0 1.5px var(--accent); }
 
 /* ---------- hands on: wall of clips ---------- */
 .wall { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; margin-top: 48px; }
@@ -342,7 +342,7 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .tile { all: unset; display: block; cursor: pointer; min-width: 0; }
 .tile-media { position: relative; display: block; border-radius: var(--r-media); overflow: hidden; background: var(--band); transition: transform .25s ease, box-shadow .25s ease; }
 .tile video { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.tile:hover .tile-media, .tile:focus-visible .tile-media { transform: scale(1.03); box-shadow: 0 0 0 1.5px var(--accent), 0 14px 32px color-mix(in srgb, var(--accent) 24%, transparent); }
+.tile:hover .tile-media, .tile:focus-visible .tile-media { transform: scale(1.03); box-shadow: 0 0 0 1.5px var(--accent); }
 .tile-text { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font: 400 15px/1.35 var(--text); color: var(--ink3); }
 .tile-text b { font-weight: 500; color: var(--ink); }
 .tile:hover .tile-text b { color: var(--accent); }
