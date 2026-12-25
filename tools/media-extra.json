@@ -75,7 +75,7 @@
   {"key":"/crawlr/sinkage-overlay.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-sinkage-overlay.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":6},
   {"key":"/coen498/walking-signal.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/assignment_2/report/images/walking_signal.png"},
   {"key":"/coen498/adl-traces.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/tutorial_3_submission/images/output.png"},
-  {"key":"/cadence/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cadence-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
+  {"key":"/cadence/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cadence-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4,"clipDur":40},
   {"key":"/reports/fleetdeck.pdf","src":"D:/Desktop/Classes/Fall_2026/COMP 598/Project/report/main.pdf"},
   {"key":"/ekf/pipeline.gif","src":"D:/Desktop/Classes/Fall_2025/ELEC_473/Kalman-Filter-Project/plots/section_2/animation_pipeline_inspection.gif","clipStart":0,"clipDur":35.7,"clipVf":"crop=692:432:32:60,setpts=PTS/3"},
   {"key":"/reports/ekf-sensor-fusion-r.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/ekf-sensor-fusion.pdf"},
@@ -85,8 +85,8 @@
   {"key":"/reports/crawlr-engr412.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/crawlr-engr412.pdf"},
   {"key":"/crawlr/mujoco.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-mujoco.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/talks/dreamer-cover.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/public/talks/dreamer/slide-01.webp"},
-  {"key":"/rna/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/rna-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4.5},
-  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
+  {"key":"/rna/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/rna-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4.5,"clipDur":40},
+  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5,"clipDur":40},
   {"key":"/innovation-fund/award-thumb.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/if-thumb.jpg"},
   {"key":"/cec/crane-lift.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cec/crane-lift.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/cec/win-reaction.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cec/win-reaction.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":0.5},
@@ -132,5 +132,5 @@
   {"key":"/makeuoft/cap-worn.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/25.png"},
   {"key":"/talks/dreamer-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/dreamer-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
   {"key":"/coen498/running-signal.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen/running-signal.png"},
-  {"key":"/linear/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/linear-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5}
+  {"key":"/linear/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/linear-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5,"clipDur":40}
 ]

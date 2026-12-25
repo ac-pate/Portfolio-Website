@@ -1213,17 +1213,6 @@
   "width": 741,
   "height": 616
  },
- "/cadence/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/cadence-thumb.mp4",
-  "poster": "/media/cadence-thumb-p.webp",
-  "thumb": "/media/cadence-thumb-t.webp",
-  "width": 1152,
-  "height": 720,
-  "duration": 8.4,
-  "clip": "/media/cadence-thumb-c.mp4"
- },
  "/reports/fleetdeck.pdf": {
   "type": "file",
   "src": "/media/reports-fleetdeck.pdf"
@@ -1626,17 +1615,6 @@
   "width": 835,
   "height": 367
  },
- "/rna/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/rna-thumb.mp4",
-  "poster": "/media/rna-thumb-p.webp",
-  "thumb": "/media/rna-thumb-t.webp",
-  "width": 1120,
-  "height": 700,
-  "duration": 5.1,
-  "clip": "/media/rna-thumb-c.mp4"
- },
  "/talks/dreamer-thumb.mp4": {
   "type": "video",
   "loop": true,
@@ -1648,6 +1626,28 @@
   "duration": 10,
   "clip": "/media/talks-dreamer-thumb-c.mp4"
  },
+ "/cadence/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/cadence-thumb.mp4",
+  "poster": "/media/cadence-thumb-p.webp",
+  "thumb": "/media/cadence-thumb-t.webp",
+  "width": 1152,
+  "height": 720,
+  "duration": 18.4,
+  "clip": "/media/cadence-thumb-c.mp4"
+ },
+ "/rna/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/rna-thumb.mp4",
+  "poster": "/media/rna-thumb-p.webp",
+  "thumb": "/media/rna-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 13.5,
+  "clip": "/media/rna-thumb-c.mp4"
+ },
  "/coen498/thumb.mp4": {
   "type": "video",
   "loop": true,
@@ -1656,7 +1656,7 @@
   "thumb": "/media/coen498-thumb-t.webp",
   "width": 1120,
   "height": 700,
-  "duration": 6,
+  "duration": 14,
   "clip": "/media/coen498-thumb-c.mp4"
  },
  "/linear/thumb.mp4": {
@@ -1667,7 +1667,7 @@
   "thumb": "/media/linear-thumb-t.webp",
   "width": 1120,
   "height": 700,
-  "duration": 5.5,
+  "duration": 13.3,
   "clip": "/media/linear-thumb-c.mp4"
  }
 }
