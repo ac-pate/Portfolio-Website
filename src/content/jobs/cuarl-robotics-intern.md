@@ -113,6 +113,32 @@ My first approach used ArUco markers and an offboard camera. It reached 13.2 Hz,
 
 Figure 12. The first approach: a camera on the floor tracks a marker on the rover and reports its distance. Slowed down 3 times.
 
+![Greyscale depth image from the camera with a small box drawn on the detected marker and a depth reading in millimetres](/crawlr/zed-marker-depth.webp)
+
+Figure 13. The same marker found in the depth image, with its distance read from the depth.
+
+I tested the camera-based tracking on the lab's Clearpath Husky before moving it to CRAWLR, with the camera and a laptop on top. I drove it down a taped lane in the hallway and turned it on the spot, and logged the pose for each run.
+
+![A yellow Clearpath Husky with a laptop and a stereo camera on top driving away down a tiled hallway between two lines of yellow tape](/crawlr/husky-drive.mp4)
+
+Figure 14. A straight test run on the Husky, sped up 6 times.
+
+![A monitor showing a 3D view where a small set of coordinate axes moves as the robot beside the desk is driven](/crawlr/husky-pose.mp4)
+
+Figure 15. The estimated pose moving on screen while the Husky is driven, sped up 3 times.
+
+![Four plots from one straight run: the path, distance against time rising to 3 m, velocity, and the pose rate holding near 24 Hz](/crawlr/zed-straight.png)
+
+Figure 16. A straight run of about 3 m. The pose rate, bottom right, stays near 24 Hz.
+
+![Four plots from a turn on the spot: a circular path, position, velocity, and the pose rate near 24 Hz](/crawlr/zed-turn.png)
+
+Figure 17. A turn on the spot.
+
+![A yellow Clearpath Husky A200 robot in a hallway](/crawlr/husky.jpg)
+
+Figure 18. The Husky.
+
 Measured on 20 recordings in October 2025, the pose arrives at about 24 Hz, position noise is 0.1 to 0.8 mm per axis with the rover standing still, and drift is at most 3 mm over 7 minutes. I did not measure accuracy against a ground-truth system, so these numbers say how steady the estimate is, not how accurate. The system is now part of the rover and is used in the experiments run on it, and I am a co-author on the resulting journal manuscript, which is under review.
 
 ## Control stack and teleoperation
@@ -125,10 +151,4 @@ When I started, the hardware existed but nobody could drive it remotely. I built
 
 ![Desktop screenshot of the rover model in simulation next to terminal windows running the control stack](/images/uploads/screenshot_2025-06-12_173712_vbkktl.png)
 
-Figure 13. The rover in simulation with the control stack running.
-
-## Around the lab
-
-![A yellow Clearpath Husky A200 robot in a hallway](/crawlr/husky.jpg)
-
-Figure 14. The lab's Clearpath Husky A200.
+Figure 19. The rover in simulation with the control stack running.

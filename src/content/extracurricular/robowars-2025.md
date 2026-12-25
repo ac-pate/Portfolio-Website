@@ -1,7 +1,7 @@
 ---
 title: Robowars 2025
 description: I entered two sumo robots. One ran a state machine on a Teensy, the other ran YOLO on a Jetson with a depth camera.
-heroAlt: The black sumo ring at Robowars 2025 seen from above, with two robots on it and spectators behind a barrier.
+heroAlt: A black sumo ring on a concrete floor with a black robot and a purple robot on it.
 role: Solo entry, 2 robots
 with: IEEE Concordia
 stack: Teensy 4.0, VESC, Jetson Orin Nano, Intel RealSense, YOLO
@@ -15,9 +15,12 @@ link: ''
 award: ''
 image: /images/uploads/20250517_105750.jpg
 coverImage: ''
-galleryImages: []
-thumb: /images/uploads/20250517_105750.jpg
-hero: /images/uploads/20250517_105750.jpg
+galleryImages:
+  - /robowars/shell.jpg
+  - /robowars/internals.jpg
+  - /robowars/wiring.jpg
+thumb: /robowars/match-thumb.mp4
+hero: /robowars/match-hero.mp4
 tags:
   - Sumo
   - Autonomous
@@ -39,4 +42,16 @@ Robowars is IEEE Concordia's annual autonomous sumo robot competition. After lea
 | Sensing | ToF distance sensors | RGB-D camera + YOLO |
 | Control | State machine | ML inference pipeline |
 
+![A black box-shaped robot and a purple robot move around a black sumo ring while spectators stand behind a barrier](/robowars/match.mp4)
+
+Figure 1. Back with Vengeance, in black, on the ring with a purple opponent.
+
+![A black robot with BLACK COPY lettering on its lid in the foreground of a sumo ring, facing a yellow robot on the far edge](/robowars/faceoff.jpg)
+
+Figure 2. Back with Vengeance facing a yellow opponent across the ring.
+
 Both robots competed and performed well. They were two stages of my learning: one refined the traditional approach, and the other explored what is possible with modern AI hardware. Building them in parallel showed me the tradeoffs between classical embedded control and a learned perception pipeline at first hand. Running two builds at once was also more than I could handle well.
+
+![About a dozen sumo robots of different shapes and colours sitting on one ring with red and blue floor tiles around it](/robowars/ring-all-robots.jpg)
+
+Figure 3. About a dozen robots on one ring.

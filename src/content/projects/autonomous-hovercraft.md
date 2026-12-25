@@ -21,7 +21,7 @@ coverImage: /images/uploads/screenshot-2024-04-14-175432.png
 galleryImages:
   - /images/uploads/screenshot-2024-04-14-012848.png
   - /images/uploads/20240325_191222.jpg
-thumb: /images/uploads/screenshot_20241011_143625_gallery.jpg
+thumb: /hovercraft/hovercraft-thumb.mp4
 hero: /images/uploads/screenshot-2024-04-14-175432.png
 heroAlt: ''
 tags:

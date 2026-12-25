@@ -1304,5 +1304,316 @@
   "thumb": "/media/innovation-fund-award-thumb-t.webp",
   "width": 1300,
   "height": 812
+ },
+ "/cec/crane-lift.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/cec-crane-lift.mp4",
+  "poster": "/media/cec-crane-lift-p.webp",
+  "thumb": "/media/cec-crane-lift-t.webp",
+  "width": 324,
+  "height": 720,
+  "duration": 8.6
+ },
+ "/cec/win-reaction.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/cec-win-reaction.mp4",
+  "poster": "/media/cec-win-reaction-p.webp",
+  "thumb": "/media/cec-win-reaction-t.webp",
+  "width": 406,
+  "height": 720,
+  "duration": 7.3
+ },
+ "/cec/boats-tub.jpg": {
+  "type": "image",
+  "src": "/media/cec-boats-tub.webp",
+  "thumb": "/media/cec-boats-tub-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/cec/stage-certificates.jpg": {
+  "type": "image",
+  "src": "/media/cec-stage-certificates.webp",
+  "thumb": "/media/cec-stage-certificates-t.webp",
+  "width": 1500,
+  "height": 2000
+ },
+ "/cec/flag-group.jpg": {
+  "type": "image",
+  "src": "/media/cec-flag-group.webp",
+  "thumb": "/media/cec-flag-group-t.webp",
+  "width": 1470,
+  "height": 1126
+ },
+ "/cec/staircase.jpg": {
+  "type": "image",
+  "src": "/media/cec-staircase.webp",
+  "thumb": "/media/cec-staircase-t.webp",
+  "width": 1500,
+  "height": 2000
+ },
+ "/cec/tub-judging.jpg": {
+  "type": "image",
+  "src": "/media/cec-tub-judging.webp",
+  "thumb": "/media/cec-tub-judging-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/cec/lighthouse-window.jpg": {
+  "type": "image",
+  "src": "/media/cec-lighthouse-window.webp",
+  "thumb": "/media/cec-lighthouse-window-t.webp",
+  "width": 1600,
+  "height": 901
+ },
+ "/cec/dessert-table.jpg": {
+  "type": "image",
+  "src": "/media/cec-dessert-table.webp",
+  "thumb": "/media/cec-dessert-table-t.webp",
+  "width": 1126,
+  "height": 2000
+ },
+ "/makeuoft/cap-side.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-cap-side.webp",
+  "thumb": "/media/makeuoft-cap-side-t.webp",
+  "width": 1600,
+  "height": 901
+ },
+ "/makeuoft/hero-depth.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-hero-depth.webp",
+  "thumb": "/media/makeuoft-hero-depth-t.webp",
+  "width": 1600,
+  "height": 686
+ },
+ "/makeuoft/keyboard-test.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-keyboard-test.webp",
+  "thumb": "/media/makeuoft-keyboard-test-t.webp",
+  "width": 1600,
+  "height": 901
+ },
+ "/makeuoft/detection.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/makeuoft-detection.mp4",
+  "poster": "/media/makeuoft-detection-p.webp",
+  "thumb": "/media/makeuoft-detection-t.webp",
+  "width": 406,
+  "height": 720,
+  "duration": 4
+ },
+ "/makeuoft/depth-wave.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/makeuoft-depth-wave.mp4",
+  "poster": "/media/makeuoft-depth-wave-p.webp",
+  "thumb": "/media/makeuoft-depth-wave-t.webp",
+  "width": 406,
+  "height": 720,
+  "duration": 10
+ },
+ "/makeuoft/ir-view.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-ir-view.webp",
+  "thumb": "/media/makeuoft-ir-view-t.webp",
+  "width": 1600,
+  "height": 901
+ },
+ "/makeuoft/detection-teammate.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-detection-teammate.webp",
+  "thumb": "/media/makeuoft-detection-teammate-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/makeuoft/detection-screen.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-detection-screen.webp",
+  "thumb": "/media/makeuoft-detection-screen-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/makeuoft/motors-bag.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-motors-bag.webp",
+  "thumb": "/media/makeuoft-motors-bag-t.webp",
+  "width": 899,
+  "height": 1599
+ },
+ "/makeuoft/servo-parts.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-servo-parts.webp",
+  "thumb": "/media/makeuoft-servo-parts-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/makeuoft/code-6am.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-code-6am.webp",
+  "thumb": "/media/makeuoft-code-6am-t.webp",
+  "width": 1600,
+  "height": 901
+ },
+ "/makeuoft/team-table.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-team-table.webp",
+  "thumb": "/media/makeuoft-team-table-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/makeuoft/cap-demo.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-cap-demo.webp",
+  "thumb": "/media/makeuoft-cap-demo-t.webp",
+  "width": 1600,
+  "height": 2842
+ },
+ "/makeuoft/food.jpg": {
+  "type": "image",
+  "src": "/media/makeuoft-food.webp",
+  "thumb": "/media/makeuoft-food-t.webp",
+  "width": 1600,
+  "height": 901
+ },
+ "/robowars/match-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-match-thumb.mp4",
+  "poster": "/media/robowars-match-thumb-p.webp",
+  "thumb": "/media/robowars-match-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 9,
+  "clip": "/media/robowars-match-thumb-c.mp4"
+ },
+ "/robowars/match-hero.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-match-hero.mp4",
+  "poster": "/media/robowars-match-hero-p.webp",
+  "thumb": "/media/robowars-match-hero-t.webp",
+  "width": 1680,
+  "height": 720,
+  "duration": 12
+ },
+ "/robowars/match.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-match.mp4",
+  "poster": "/media/robowars-match-p.webp",
+  "thumb": "/media/robowars-match-t.webp",
+  "width": 960,
+  "height": 720,
+  "duration": 11
+ },
+ "/robowars/practice-ring.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-practice-ring.mp4",
+  "poster": "/media/robowars-practice-ring-p.webp",
+  "thumb": "/media/robowars-practice-ring-t.webp",
+  "width": 576,
+  "height": 720,
+  "duration": 10
+ },
+ "/robowars/depth-screen.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-depth-screen.mp4",
+  "poster": "/media/robowars-depth-screen-p.webp",
+  "thumb": "/media/robowars-depth-screen-t.webp",
+  "width": 576,
+  "height": 720,
+  "duration": 3.4
+ },
+ "/robowars/ring-all-robots.jpg": {
+  "type": "image",
+  "src": "/media/robowars-ring-all-robots.webp",
+  "thumb": "/media/robowars-ring-all-robots-t.webp",
+  "width": 1600,
+  "height": 1600
+ },
+ "/robowars/faceoff.jpg": {
+  "type": "image",
+  "src": "/media/robowars-faceoff.webp",
+  "thumb": "/media/robowars-faceoff-t.webp",
+  "width": 1600,
+  "height": 2133
+ },
+ "/robowars/shell.jpg": {
+  "type": "image",
+  "src": "/media/robowars-shell.webp",
+  "thumb": "/media/robowars-shell-t.webp",
+  "width": 1600,
+  "height": 2133
+ },
+ "/robowars/internals.jpg": {
+  "type": "image",
+  "src": "/media/robowars-internals.webp",
+  "thumb": "/media/robowars-internals-t.webp",
+  "width": 1600,
+  "height": 2133
+ },
+ "/robowars/wiring.jpg": {
+  "type": "image",
+  "src": "/media/robowars-wiring.webp",
+  "thumb": "/media/robowars-wiring-t.webp",
+  "width": 1600,
+  "height": 2133
+ },
+ "/hovercraft/hovercraft-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/hovercraft-hovercraft-thumb.mp4",
+  "poster": "/media/hovercraft-hovercraft-thumb-p.webp",
+  "thumb": "/media/hovercraft-hovercraft-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 6.4,
+  "clip": "/media/hovercraft-hovercraft-thumb-c.mp4"
+ },
+ "/crawlr/husky-drive.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-husky-drive.mp4",
+  "poster": "/media/crawlr-husky-drive-p.webp",
+  "thumb": "/media/crawlr-husky-drive-t.webp",
+  "width": 404,
+  "height": 720,
+  "duration": 11
+ },
+ "/crawlr/husky-pose.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-husky-pose.mp4",
+  "poster": "/media/crawlr-husky-pose-p.webp",
+  "thumb": "/media/crawlr-husky-pose-t.webp",
+  "width": 404,
+  "height": 720,
+  "duration": 10
+ },
+ "/crawlr/zed-straight.png": {
+  "type": "image",
+  "src": "/media/crawlr-zed-straight.webp",
+  "thumb": "/media/crawlr-zed-straight-t.webp",
+  "width": 1600,
+  "height": 1000
+ },
+ "/crawlr/zed-turn.png": {
+  "type": "image",
+  "src": "/media/crawlr-zed-turn.webp",
+  "thumb": "/media/crawlr-zed-turn-t.webp",
+  "width": 1600,
+  "height": 1000
+ },
+ "/crawlr/zed-marker-depth.webp": {
+  "type": "image",
+  "src": "/media/crawlr-zed-marker-depth.webp",
+  "thumb": "/media/crawlr-zed-marker-depth-t.webp",
+  "width": 426,
+  "height": 240
  }
 }

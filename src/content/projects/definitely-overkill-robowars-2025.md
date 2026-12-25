@@ -48,13 +48,17 @@ Most sumo robots run on a microcontroller with IR sensors. I brought a Jetson Or
 
 The RealSense D400 streams RGB and depth. OpenCV preprocesses the images, a YOLO model I trained for this one use detects the opponent on the Jetson GPU in real time, and point cloud analysis of the depth data gives the opponent's distance and position. Analog boundary sensors tell the robot where the ring ends.
 
+![A monitor showing a camera image of a room beside a colour-coded depth map with a green line and a distance readout in metres](/robowars/depth-screen.mp4)
+
+Figure 1. The colour image and the depth map side by side on a monitor.
+
 An embedded microcontroller sits between the Jetson's commands and the motor drivers. The motors are brushless, chosen for their torque-to-weight ratio. I designed the chassis in CAD to fit the camera, the Jetson and the motors inside the weight limit, 3D printed it, and routed the sensor cables cleanly.
 
 Most of the work was integration: setting up the Jetson for real-time inference with CUDA, managing its heat, pulling depth maps out of the RealSense SDK, and getting GPU inference, depth processing and motor control to run together within the latency budget. I used Foxglove and ROS tools to monitor and debug the robot remotely.
 
 ![CAD model of Definitely Overkill with the depth camera at the front, a wheel behind a transparent side panel and the robot's name on the top plate](/images/uploads/screenshot_2025-10-22_032938_zak7ne.png)
 
-Figure 1. The chassis in CAD.
+Figure 2. The chassis in CAD.
 
 ## Result
 
