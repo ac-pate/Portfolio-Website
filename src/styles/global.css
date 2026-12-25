@@ -283,3 +283,10 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .pager-next { text-align: right; }
 .pager + .next { margin-top: 40px; }
 @media print { .pager, .tags { display: none; } }
+
+/* ---------- cover banner at the top of an entry page ---------- */
+.cover { padding-top: 32px; }
+.cover img, .cover video { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--r-media); background: var(--band); }
+@media (min-width: 640px) { .cover img, .cover video { aspect-ratio: 16/9; } }
+@media (min-width: 900px) { .cover img, .cover video { aspect-ratio: 21/9; } }
+.cover + .p-head { padding-top: 40px; }

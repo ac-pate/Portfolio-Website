@@ -998,5 +998,229 @@
  "/pdf/reference-letter-cuarl.pdf": {
   "type": "file",
   "src": "/media/pdf-reference-letter-cuarl.pdf"
+ },
+ "/mimic/poster.jpg": {
+  "type": "image",
+  "src": "/media/mimic-poster.webp",
+  "thumb": "/media/mimic-poster-t.webp",
+  "width": 1545,
+  "height": 1999
+ },
+ "/mimic/axe-fk.png": {
+  "type": "image",
+  "src": "/media/mimic-axe-fk.webp",
+  "thumb": "/media/mimic-axe-fk-t.webp",
+  "width": 1600,
+  "height": 1298
+ },
+ "/crawlr/husky.jpg": {
+  "type": "image",
+  "src": "/media/crawlr-husky.webp",
+  "thumb": "/media/crawlr-husky-t.webp",
+  "width": 1500,
+  "height": 2000
+ },
+ "/crawlr/sinkage-flat.webp": {
+  "type": "image",
+  "src": "/media/crawlr-sinkage-flat.webp",
+  "thumb": "/media/crawlr-sinkage-flat-t.webp",
+  "width": 1600,
+  "height": 836
+ },
+ "/crawlr/sinkage-slope.webp": {
+  "type": "image",
+  "src": "/media/crawlr-sinkage-slope.webp",
+  "thumb": "/media/crawlr-sinkage-slope-t.webp",
+  "width": 1600,
+  "height": 906
+ },
+ "/crawlr/apriltags.webp": {
+  "type": "image",
+  "src": "/media/crawlr-apriltags.webp",
+  "thumb": "/media/crawlr-apriltags-t.webp",
+  "width": 1600,
+  "height": 961
+ },
+ "/crawlr/sinkage-wheel.webp": {
+  "type": "image",
+  "src": "/media/crawlr-sinkage-wheel.webp",
+  "thumb": "/media/crawlr-sinkage-wheel-t.webp",
+  "width": 640,
+  "height": 671
+ },
+ "/crawlr/wheel-cad.png": {
+  "type": "image",
+  "src": "/media/crawlr-wheel-cad.webp",
+  "thumb": "/media/crawlr-wheel-cad-t.webp",
+  "width": 1529,
+  "height": 967
+ },
+ "/innovation-fund/article.webp": {
+  "type": "image",
+  "src": "/media/innovation-fund-article.webp",
+  "thumb": "/media/innovation-fund-article-t.webp",
+  "width": 1600,
+  "height": 1269
+ },
+ "/innovation-fund/demo-day-group.jpg": {
+  "type": "image",
+  "src": "/media/innovation-fund-demo-day-group.webp",
+  "thumb": "/media/innovation-fund-demo-day-group-t.webp",
+  "width": 1600,
+  "height": 1205
+ },
+ "/innovation-fund/award.jpg": {
+  "type": "image",
+  "src": "/media/innovation-fund-award.webp",
+  "thumb": "/media/innovation-fund-award-t.webp",
+  "width": 1600,
+  "height": 1205
+ },
+ "/coen498/walking-grid.png": {
+  "type": "image",
+  "src": "/media/coen498-walking-grid.webp",
+  "thumb": "/media/coen498-walking-grid-t.webp",
+  "width": 1589,
+  "height": 886
+ },
+ "/coen498/running-grid.png": {
+  "type": "image",
+  "src": "/media/coen498-running-grid.webp",
+  "thumb": "/media/coen498-running-grid-t.webp",
+  "width": 1589,
+  "height": 886
+ },
+ "/coen498/walking-spectrum.png": {
+  "type": "image",
+  "src": "/media/coen498-walking-spectrum.webp",
+  "thumb": "/media/coen498-walking-spectrum-t.webp",
+  "width": 1007,
+  "height": 386
+ },
+ "/coen498/adl-confusion.png": {
+  "type": "image",
+  "src": "/media/coen498-adl-confusion.webp",
+  "thumb": "/media/coen498-adl-confusion-t.webp",
+  "width": 1600,
+  "height": 1415
+ },
+ "/coen498/adl-grid-search.png": {
+  "type": "image",
+  "src": "/media/coen498-adl-grid-search.webp",
+  "thumb": "/media/coen498-adl-grid-search-t.webp",
+  "width": 1600,
+  "height": 1333
+ },
+ "/coen498/adl-signals.png": {
+  "type": "image",
+  "src": "/media/coen498-adl-signals.webp",
+  "thumb": "/media/coen498-adl-signals-t.webp",
+  "width": 1190,
+  "height": 790
+ },
+ "/crawlr/orbit.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-orbit.mp4",
+  "poster": "/media/crawlr-orbit-p.webp",
+  "thumb": "/media/crawlr-orbit-t.webp",
+  "width": 1282,
+  "height": 720,
+  "duration": 4.7
+ },
+ "/crawlr/twin.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-twin.mp4",
+  "poster": "/media/crawlr-twin-p.webp",
+  "thumb": "/media/crawlr-twin-t.webp",
+  "width": 1920,
+  "height": 540,
+  "duration": 11.5
+ },
+ "/crawlr/swarm.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-swarm.mp4",
+  "poster": "/media/crawlr-swarm-p.webp",
+  "thumb": "/media/crawlr-swarm-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 7.7
+ },
+ "/crawlr/floor-close.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-floor-close.mp4",
+  "poster": "/media/crawlr-floor-close-p.webp",
+  "thumb": "/media/crawlr-floor-close-t.webp",
+  "width": 720,
+  "height": 720,
+  "duration": 12
+ },
+ "/crawlr/floor-wide.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-floor-wide.mp4",
+  "poster": "/media/crawlr-floor-wide-p.webp",
+  "thumb": "/media/crawlr-floor-wide-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 11.7
+ },
+ "/crawlr/sim-monitor.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-sim-monitor.mp4",
+  "poster": "/media/crawlr-sim-monitor-p.webp",
+  "thumb": "/media/crawlr-sim-monitor-t.webp",
+  "width": 404,
+  "height": 720,
+  "duration": 6.7
+ },
+ "/crawlr/aruco.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-aruco.mp4",
+  "poster": "/media/crawlr-aruco-p.webp",
+  "thumb": "/media/crawlr-aruco-t.webp",
+  "width": 848,
+  "height": 478,
+  "duration": 7
+ },
+ "/crawlr/sinkage-overlay.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-sinkage-overlay.mp4",
+  "poster": "/media/crawlr-sinkage-overlay-p.webp",
+  "thumb": "/media/crawlr-sinkage-overlay-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 12.2
+ },
+ "/coen498/walking-signal.png": {
+  "type": "image",
+  "src": "/media/coen498-walking-signal.webp",
+  "thumb": "/media/coen498-walking-signal-t.webp",
+  "width": 827,
+  "height": 367
+ },
+ "/coen498/adl-traces.png": {
+  "type": "image",
+  "src": "/media/coen498-adl-traces.webp",
+  "thumb": "/media/coen498-adl-traces-t.webp",
+  "width": 741,
+  "height": 616
+ },
+ "/cadence/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/cadence-thumb.mp4",
+  "poster": "/media/cadence-thumb-p.webp",
+  "thumb": "/media/cadence-thumb-t.webp",
+  "width": 1152,
+  "height": 720,
+  "duration": 8.4,
+  "clip": "/media/cadence-thumb-c.mp4"
  }
 }

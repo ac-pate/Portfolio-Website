@@ -100,6 +100,10 @@ Figure 7. Teleoperating the MOVO with the Axe4 arms at the capstone demo.
 
 Figure 8. Axe4, the teleoperation arm.
 
+![3D plot of the left and right teleoperation arms drawn as joint chains, with the commanded Cartesian velocity of each arm printed above](/mimic/axe-fk.png)
+
+Figure 11. Checking the forward kinematics and calibration of the two teleoperation arms: each arm is drawn from its joint readings, and the tool motion is turned into a Cartesian command.
+
 ## My part
 
 I co-led the team. I owned the base electronics and its ESP32 controller, power and onboard compute, and the training side: a training manager that queues runs across our machines and the cluster, the dataset merging that keeps each episode's instruction intact, and the evaluation runs. On the MOVO I wrote the Jacobian-based mapping that turns Cartesian teleoperation commands into joint velocities while holding selected joints still.
@@ -107,6 +111,10 @@ I co-led the team. I owned the base electronics and its ESP32 controller, power 
 ![The six of us standing behind the MOVO and MIMIC at the capstone demo](/mimic/team.jpg)
 
 Figure 9. The team with both robots at the capstone demo.
+
+![Black poster titled How do robots learn human skills, with chalk-style drawings of MIMIC, the Axe4 controller and the MOVO, for a live demo at the Concordia EV Atrium on March 31st, 2026](/mimic/poster.jpg)
+
+Figure 12. The poster for our live demo in the Concordia EV Atrium on 31 March 2026.
 
 ## How it started
 

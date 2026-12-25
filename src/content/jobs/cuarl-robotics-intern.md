@@ -32,9 +32,13 @@ technologies:
 ---
 CRAWLR (Concordia Robotic Articulated Wheel-Legged Rover) is a rover at Concordia's Aerospace Robotics Lab, built to study ways of moving through soft soil where ordinary wheels sink. It has 16 actuators. I joined Dr. Krzysztof Skonieczny's lab as an intern in May 2025, stayed on part time through the fall, came back for a research assistant contract in August 2026, and have kept working on the rover since.
 
-![Animated render of the rover on Mars-like terrain: the camera orbits and rises to a top view while the 12 leg joints and 4 wheels are highlighted](/crawlr/meet.mp4)
+![Animated render of the rover on Mars-like terrain, with the camera moving around it](/crawlr/orbit.mp4)
 
-Figure 1. CRAWLR: 4 legs with 3 revolute joints each, and 16 motors. A render from the video I made for the lab's manuscript.
+Figure 1. CRAWLR has 4 legs with 3 revolute joints each, and a wheel at the end of every leg: 16 motors in all. This is a render of my simulation model.
+
+![The real rover on a concrete floor, seen from close up, stretching its legs out and pulling them back in to move forward](/crawlr/floor-close.mp4)
+
+Figure 2. The real rover inching on a concrete floor, sped up 5 times.
 
 ## Control stack and teleoperation
 
@@ -44,17 +48,21 @@ When I started, the hardware existed but nobody could drive it remotely. I built
 
 ![Desktop screenshot of the rover model in simulation next to terminal windows running the control stack](/images/uploads/screenshot_2025-06-12_173712_vbkktl.png)
 
-Figure 2. The rover in simulation with the control stack running.
+Figure 3. The rover in simulation with the control stack running.
 
 ## Onboard pose tracking
 
 Wheels slip in soft soil. Inching is a gait where the rover anchors one pair of wheels and pushes or pulls the other pair with its legs, and a researcher's closed-loop inching controller needed the rover's pose as feedback.
 
-![Animated side view of the simulated rover doing one push and one pull, with rings marking the anchored pair of wheels](/crawlr/inching.mp4)
+![Wide fixed-camera view of the rover crossing a hall by repeatedly extending and retracting its legs](/crawlr/floor-wide.mp4)
 
-Figure 3. One inching cycle, rendered in simulation.
+Figure 4. Inching across the hall, sped up 12 times.
 
- My first approach used ArUco markers and an offboard camera. It reached 13.2 Hz, which was too slow, so I replaced it with visual-inertial tracking from a ZED 2i stereo camera, running in a Docker container on the rover's Jetson AGX Xavier. The pose is sent as ROS 2 messages over the network to a Simulink controller.
+My first approach used ArUco markers and an offboard camera. It reached 13.2 Hz, which was too slow, so I replaced it with visual-inertial tracking from a ZED 2i stereo camera, running in a Docker container on the rover's Jetson AGX Xavier. The pose is sent as ROS 2 messages over the network to a Simulink controller.
+
+![Ground-level camera view of the rover driving toward the camera with a square marker on its front, and a readout of its distance](/crawlr/aruco.mp4)
+
+Figure 5. The first approach: a camera on the floor tracks a marker on the rover and reports its distance. Slowed down 3 times.
 
 Measured on 20 recordings in October 2025, the pose arrives at about 24 Hz, position noise is 0.1 to 0.8 mm per axis with the rover standing still, and drift is at most 3 mm over 7 minutes. I did not measure accuracy against a ground-truth system, so these numbers say how steady the estimate is, not how accurate. The system is now part of the rover and is used in the experiments run on it, and I am a co-author on the resulting journal manuscript, which is under review.
 
@@ -62,22 +70,52 @@ Measured on 20 recordings in October 2025, the pose arrives at about 24 Hz, posi
 
 Soil experiments need to know how deep each wheel sinks, and this was being read off by hand. During a research assistant contract from 17 August to 4 September 2026 I built a vision tool for it. It finds the wheel centres from coloured markers in side-view video and fits the soil surface with RANSAC, a line fit that ignores outliers. It writes the sinkage of each wheel for every frame to a CSV, with an overlay video for checking. It produced the sinkage measurements for the lab's inching experiments, and in September 2026 I ran it on new slope and flat-ground test videos. It has not been validated against manual measurements yet.
 
+![Side view through the glass wall of a tilted sand bed while the rover inches up it, with circles drawn on the front and rear wheels, a line on the soil surface and a readout of displacement and sinkage](/crawlr/sinkage-overlay.mp4)
+
+Figure 6. The overlay video from a run on the tilted sand bed, sped up 6 times. The circles are the detected wheels and the green line is the fitted soil surface.
+
+![One frame of the overlay on the flat sand bed, with both wheels circled and the soil line drawn](/crawlr/sinkage-flat.webp)
+
+Figure 7. A frame from a flat run.
+
+![Close-up of one wheel with the fitted circle, its centre and the soil line](/crawlr/sinkage-wheel.webp)
+
+Figure 8. Sinkage is the wheel radius minus the distance from the wheel centre to the soil line.
+
+![CAD model of the rover wheel with a measurement panel showing its diameter](/crawlr/wheel-cad.png)
+
+Figure 9. The wheel's known size sets the scale from pixels to centimetres. Here I am measuring it on the CAD model.
+
+![Camera view of the rover with square AprilTag markers on its wheels and body, each outlined with its detected orientation](/crawlr/apriltags.webp)
+
+Figure 10. Coloured tape depends on the lighting, so I am testing AprilTags as a sturdier way to find the wheels.
+
 ## Reinforcement learning in simulation
 
 In December 2026 I started on learned locomotion for the rover. I built a model of CRAWLR in MuJoCo and ported it to Isaac Lab, including the passive bogie differential that lets the wheels follow uneven ground.
 
-![Render of 144 simulated rovers dropping onto flat ground and driving while the camera rises](/crawlr/rl-spawn.mp4)
+![A phone recording of a monitor showing an early colour-coded model of the rover standing on a grid in the simulator](/crawlr/sim-monitor.mp4)
 
-Figure 4. 144 copies of the rover in parallel during a policy rollout.
+Figure 11. An early version of the model in the simulator, filmed off the monitor.
+
+![Split view: the real rover on the lab floor on the left and the simulated rover on sand on the right, making the same leg motions together](/crawlr/twin.mp4)
+
+Figure 12. The simulated rover replaying a recording of the real one, at 12 times real speed.
+
+![Render of 144 simulated rovers driving on sand-coloured ground while the camera rises](/crawlr/swarm.mp4)
+
+Figure 13. 144 copies of the rover in parallel during a policy rollout.
 
 A wheeled driving policy trained with PPO in 18.5 minutes, on 4096 parallel rovers and 147.5 million steps, and it outputs all 16 motor commands at 50 Hz. A second PPO policy learned the inching gait: it advances 0.291 m per cycle on flat ground, against 0.299 m for the scripted gait it was trained to follow, and it stalls on a 10 degree ramp.
-
-![Render of a rover wheel climbing a rock while the bogie pivots, with a plot of the bogie angle](/crawlr/bogie.mp4)
-
-Figure 5. The passive bogie differential in simulation.
 
 All of this is on rigid ground with placeholder physical parameters. On rigid ground the simulated rover climbs 10 degrees easily while the real one nearly fails on sand, so the simulation needs a soil model before its results mean anything for the real rover. I am building and comparing fast sand models for that now, and there are no results from it yet.
 
 ## The manuscript video
 
-In December 2026 I made the supplemental video for the lab's manuscript on the inching controller. The rendering, compositing, narration and captions are mine, and the experiment footage and data are the first author's. Figures 1 and 3 on this page are from it.
+In December 2026 I made the supplemental video for the lab's manuscript on the inching controller. The rendering, compositing, narration and captions are mine, and the experiment footage and data are the first author's.
+
+## Around the lab
+
+![A yellow Clearpath Husky A200 robot in a hallway](/crawlr/husky.jpg)
+
+Figure 14. The lab's Clearpath Husky A200.

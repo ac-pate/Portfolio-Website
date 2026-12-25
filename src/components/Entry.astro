@@ -1,8 +1,7 @@
 ---
 // Detail page body shared by projects, jobs and activities:
-// title block with facts beside it, buttons, one hero image or video, the markdown body,
+// a wide cover banner at the very top (as on the old site), the title block with facts and buttons, the markdown body,
 // then up to 9 extra photos, the tags, and links to the previous and next entry.
-import Figure from "./Figure.astro";
 import { getMedia, tagSlug } from "../site";
 
 interface Props {
@@ -16,10 +15,15 @@ interface Props {
 const { meta, title, lede, facts = [], buttons = [], hero, heroAlt, gallery = [], tags = [], back, next, prev } = Astro.props;
 const h = hero === "none" ? undefined : getMedia(hero);
 const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.type === "image").slice(0, 9);
-// Portrait media gets a narrow column so it does not fill the screen; landscape runs full width.
-const heroSize = h && (h.height ?? 0) > (h.width ?? 1) ? "tall" : "wide";
 ---
 <article>
+  {h && (
+    <div class="wrap cover">
+      {h.type === "image"
+        ? <img src={h.src} width={h.width} height={h.height} alt={heroAlt || title} loading="eager" fetchpriority="high" decoding="async">
+        : <video data-loop muted loop playsinline preload="none" poster={h.poster} width={h.width} height={h.height} aria-label={heroAlt || title}><source src={h.src} type="video/mp4"></video>}
+    </div>
+  )}
   <header class:list={["wrap", "p-head", { split: facts.length > 0 }]}>
     {meta && <p class="t-meta">{meta}</p>}
     <h1 class="t-title">{title}</h1>
@@ -31,7 +35,6 @@ const heroSize = h && (h.height ?? 0) > (h.width ?? 1) ? "tall" : "wide";
       <dl class="facts">{facts.slice(0, 4).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
     )}
   </header>
-  {h && <div class="wrap"><Figure src={hero!} alt={heroAlt || title} size={heroSize} eager /></div>}
   <div class="wrap"><div class="prose"><slot /></div></div>
   {shots.length > 0 && (
     <section class="wrap section">
