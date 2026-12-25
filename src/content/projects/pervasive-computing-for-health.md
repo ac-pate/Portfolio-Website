@@ -1,7 +1,7 @@
 ---
 title: Machine learning for health sensors
 description: Coursework for COEN 498, Pervasive Computing for Health. I classified daily activities from wrist accelerometer data and estimated heart rate from an in-ear PPG sensor while the wearer walks and runs.
-heroAlt: An in-ear pulse signal during walking, the raw trace and the cleaned trace drawn over each other
+heroAlt: Ten seconds of an in-ear pulse signal during running, the raw trace and the cleaned trace drawn over each other
 role: Solo
 with: COEN 498, Concordia
 stack: Python, scikit-learn, PyTorch, SciPy
@@ -19,7 +19,7 @@ featured: false
 status: completed
 date: 2026-01-28
 thumb: /coen498/thumb.mp4
-hero: /coen498/walking-signal.png
+hero: /coen498/running-signal.png
 tags:
   - Machine Learning
   - Signal Processing

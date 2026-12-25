@@ -17,7 +17,7 @@ demo: ''
 featured: false
 status: completed
 date: 2026-09-01
-thumb: /talks/dreamer-cover.webp
+thumb: /talks/dreamer-thumb.mp4
 hero: none
 talk: dreamer
 tags:

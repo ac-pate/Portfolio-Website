@@ -1276,28 +1276,6 @@
   "width": 1600,
   "height": 900
  },
- "/rna/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/rna-thumb.mp4",
-  "poster": "/media/rna-thumb-p.webp",
-  "thumb": "/media/rna-thumb-t.webp",
-  "width": 1120,
-  "height": 700,
-  "duration": 12,
-  "clip": "/media/rna-thumb-c.mp4"
- },
- "/coen498/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/coen498-thumb.mp4",
-  "poster": "/media/coen498-thumb-p.webp",
-  "thumb": "/media/coen498-thumb-t.webp",
-  "width": 1088,
-  "height": 680,
-  "duration": 8,
-  "clip": "/media/coen498-thumb-c.mp4"
- },
  "/innovation-fund/award-thumb.jpg": {
   "type": "image",
   "src": "/media/innovation-fund-award-thumb.webp",
@@ -1640,5 +1618,45 @@
   "thumb": "/media/makeuoft-cap-worn-t.webp",
   "width": 265,
   "height": 573
+ },
+ "/rna/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/rna-thumb.mp4",
+  "poster": "/media/rna-thumb-p.webp",
+  "thumb": "/media/rna-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 9.7,
+  "clip": "/media/rna-thumb-c.mp4"
+ },
+ "/coen498/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/coen498-thumb.mp4",
+  "poster": "/media/coen498-thumb-p.webp",
+  "thumb": "/media/coen498-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 12.4,
+  "clip": "/media/coen498-thumb-c.mp4"
+ },
+ "/talks/dreamer-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/talks-dreamer-thumb.mp4",
+  "poster": "/media/talks-dreamer-thumb-p.webp",
+  "thumb": "/media/talks-dreamer-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 10,
+  "clip": "/media/talks-dreamer-thumb-c.mp4"
+ },
+ "/coen498/running-signal.png": {
+  "type": "image",
+  "src": "/media/coen498-running-signal.webp",
+  "thumb": "/media/coen498-running-signal-t.webp",
+  "width": 835,
+  "height": 367
  }
 }

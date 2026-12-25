@@ -86,7 +86,7 @@
   {"key":"/crawlr/mujoco.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-mujoco.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/talks/dreamer-cover.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/public/talks/dreamer/slide-01.webp"},
   {"key":"/rna/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/rna-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":1},
-  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":7},
+  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":2.6},
   {"key":"/innovation-fund/award-thumb.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/if-thumb.jpg"},
   {"key":"/cec/crane-lift.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cec/crane-lift.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/cec/win-reaction.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cec/win-reaction.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":0.5},
@@ -129,5 +129,7 @@
   {"key":"/crawlr/zed-marker-depth.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/23.webp"},
   {"key":"/crawlr/inch-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-inch-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/makeuoft/arduino-cap.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/24.png"},
-  {"key":"/makeuoft/cap-worn.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/25.png"}
+  {"key":"/makeuoft/cap-worn.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/user/25.png"},
+  {"key":"/talks/dreamer-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/dreamer-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
+  {"key":"/coen498/running-signal.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen/running-signal.png"}
 ]
