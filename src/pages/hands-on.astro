@@ -1,9 +1,9 @@
 ---
-// Videos of me with robots. The list lives in src/data/hands-on.json:
+// A wall of clips of me with robots. The list lives in src/data/hands-on.json:
 //   { "key": "<media key from tools/media-extra.json>", "title": "...", "caption": "...", "chip": "Real robot", "year": "2026" }
-// The first clip is shown full width. Clips start muted when scrolled to; pausing one keeps it paused.
+// Every tile is the same size and loops silently. Clicking one opens it larger with sound controls.
 import Base from "../layouts/Base.astro";
-import { clock, getMedia } from "../site";
+import { getMedia } from "../site";
 import LoopVideos from "../components/LoopVideos.astro";
 import clips from "../data/hands-on.json";
 
@@ -13,20 +13,41 @@ const list = (clips as { key: string; title: string; caption?: string; chip?: st
 <Base title="Hands on" description="Videos of Achal Patel building, driving and teaching robots.">
   <section class="wrap p-head">
     <h1 class="t-page">Hands on</h1>
-    <p class="t-lede">Robots I have built, driven or taught. <b>Clips play as you reach them, and pausing one keeps it paused.</b></p>
-    <div class="vgrid">
+    <p class="t-lede">Robots I have built, driven or taught. <b>Click a clip to watch it larger.</b></p>
+    <div class="wall">
       {list.map((c) => (
-        <figure class:list={["clip", (c.m!.width ?? 16) >= (c.m!.height ?? 9) ? "land" : "port"]}>
-          <div class="clip-media">
-            <video data-auto controls muted loop playsinline preload="none" poster={c.m!.poster} width={c.m!.width} height={c.m!.height}>
-              <source src={c.m!.src} type="video/mp4">
-            </video>
+        <button class="tile" type="button" data-src={c.m!.src} data-poster={c.m!.poster} data-w={c.m!.width} data-h={c.m!.height} data-title={c.title} data-caption={c.caption ?? ""}>
+          <span class="tile-media">
+            <video data-loop muted loop playsinline preload="none" poster={c.m!.poster}><source src={c.m!.src} type="video/mp4"></video>
             {c.chip && <span class="chip">{c.chip}</span>}
-          </div>
-          <figcaption><b>{c.title}</b> {c.caption} <span class="t-meta">{[c.year, clock(c.m!.duration)].filter(Boolean).join(" · ")}</span></figcaption>
-        </figure>
+          </span>
+          <span class="tile-text"><b>{c.title}</b><span>{c.year}</span></span>
+        </button>
       ))}
     </div>
   </section>
+  <dialog class="viewer" aria-label="Clip viewer">
+    <button class="viewer-close" type="button" aria-label="Close">Close</button>
+    <video controls loop playsinline></video>
+    <p><b></b> <span></span></p>
+  </dialog>
   <LoopVideos />
+  <script is:inline>
+    (function () {
+      var d = document.querySelector(".viewer"); if (!d || !d.showModal) return;
+      var v = d.querySelector("video"), t = d.querySelector("p b"), c = d.querySelector("p span");
+      document.querySelectorAll(".tile").forEach(function (b) {
+        b.addEventListener("click", function () {
+          v.poster = b.dataset.poster; v.src = b.dataset.src; v.muted = true;
+          v.style.aspectRatio = b.dataset.w + " / " + b.dataset.h;
+          t.textContent = b.dataset.title; c.textContent = b.dataset.caption;
+          d.showModal(); v.play().catch(function () {});
+        });
+      });
+      function shut() { v.pause(); v.removeAttribute("src"); v.load(); }
+      d.addEventListener("close", shut);
+      d.querySelector(".viewer-close").addEventListener("click", function () { d.close(); });
+      d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    })();
+  </script>
 </Base>

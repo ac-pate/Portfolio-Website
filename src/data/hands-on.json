@@ -1,10 +1,20 @@
 [
-  { "key": "/hands/axe-teleop-movo.mp4", "title": "Teleoperating the Kinova MOVO", "caption": "At the capstone showcase, both MOVO arms follow the pair of teleoperation arms we designed.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/movo-bimanual.mp4", "title": "MOVO from a game controller", "caption": "Both arms fully operational and controlled together from one handheld controller.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/movo-first-motion.mp4", "title": "First arm motion on the MOVO", "caption": "The arm runs our custom homing package during the software bring-up.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/movo-gripper.mp4", "title": "MOVO arm and gripper test", "caption": "The arm reaches out and the three-finger gripper opens and closes.", "chip": "Kinova MOVO", "year": "2026" },
-  { "key": "/hands/mimic-working.mp4", "title": "MIMIC on the full task", "caption": "X-VLA picks a piece, hands it to the other arm and places it on the board.", "chip": "MIMIC", "year": "2026" },
-  { "key": "/hands/handover-loop.mp4", "title": "Block handover", "caption": "An early MIMIC policy passes a block from one arm to the other on the workbench.", "chip": "MIMIC", "year": "2025" },
-  { "key": "/images/uploads/20250806_180732-1.gif", "title": "Driving CRAWLR", "caption": "The wheel-legged rover driven across the lab from a joystick.", "chip": "CRAWLR rover", "year": "2025" },
-  { "key": "/hands/hovercraft-track.mp4", "title": "Hovercraft on the course", "caption": "The hovercraft moves down a walled track.", "chip": "Hovercraft", "year": "2024" }
+  {"key":"/hands/axe-teleop-movo.mp4","title":"Teleoperating the Kinova MOVO","caption":"At the capstone showcase, both MOVO arms follow the pair of teleoperation arms we designed.","chip":"Kinova MOVO","year":"2026"},
+  {"key":"/hands/movo-bimanual.mp4","title":"MOVO from a game controller","caption":"Both arms fully operational and controlled together from one handheld controller.","chip":"Kinova MOVO","year":"2026"},
+  {"key":"/hands/movo-first-motion.mp4","title":"First arm motion on the MOVO","caption":"The arm runs our custom homing package during the software bring-up.","chip":"Kinova MOVO","year":"2026"},
+  {"key":"/hands/movo-gripper.mp4","title":"MOVO arm and gripper test","caption":"The arm reaches out and the three-finger gripper opens and closes.","chip":"Kinova MOVO","year":"2026"},
+  {"key":"/hands/mimic-working.mp4","title":"MIMIC on the full task","caption":"X-VLA picks a piece, hands it to the other arm and places it on the board.","chip":"MIMIC","year":"2026"},
+  {"key":"/hands/handover-loop.mp4","title":"Block handover","caption":"An early MIMIC policy passes a block from one arm to the other on the workbench.","chip":"MIMIC","year":"2025"},
+  {"key":"/images/uploads/20250806_180732-1.gif","title":"Driving CRAWLR","caption":"The wheel-legged rover driven across the lab from a joystick.","chip":"CRAWLR rover","year":"2025"},
+  {"key":"/hands/hovercraft-track.mp4","title":"Hovercraft on the course","caption":"The hovercraft moves down a walled track.","chip":"Hovercraft","year":"2024"},
+  {"key":"/crawlr/floor-wide.mp4","title":"CRAWLR inching","caption":"The rover inches across the hall, sped up 12 times.","chip":"CRAWLR rover","year":"2025"},
+  {"key":"/crawlr/twin.mp4","title":"CRAWLR and its simulated twin","caption":"The real rover and the simulated one make the same leg motions together.","chip":"CRAWLR rover","year":"2026"},
+  {"key":"/crawlr/mujoco.mp4","title":"CRAWLR in MuJoCo","caption":"The simulated rover inches over sand, pebbles and a ramp with a scripted gait.","chip":"Simulation","year":"2026"},
+  {"key":"/crawlr/swarm.mp4","title":"144 rovers at once","caption":"Copies of the rover running in parallel during a policy rollout.","chip":"Simulation","year":"2026"},
+  {"key":"/crawlr/sinkage-overlay.mp4","title":"Wheel sinkage from video","caption":"The tool finds the wheels and the soil surface in a run on the tilted sand bed.","chip":"CRAWLR rover","year":"2026"},
+  {"key":"/crawlr/husky-drive.mp4","title":"Pose tracking test on a Husky","caption":"A straight test run in the hallway, sped up 6 times.","chip":"Clearpath Husky","year":"2025"},
+  {"key":"/robowars/match.mp4","title":"Sumo match at Robowars 2025","caption":"My robot in black on the ring.","chip":"Sumo robot","year":"2025"},
+  {"key":"/cec/crane-lift.mp4","title":"Floating crane at CEC 2025","caption":"Our crane lifts a model boat out of the water in the test tub.","chip":"Competition","year":"2025"},
+  {"key":"/makeuoft/depth-wave.mp4","title":"SightSync depth camera","caption":"The live depth map from the RealSense at MakeUofT 2025.","chip":"Hackathon","year":"2025"},
+  {"key":"/hands/hovercraft-release.mp4","title":"Hovercraft lift-off","caption":"The skirt inflates and the hovercraft slides across the floor.","chip":"Hovercraft","year":"2024"}
 ]

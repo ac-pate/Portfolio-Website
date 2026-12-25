@@ -6,16 +6,25 @@ import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import ProjectRow from "../components/ProjectRow.astro";
 import LoopVideos from "../components/LoopVideos.astro";
-import { byOrder, site } from "../site";
+import { byOrder, getMedia, site } from "../site";
 import updates from "../data/updates.json";
 
 const selected = (await getCollection("projects")).sort(byOrder).slice(0, 4);
 const FRAMES = 9; // must match tools/portrait.mjs
+// Small looping clips under the portrait. Each links to its page.
+const side = [
+  { key: "/crawlr/inch-thumb.mp4", href: "/experience/cuarl-robotics-intern", label: "CRAWLR rover inching" },
+  { key: "/robowars/match-thumb.mp4", href: "/activities/robowars-2025", label: "Sumo robot match at Robowars 2025" },
+  { key: "/makeuoft/wave-thumb.mp4", href: "/activities/makeuoft-2025", label: "Depth camera demo at MakeUofT 2025" },
+  { key: "/hovercraft/hovercraft-thumb.mp4", href: "/projects/autonomous-hovercraft", label: "Autonomous hovercraft on its track" },
+  { key: "/linear/thumb.mp4", href: "/projects/linear-systems-controller", label: "State feedback controller lab rig" },
+  { key: "/cadence/thumb.mp4", href: "/projects/cadence-corner-selection", label: "CADENCE corner selection animation" },
+].map((s) => ({ ...s, m: getMedia(s.key) })).filter((s) => s.m?.clip);
 ---
 <Base>
   <section class="home wrap">
     <div class="home-text">
-      <h1 class="t-page">{site.name}</h1>
+      <h1 class="t-page">Hi, I'm Achal.</h1>
       <blockquote class="epigraph">
         <p>Things work until they don't. Things don't work until they do.</p>
         <footer>Rodney Brooks</footer>
@@ -33,9 +42,18 @@ const FRAMES = 9; // must match tools/portrait.mjs
         <a href={site.linkedin}>LinkedIn</a>
       </p>
     </div>
-    <figure class="portrait" style={`--frames:${FRAMES};--flick:${FRAMES * 0.2}s`} data-sprite="/img/portrait-frames.webp">
-      <img src="/img/portrait.webp" width="480" height="600" alt="Achal Patel" fetchpriority="high">
-    </figure>
+    <aside class="home-side">
+      <figure class="portrait" style={`--frames:${FRAMES};--flick:${FRAMES * 0.2}s`} data-sprite="/img/portrait-frames.webp">
+        <img src="/img/portrait.webp" width="480" height="600" alt="Achal Patel" fetchpriority="high">
+      </figure>
+      <div class="side-clips">
+        {side.map((s) => (
+          <a href={s.href} aria-label={s.label}>
+            <video data-loop muted loop playsinline preload="none" poster={s.m!.thumb} width="560" height="350"><source src={s.m!.clip} type="video/mp4"></video>
+          </a>
+        ))}
+      </div>
+    </aside>
   </section>
 
   <section class="wrap section">
