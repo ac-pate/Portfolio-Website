@@ -1,11 +1,11 @@
 ---
 title: Extended Kalman filter for IMU and GNSS fusion
-description: An Extended Kalman Filter that fuses IMU and GNSS data to estimate vehicle position. Course project for Autonomy for Mobile Robots.
+description: An Extended Kalman Filter that fuses IMU and GNSS data to estimate vehicle position. Course project for ELEC 473, Autonomy for Mobile Robots.
 heroAlt: Animated trajectory plots comparing the path from inertial data alone with the path from the Kalman filter.
 role: Individual project
-with: Autonomy for Mobile Robots, Concordia
+with: ELEC 473 Autonomy for Mobile Robots, Concordia
 stack: MATLAB
-course: Autonomy for Mobile Robots, Concordia
+course: ELEC 473, Concordia
 order: 11
 term: Fall 2025
 startDate: 2025-10-01

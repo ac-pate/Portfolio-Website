@@ -2,6 +2,7 @@
 //   ![alt](/images/uploads/x.jpg)  ->  <img> pointing at the small WebP, with width, height, lazy loading
 //   ![alt](/images/uploads/x.gif)  ->  a muted looping <video> with a poster (plays only while on screen)
 //   ![alt](/x/clip.mp4)            ->  a <video controls> with a poster
+// Two figures in a row are placed side by side.
 // It also wraps tables in a scrolling div so wide tables do not break phones.
 // Wired up in astro.config.mjs under markdown.rehypePlugins.
 import fs from "node:fs";
@@ -39,5 +40,18 @@ export default function rehypeMedia() {
       (node.children ?? []).forEach((c, i) => visit(c, node, i));
     };
     visit(tree, null, 0);
+    // Two figures in a row (image, caption, image, caption) are set side by side so neither fills the page.
+    const kids = tree.children.filter((n) => !(n.type === "text" && !n.value.trim()));
+    const isFig = (n) => n?.tagName === "p" && n.children?.some((c) => c.tagName === "img" || c.tagName === "video");
+    const isCap = (n) => n?.tagName === "p" && n.properties?.className?.[0] === "cap";
+    const out = [];
+    for (let i = 0; i < kids.length; i++) {
+      if (isFig(kids[i]) && isCap(kids[i + 1]) && isFig(kids[i + 2]) && isCap(kids[i + 3])) {
+        const cell = (a, b) => ({ type: "element", tagName: "div", properties: {}, children: [a, b] });
+        out.push({ type: "element", tagName: "div", properties: { className: ["fig-pair"] }, children: [cell(kids[i], kids[i + 1]), cell(kids[i + 2], kids[i + 3])] });
+        i += 3;
+      } else out.push(kids[i]);
+    }
+    tree.children = out;
   };
 }

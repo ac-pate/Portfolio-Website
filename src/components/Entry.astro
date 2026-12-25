@@ -18,7 +18,7 @@ const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.typ
 ---
 <article>
   {h && (
-    <div class="wrap cover">
+    <div class="wrap entry-cover" style={`--ar:${(h.width ?? 16) / (h.height ?? 9)}`}>
       {h.type === "image"
         ? <img src={h.src} width={h.width} height={h.height} alt={heroAlt || title} loading="eager" fetchpriority="high" decoding="async">
         : <video data-loop muted loop playsinline preload="none" poster={h.poster} width={h.width} height={h.height} aria-label={heroAlt || title}><source src={h.src} type="video/mp4"></video>}

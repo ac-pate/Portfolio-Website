@@ -36,26 +36,16 @@ status: completed
 ---
 Dream Arena was my final project for McGill's COMP 765 (World Models for Robotic Decision Making and Control) in fall 2026. I trained a small world model from scratch on one GPU, using the recordings from the [MIMIC](/projects/mimic) robot, and used it to evaluate a robot policy without the robot. In the clip above every frame is generated: the policy sees the generated images, outputs actions, and the model generates what happens next.
 
-Across 30 dreamed trials the policy completed the full task 4 times, against 5 of 15 on the real robot. The dream is pessimistic, but it loses trials at the same stages the real robot does.
-
-**The [project site](https://ac-pate.github.io/Dream-Arena/) has the method, the results and the videos, and the full writeup is in the [report](/reports/dream-arena.pdf).** A few of the figures are below.
+**Everything else is on the [project site](https://ac-pate.github.io/Dream-Arena/): the method, the results and the videos.** The full writeup is in the [report](/reports/dream-arena.pdf).
 
 ![Architecture diagram: the past 4 steps pass through a tokenizer into a diffusion transformer, flow sampling produces the next frames, and the X-VLA policy closes the loop](/dream/arch-anim.mp4)
 
 Figure 1. One dream step, and the policy in the loop.
 
-![A real recording of the robot above the world model's replay of the same actions, three camera views each](/dream/real-vs-dream.mp4)
-
-Figure 2. A real recording and the model's replay of the same actions.
-
-![Bar charts of stage success on the real robot and in the dream, and of the added action error when one policy input is replaced by its generated version](/dream/stages.png)
-
-Figure 3. Stage success on the real robot and in the dream.
+During training I add noise to the frames the model is given as context, so that it learns to keep going from its own imperfect outputs. That turned out to matter more than anything else.
 
 ![A dream with context noise turned off: the generated views dissolve into coloured noise within seconds while the reference stays clean](/dream/no-context-noise.mp4)
 
-Figure 4. With context noise turned off, the generated views in the top row dissolve within seconds.
+Figure 2. With context noise turned off, the generated views in the top row dissolve within seconds.
 
-![Photo of the MIMIC robot at its task table beside a labeled CAD render of the same robot](/dream/robot.webp)
-
-Figure 5. MIMIC, the robot the recordings came from.
+More on the [project site](https://ac-pate.github.io/Dream-Arena/).

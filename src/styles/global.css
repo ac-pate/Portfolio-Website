@@ -284,9 +284,22 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .pager + .next { margin-top: 40px; }
 @media print { .pager, .tags { display: none; } }
 
-/* ---------- cover banner at the top of an entry page ---------- */
-.cover { padding-top: 32px; }
-.cover img, .cover video { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--r-media); background: var(--band); }
-@media (min-width: 640px) { .cover img, .cover video { aspect-ratio: 16/9; } }
-@media (min-width: 900px) { .cover img, .cover video { aspect-ratio: 21/9; } }
-.cover + .p-head { padding-top: 40px; }
+/* ---------- cover banner at the top of an entry page ----------
+   Full width. A wide, thin image or video keeps its own shape; anything taller is cropped to a banner. */
+.entry-cover { padding-top: 32px; }
+.entry-cover img, .entry-cover video { display: block; width: 100%; height: auto; aspect-ratio: max(var(--ar), 1.333); object-fit: cover; border-radius: var(--r-media); background: var(--band); }
+@media (min-width: 640px) { .entry-cover img, .entry-cover video { aspect-ratio: max(var(--ar), 1.777); } }
+@media (min-width: 900px) { .entry-cover img, .entry-cover video { aspect-ratio: max(var(--ar), 2.333); } }
+.entry-cover + .p-head { padding-top: 40px; }
+
+/* ---------- figures inside an entry ----------
+   No figure fills the screen: a single one is capped in height, and two in a row sit side by side. */
+.prose img, .prose video { width: auto; max-width: 100%; max-height: 420px; }
+.fig-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px 24px; margin-block: 40px; }
+.fig-pair > div { min-width: 0; }
+.prose .fig-pair { width: min(var(--mid), 100vw - 2 * var(--gut)); }
+.prose .fig-pair p:has(> img), .prose .fig-pair p:has(> video) { width: auto; max-width: none; margin: 0 0 12px; }
+.fig-pair p.cap { margin-bottom: 16px; }
+.fig-pair img, .fig-pair video { width: 100%; max-height: none; }
+.fig-pair .port { width: min(100%, 240px); }
+@media (min-width: 735px) { .fig-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .fig-pair p.cap { margin-bottom: 0; } }
