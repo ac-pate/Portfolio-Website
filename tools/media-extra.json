@@ -76,7 +76,11 @@
   {"key":"/coen498/walking-signal.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/assignment_2/report/images/walking_signal.png"},
   {"key":"/coen498/adl-traces.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/tutorial_3_submission/images/output.png"},
   {"key":"/cadence/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cadence-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
-  {"key":"/reports/ekf-sensor-fusion.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio_site/public/pdf/473_report_achal_patel_40227663.pdf"},
   {"key":"/reports/fleetdeck.pdf","src":"D:/Desktop/Classes/Fall_2026/COMP 598/Project/report/main.pdf"},
-  {"key":"/ekf/pipeline.gif","src":"D:/Desktop/Classes/Fall_2025/ELEC_473/Kalman-Filter-Project/plots/section_2/animation_pipeline_inspection.gif"}
+  {"key":"/ekf/pipeline.gif","src":"D:/Desktop/Classes/Fall_2025/ELEC_473/Kalman-Filter-Project/plots/section_2/animation_pipeline_inspection.gif"},
+  {"key":"/reports/ekf-sensor-fusion-r.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/ekf-sensor-fusion.pdf"},
+  {"key":"/reports/rna-folding-ml.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/rna-folding-ml.pdf"},
+  {"key":"/reports/linear-systems-controller.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/linear-systems-controller.pdf"},
+  {"key":"/reports/pervasive-computing-for-health.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/pervasive-computing-for-health.pdf"},
+  {"key":"/reports/crawlr-engr412.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/reports/crawlr-engr412.pdf"}
 ]

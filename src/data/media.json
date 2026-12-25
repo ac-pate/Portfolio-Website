@@ -1,1244 +1,1260 @@
 {
- "/images/uploads/concordia.png": {
-  "type": "image",
-  "src": "/media/concordia.webp",
-  "thumb": "/media/concordia-t.webp",
-  "width": 225,
-  "height": 225
- },
- "/images/uploads/copy-of-img_5391.JPG": {
-  "type": "image",
-  "src": "/media/copy-of-img-5391.webp",
-  "thumb": "/media/copy-of-img-5391-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/copy-of-war_3735.jpg": {
-  "type": "image",
-  "src": "/media/copy-of-war-3735.webp",
-  "thumb": "/media/copy-of-war-3735-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/copy-of-war_4786.JPG": {
-  "type": "image",
-  "src": "/media/copy-of-war-4786.webp",
-  "thumb": "/media/copy-of-war-4786-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/img_20250318_001622_482.webp": {
-  "type": "image",
-  "src": "/media/img-20250318-001622-482.webp",
-  "thumb": "/media/img-20250318-001622-482-t.webp",
-  "width": 1080,
-  "height": 1920
- },
- "/images/uploads/20241026_171937.jpg": {
-  "type": "image",
-  "src": "/media/20241026-171937.webp",
-  "thumb": "/media/20241026-171937-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/20240218_145831.jpg": {
-  "type": "image",
-  "src": "/media/20240218-145831.webp",
-  "thumb": "/media/20240218-145831-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/20240217_145723.jpg": {
-  "type": "image",
-  "src": "/media/20240217-145723.webp",
-  "thumb": "/media/20240217-145723-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/20240218_113753.jpg": {
-  "type": "image",
-  "src": "/media/20240218-113753.webp",
-  "thumb": "/media/20240218-113753-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/20250216_060005.jpg": {
-  "type": "image",
-  "src": "/media/20250216-060005.webp",
-  "thumb": "/media/20250216-060005-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/20250216_125707.jpg": {
-  "type": "image",
-  "src": "/media/20250216-125707.webp",
-  "thumb": "/media/20250216-125707-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg": {
-  "type": "image",
-  "src": "/media/2025-01-18-cqi-2025-banquet-evo-244.webp",
-  "thumb": "/media/2025-01-18-cqi-2025-banquet-evo-244-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg": {
-  "type": "image",
-  "src": "/media/2025-01-18-cqi-2025-banquet-evo-31.webp",
-  "thumb": "/media/2025-01-18-cqi-2025-banquet-evo-31-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/20250118_182754.jpg": {
-  "type": "image",
-  "src": "/media/20250118-182754.webp",
-  "thumb": "/media/20250118-182754-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-243.jpg": {
-  "type": "image",
-  "src": "/media/2025-01-18-cqi-2025-banquet-evo-243.webp",
-  "thumb": "/media/2025-01-18-cqi-2025-banquet-evo-243-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/fb_img_1739377286918.jpg": {
-  "type": "image",
-  "src": "/media/fb-img-1739377286918.webp",
-  "thumb": "/media/fb-img-1739377286918-t.webp",
-  "width": 1080,
-  "height": 719
- },
- "/images/uploads/fb_img_1739377378023.jpg": {
-  "type": "image",
-  "src": "/media/fb-img-1739377378023.webp",
-  "thumb": "/media/fb-img-1739377378023-t.webp",
-  "width": 1080,
-  "height": 1623
- },
- "/images/uploads/website-2-0-2.png": {
-  "type": "image",
-  "src": "/media/website-2-0-2.webp",
-  "thumb": "/media/website-2-0-2-t.webp",
-  "width": 1600,
-  "height": 1045
- },
- "/images/uploads/20250517_105750.jpg": {
-  "type": "image",
-  "src": "/media/20250517-105750.webp",
-  "thumb": "/media/20250517-105750-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/img_7778_jbumzr.jpg": {
-  "type": "image",
-  "src": "/media/img-7778-jbumzr.webp",
-  "thumb": "/media/img-7778-jbumzr-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/IMG_7789.JPG": {
-  "type": "image",
-  "src": "/media/img-7789.webp",
-  "thumb": "/media/img-7789-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/20250806_180732-1.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/20250806-180732-1.mp4",
-  "poster": "/media/20250806-180732-1-p.webp",
-  "thumb": "/media/20250806-180732-1-t.webp",
-  "width": 654,
-  "height": 368,
-  "duration": 5.3,
-  "clip": "/media/20250806-180732-1-c.mp4"
- },
- "/images/uploads/screenshot_2025-06-12_173712_vbkktl.png": {
-  "type": "image",
-  "src": "/media/screenshot-2025-06-12-173712-vbkktl.webp",
-  "thumb": "/media/screenshot-2025-06-12-173712-vbkktl-t.webp",
-  "width": 1600,
-  "height": 579
- },
- "/images/uploads/20241220_165225.jpg": {
-  "type": "image",
-  "src": "/media/20241220-165225.webp",
-  "thumb": "/media/20241220-165225-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/20241004_100549.jpg": {
-  "type": "image",
-  "src": "/media/20241004-100549.webp",
-  "thumb": "/media/20241004-100549-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/20241213_074714.jpg": {
-  "type": "image",
-  "src": "/media/20241213-074714.webp",
-  "thumb": "/media/20241213-074714-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/20241220_151604.jpg": {
-  "type": "image",
-  "src": "/media/20241220-151604.webp",
-  "thumb": "/media/20241220-151604-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/imrasage.png": {
-  "type": "image",
-  "src": "/media/imrasage.webp",
-  "thumb": "/media/imrasage-t.webp",
-  "width": 1080,
-  "height": 1920
- },
- "/images/uploads/new.png": {
-  "type": "image",
-  "src": "/media/new.webp",
-  "thumb": "/media/new-t.webp",
-  "width": 1009,
-  "height": 764
- },
- "/images/uploads/screenshot_20241011_143625_gallery.jpg": {
-  "type": "image",
-  "src": "/media/screenshot-20241011-143625-gallery.webp",
-  "thumb": "/media/screenshot-20241011-143625-gallery-t.webp",
-  "width": 1080,
-  "height": 1360
- },
- "/images/uploads/screenshot-2024-04-14-175432.png": {
-  "type": "image",
-  "src": "/media/screenshot-2024-04-14-175432.webp",
-  "thumb": "/media/screenshot-2024-04-14-175432-t.webp",
-  "width": 1600,
-  "height": 1009
- },
- "/images/uploads/screenshot-2024-04-14-012848.png": {
-  "type": "image",
-  "src": "/media/screenshot-2024-04-14-012848.webp",
-  "thumb": "/media/screenshot-2024-04-14-012848-t.webp",
-  "width": 1600,
-  "height": 1044
- },
- "/images/uploads/20240325_191222.jpg": {
-  "type": "image",
-  "src": "/media/20240325-191222.webp",
-  "thumb": "/media/20240325-191222-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/20240317-p1933148.jpg": {
-  "type": "image",
-  "src": "/media/20240317-p1933148.webp",
-  "thumb": "/media/20240317-p1933148-t.webp",
-  "width": 1600,
-  "height": 1280
- },
- "/images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg": {
-  "type": "image",
-  "src": "/media/whatsapp-image-2024-11-26-at-09-49-20-2d907705.webp",
-  "thumb": "/media/whatsapp-image-2024-11-26-at-09-49-20-2d907705-t.webp",
-  "width": 1600,
-  "height": 1200
- },
- "/images/uploads/20250402_234759.jpg": {
-  "type": "image",
-  "src": "/media/20250402-234759.webp",
-  "thumb": "/media/20250402-234759-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/screenshot_2025-10-22_032938_zak7ne.png": {
-  "type": "image",
-  "src": "/media/screenshot-2025-10-22-032938-zak7ne.webp",
-  "thumb": "/media/screenshot-2025-10-22-032938-zak7ne-t.webp",
-  "width": 1600,
-  "height": 1216
- },
- "/images/uploads/20250517_010628.jpg": {
-  "type": "image",
-  "src": "/media/20250517-010628.webp",
-  "thumb": "/media/20250517-010628-t.webp",
-  "width": 1600,
-  "height": 1200
- },
- "/images/uploads/animation_pipeline_inspection.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/animation-pipeline-inspection.mp4",
-  "poster": "/media/animation-pipeline-inspection-p.webp",
-  "thumb": "/media/animation-pipeline-inspection-t.webp",
-  "width": 404,
-  "height": 540,
-  "duration": 0.1
- },
- "/images/uploads/animation_ins_vs_kalman_a2qvr9.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/animation-ins-vs-kalman-a2qvr9.mp4",
-  "poster": "/media/animation-ins-vs-kalman-a2qvr9-p.webp",
-  "thumb": "/media/animation-ins-vs-kalman-a2qvr9-t.webp",
-  "width": 1852,
-  "height": 540,
-  "duration": 21.8,
-  "clip": "/media/animation-ins-vs-kalman-a2qvr9-c.mp4"
- },
- "/images/uploads/20241001_221609.jpg": {
-  "type": "image",
-  "src": "/media/20241001-221609.webp",
-  "thumb": "/media/20241001-221609-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/img_9980.jpg": {
-  "type": "image",
-  "src": "/media/img-9980.webp",
-  "thumb": "/media/img-9980-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/20240801_161751.jpg": {
-  "type": "image",
-  "src": "/media/20240801-161751.webp",
-  "thumb": "/media/20240801-161751-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/images/uploads/20240801_162018.jpg": {
-  "type": "image",
-  "src": "/media/20240801-162018.webp",
-  "thumb": "/media/20240801-162018-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/20240824_094925.jpg": {
-  "type": "image",
-  "src": "/media/20240824-094925.webp",
-  "thumb": "/media/20240824-094925-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/20240922_065409.jpg": {
-  "type": "image",
-  "src": "/media/20240922-065409.webp",
-  "thumb": "/media/20240922-065409-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/20240922_065554.jpg": {
-  "type": "image",
-  "src": "/media/20240922-065554.webp",
-  "thumb": "/media/20240922-065554-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/images/uploads/20250208_160918.jpg": {
-  "type": "image",
-  "src": "/media/20250208-160918.webp",
-  "thumb": "/media/20250208-160918-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/image_iot.jpg": {
-  "type": "image",
-  "src": "/media/image-iot.webp",
-  "thumb": "/media/image-iot-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/20241116_234951.jpg": {
-  "type": "image",
-  "src": "/media/20241116-234951.webp",
-  "thumb": "/media/20241116-234951-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/20241123_205531.jpg": {
-  "type": "image",
-  "src": "/media/20241123-205531.webp",
-  "thumb": "/media/20241123-205531-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/20241102_140321.jpg": {
-  "type": "image",
-  "src": "/media/20241102-140321.webp",
-  "thumb": "/media/20241102-140321-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/images/uploads/single-arm-auto-demo-1.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/single-arm-auto-demo-1.mp4",
-  "poster": "/media/single-arm-auto-demo-1-p.webp",
-  "thumb": "/media/single-arm-auto-demo-1-t.webp",
-  "width": 260,
-  "height": 462,
-  "duration": 17.8,
-  "clip": "/media/single-arm-auto-demo-1-c.mp4"
- },
- "/images/uploads/20250604_000350.jpg": {
-  "type": "image",
-  "src": "/media/20250604-000350.webp",
-  "thumb": "/media/20250604-000350-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/lab_ecp_equipment_girzoj.jpg": {
-  "type": "image",
-  "src": "/media/lab-ecp-equipment-girzoj.webp",
-  "thumb": "/media/lab-ecp-equipment-girzoj-t.webp",
-  "width": 1600,
-  "height": 2134
- },
- "/images/uploads/q8_3_pid_noise_comparison_pscxfq.png": {
-  "type": "image",
-  "src": "/media/q8-3-pid-noise-comparison-pscxfq.webp",
-  "thumb": "/media/q8-3-pid-noise-comparison-pscxfq-t.webp",
-  "width": 1600,
-  "height": 800
- },
- "/images/uploads/20250827_224916-1.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/20250827-224916-1.mp4",
-  "poster": "/media/20250827-224916-1-p.webp",
-  "thumb": "/media/20250827-224916-1-t.webp",
-  "width": 304,
-  "height": 540,
-  "duration": 5.4
- },
- "/images/uploads/20250827_191149.jpg": {
-  "type": "image",
-  "src": "/media/20250827-191149.webp",
-  "thumb": "/media/20250827-191149-t.webp",
-  "width": 1600,
-  "height": 2133
- },
- "/images/uploads/hybridrna_architecture.png": {
-  "type": "image",
-  "src": "/media/hybridrna-architecture.webp",
-  "thumb": "/media/hybridrna-architecture-t.webp",
-  "width": 1600,
-  "height": 664
- },
- "/images/uploads/deepresunetse_architecture.png": {
-  "type": "image",
-  "src": "/media/deepresunetse-architecture.webp",
-  "thumb": "/media/deepresunetse-architecture-t.webp",
-  "width": 1600,
-  "height": 538
- },
- "/images/uploads/training_metrics_deepresunetse.png": {
-  "type": "image",
-  "src": "/media/training-metrics-deepresunetse.webp",
-  "thumb": "/media/training-metrics-deepresunetse-t.webp",
-  "width": 1600,
-  "height": 1144
- },
- "/images/uploads/contact_map_comparison.png": {
-  "type": "image",
-  "src": "/media/contact-map-comparison.webp",
-  "thumb": "/media/contact-map-comparison-t.webp",
-  "width": 1600,
-  "height": 1004
- },
- "/images/uploads/batch_size_sweep_-fp16-_analysis.png": {
-  "type": "image",
-  "src": "/media/batch-size-sweep-fp16-analysis.webp",
-  "thumb": "/media/batch-size-sweep-fp16-analysis-t.webp",
-  "width": 1600,
-  "height": 569
- },
- "/images/uploads/threshold_sweep_analysis.png": {
-  "type": "image",
-  "src": "/media/threshold-sweep-analysis.webp",
-  "thumb": "/media/threshold-sweep-analysis-t.webp",
-  "width": 1600,
-  "height": 569
- },
- "/images/uploads/pos_weight_sweep_analysis.png": {
-  "type": "image",
-  "src": "/media/pos-weight-sweep-analysis.webp",
-  "thumb": "/media/pos-weight-sweep-analysis-t.webp",
-  "width": 1600,
-  "height": 569
- },
- "/images/uploads/model_comparison.png": {
-  "type": "image",
-  "src": "/media/model-comparison.webp",
-  "thumb": "/media/model-comparison-t.webp",
-  "width": 1600,
-  "height": 596
- },
- "/images/uploads/screenshot-2025-02-20-090218.png": {
-  "type": "image",
-  "src": "/media/screenshot-2025-02-20-090218.webp",
-  "thumb": "/media/screenshot-2025-02-20-090218-t.webp",
-  "width": 1600,
-  "height": 1000
- },
- "/images/uploads/screenshot-2025-10-22-032938.png": {
-  "type": "image",
-  "src": "/media/screenshot-2025-10-22-032938.webp",
-  "thumb": "/media/screenshot-2025-10-22-032938-t.webp",
-  "width": 1600,
-  "height": 1216
- },
- "/images/uploads/20241023_215846.jpg": {
-  "type": "image",
-  "src": "/media/20241023-215846.webp",
-  "thumb": "/media/20241023-215846-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/DSCF3078.JPG": {
-  "type": "image",
-  "src": "/media/dscf3078.webp",
-  "thumb": "/media/dscf3078-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/20250121_211857.jpg": {
-  "type": "image",
-  "src": "/media/20250121-211857.webp",
-  "thumb": "/media/20250121-211857-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/20250201_122258.jpg": {
-  "type": "image",
-  "src": "/media/20250201-122258.webp",
-  "thumb": "/media/20250201-122258-t.webp",
-  "width": 1600,
-  "height": 901
- },
- "/images/uploads/20250131_231039.jpg": {
-  "type": "image",
-  "src": "/media/20250131-231039.webp",
-  "thumb": "/media/20250131-231039-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/DSCF3024.JPG": {
-  "type": "image",
-  "src": "/media/dscf3024.webp",
-  "thumb": "/media/dscf3024-t.webp",
-  "width": 1600,
-  "height": 1067
- },
- "/images/uploads/img_6946.JPG": {
-  "type": "image",
-  "src": "/media/img-6946.webp",
-  "thumb": "/media/img-6946-t.webp",
-  "width": 1600,
-  "height": 1066
- },
- "/images/uploads/20241008_211248.jpg": {
-  "type": "image",
-  "src": "/media/20241008-211248.webp",
-  "thumb": "/media/20241008-211248-t.webp",
-  "width": 1600,
-  "height": 2842
- },
- "/images/uploads/img_7005.JPG": {
-  "type": "image",
-  "src": "/media/img-7005.webp",
-  "thumb": "/media/img-7005-t.webp",
-  "width": 1600,
-  "height": 1066
- },
- "/images/uploads/img_5381.JPG": {
-  "type": "image",
-  "src": "/media/img-5381.webp",
-  "thumb": "/media/img-5381-t.webp",
-  "width": 1080,
-  "height": 1620
- },
- "/hands/handover-loop.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-handover-loop.mp4",
-  "poster": "/media/hands-handover-loop-p.webp",
-  "thumb": "/media/hands-handover-loop-t.webp",
-  "width": 1270,
-  "height": 720,
-  "duration": 30.2
- },
- "/hands/movo-bimanual.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-movo-bimanual.mp4",
-  "poster": "/media/hands-movo-bimanual-p.webp",
-  "thumb": "/media/hands-movo-bimanual-t.webp",
-  "width": 540,
-  "height": 960,
-  "duration": 20
- },
- "/hands/mimic-working.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-mimic-working.mp4",
-  "poster": "/media/hands-mimic-working-p.webp",
-  "thumb": "/media/hands-mimic-working-t.webp",
-  "width": 540,
-  "height": 960,
-  "duration": 19.9
- },
- "/hands/voice-to-action.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-voice-to-action.mp4",
-  "poster": "/media/hands-voice-to-action-p.webp",
-  "thumb": "/media/hands-voice-to-action-t.webp",
-  "width": 848,
-  "height": 480,
-  "duration": 60
- },
- "/hands/xvla-lowlight.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-xvla-lowlight.mp4",
-  "poster": "/media/hands-xvla-lowlight-p.webp",
-  "thumb": "/media/hands-xvla-lowlight-t.webp",
-  "width": 480,
-  "height": 854,
-  "duration": 23
- },
- "/hands/movo-first-motion.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-movo-first-motion.mp4",
-  "poster": "/media/hands-movo-first-motion-p.webp",
-  "thumb": "/media/hands-movo-first-motion-t.webp",
-  "width": 848,
-  "height": 478,
-  "duration": 22.9
- },
- "/hands/movo-controller.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-movo-controller.mp4",
-  "poster": "/media/hands-movo-controller-p.webp",
-  "thumb": "/media/hands-movo-controller-t.webp",
-  "width": 636,
-  "height": 848,
-  "duration": 30
- },
- "/hands/movo-gripper.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-movo-gripper.mp4",
-  "poster": "/media/hands-movo-gripper-p.webp",
-  "thumb": "/media/hands-movo-gripper-t.webp",
-  "width": 636,
-  "height": 848,
-  "duration": 30
- },
- "/hands/crawlr-floor.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-crawlr-floor.mp4",
-  "poster": "/media/hands-crawlr-floor-p.webp",
-  "thumb": "/media/hands-crawlr-floor-t.webp",
-  "width": 540,
-  "height": 960,
-  "duration": 5.3
- },
- "/hands/hovercraft-track.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-hovercraft-track.mp4",
-  "poster": "/media/hands-hovercraft-track-p.webp",
-  "thumb": "/media/hands-hovercraft-track-t.webp",
-  "width": 540,
-  "height": 960,
-  "duration": 25.4
- },
- "/hands/hovercraft-release.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-hovercraft-release.mp4",
-  "poster": "/media/hands-hovercraft-release-p.webp",
-  "thumb": "/media/hands-hovercraft-release-t.webp",
-  "width": 540,
-  "height": 960,
-  "duration": 6.5
- },
- "/mimic/hero.jpg": {
-  "type": "image",
-  "src": "/media/mimic-hero.webp",
-  "thumb": "/media/mimic-hero-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/mimic/platform.png": {
-  "type": "image",
-  "src": "/media/mimic-platform.webp",
-  "thumb": "/media/mimic-platform-t.webp",
-  "width": 864,
-  "height": 859
- },
- "/mimic/workspace.jpg": {
-  "type": "image",
-  "src": "/media/mimic-workspace.webp",
-  "thumb": "/media/mimic-workspace-t.webp",
-  "width": 900,
-  "height": 1200
- },
- "/mimic/axe.png": {
-  "type": "image",
-  "src": "/media/mimic-axe.webp",
-  "thumb": "/media/mimic-axe-t.webp",
-  "width": 1400,
-  "height": 1128
- },
- "/mimic/movo.png": {
-  "type": "image",
-  "src": "/media/mimic-movo.webp",
-  "thumb": "/media/mimic-movo-t.webp",
-  "width": 865,
-  "height": 969
- },
- "/mimic/pipeline.png": {
-  "type": "image",
-  "src": "/media/mimic-pipeline.webp",
-  "thumb": "/media/mimic-pipeline-t.webp",
-  "width": 1600,
-  "height": 505
- },
- "/mimic/task-views.jpg": {
-  "type": "image",
-  "src": "/media/mimic-task-views.webp",
-  "thumb": "/media/mimic-task-views-t.webp",
-  "width": 1400,
-  "height": 1120
- },
- "/mimic/team.jpg": {
-  "type": "image",
-  "src": "/media/mimic-team.webp",
-  "thumb": "/media/mimic-team-t.webp",
-  "width": 1600,
-  "height": 1200
- },
- "/dream/real-vs-dream.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/dream-real-vs-dream.mp4",
-  "poster": "/media/dream-real-vs-dream-p.webp",
-  "thumb": "/media/dream-real-vs-dream-t.webp",
-  "width": 648,
-  "height": 296,
-  "duration": 43.9
- },
- "/dream/closed-loop.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/dream-closed-loop.mp4",
-  "poster": "/media/dream-closed-loop-p.webp",
-  "thumb": "/media/dream-closed-loop-t.webp",
-  "width": 804,
-  "height": 176,
-  "duration": 20.3
- },
- "/dream/no-context-noise.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/dream-no-context-noise.mp4",
-  "poster": "/media/dream-no-context-noise-p.webp",
-  "thumb": "/media/dream-no-context-noise-t.webp",
-  "width": 804,
-  "height": 356,
-  "duration": 10
- },
- "/dream/arch.png": {
-  "type": "image",
-  "src": "/media/dream-arch.webp",
-  "thumb": "/media/dream-arch-t.webp",
-  "width": 1600,
-  "height": 923
- },
- "/dream/stages.png": {
-  "type": "image",
-  "src": "/media/dream-stages.webp",
-  "thumb": "/media/dream-stages-t.webp",
-  "width": 1380,
-  "height": 1288
- },
- "/dream/replay.png": {
-  "type": "image",
-  "src": "/media/dream-replay.webp",
-  "thumb": "/media/dream-replay-t.webp",
-  "width": 1600,
-  "height": 438
- },
- "/dream/robot.webp": {
-  "type": "image",
-  "src": "/media/dream-robot.webp",
-  "thumb": "/media/dream-robot-t.webp",
-  "width": 1600,
-  "height": 1009
- },
- "/dream/cover.png": {
-  "type": "image",
-  "src": "/media/dream-cover.webp",
-  "thumb": "/media/dream-cover-t.webp",
-  "width": 1200,
-  "height": 630
- },
- "/reports/dream-arena.pdf": {
-  "type": "file",
-  "src": "/media/reports-dream-arena.pdf"
- },
- "/cadence/five-rules.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/cadence-five-rules.mp4",
-  "poster": "/media/cadence-five-rules-p.webp",
-  "thumb": "/media/cadence-five-rules-t.webp",
-  "width": 1406,
-  "height": 688,
-  "duration": 28.8
- },
- "/cadence/ray-frontier.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/cadence-ray-frontier.mp4",
-  "poster": "/media/cadence-ray-frontier-p.webp",
-  "thumb": "/media/cadence-ray-frontier-t.webp",
-  "width": 450,
-  "height": 502,
-  "duration": 7.8
- },
- "/cadence/random.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/cadence-random.mp4",
-  "poster": "/media/cadence-random-p.webp",
-  "thumb": "/media/cadence-random-t.webp",
-  "width": 450,
-  "height": 502,
-  "duration": 29.3
- },
- "/cadence/how.png": {
-  "type": "image",
-  "src": "/media/cadence-how.webp",
-  "thumb": "/media/cadence-how-t.webp",
-  "width": 1600,
-  "height": 580
- },
- "/cadence/per-map.png": {
-  "type": "image",
-  "src": "/media/cadence-per-map.webp",
-  "thumb": "/media/cadence-per-map-t.webp",
-  "width": 748,
-  "height": 429
- },
- "/cadence/relative.png": {
-  "type": "image",
-  "src": "/media/cadence-relative.webp",
-  "thumb": "/media/cadence-relative-t.webp",
-  "width": 711,
-  "height": 389
- },
- "/cadence/trace.png": {
-  "type": "image",
-  "src": "/media/cadence-trace.webp",
-  "thumb": "/media/cadence-trace-t.webp",
-  "width": 1600,
-  "height": 444
- },
- "/reports/cadence-corner-selection.pdf": {
-  "type": "file",
-  "src": "/media/reports-cadence-corner-selection.pdf"
- },
- "/fleetdeck/demo.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/fleetdeck-demo.mp4",
-  "poster": "/media/fleetdeck-demo-p.webp",
-  "thumb": "/media/fleetdeck-demo-t.webp",
-  "width": 1920,
-  "height": 1080,
-  "duration": 88.8
- },
- "/fleetdeck/map.png": {
-  "type": "image",
-  "src": "/media/fleetdeck-map.webp",
-  "thumb": "/media/fleetdeck-map-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/fleetdeck/plan.png": {
-  "type": "image",
-  "src": "/media/fleetdeck-plan.webp",
-  "thumb": "/media/fleetdeck-plan-t.webp",
-  "width": 1600,
-  "height": 900
- },
- "/fleetdeck/overview.png": {
-  "type": "image",
-  "src": "/media/fleetdeck-overview.webp",
-  "thumb": "/media/fleetdeck-overview-t.webp",
-  "width": 1600,
-  "height": 856
- },
- "/fleetdeck/ladder.png": {
-  "type": "image",
-  "src": "/media/fleetdeck-ladder.webp",
-  "thumb": "/media/fleetdeck-ladder-t.webp",
-  "width": 1019,
-  "height": 674
- },
- "/fleetdeck/exp1.png": {
-  "type": "image",
-  "src": "/media/fleetdeck-exp1.webp",
-  "thumb": "/media/fleetdeck-exp1-t.webp",
-  "width": 1019,
-  "height": 585
- },
- "/fleetdeck/checker.png": {
-  "type": "image",
-  "src": "/media/fleetdeck-checker.webp",
-  "thumb": "/media/fleetdeck-checker-t.webp",
-  "width": 1019,
-  "height": 194
- },
- "/hands/axe-teleop-movo.mp4": {
-  "type": "video",
-  "loop": false,
-  "src": "/media/hands-axe-teleop-movo.mp4",
-  "poster": "/media/hands-axe-teleop-movo-p.webp",
-  "thumb": "/media/hands-axe-teleop-movo-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 19
- },
- "/dream/arch-anim.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/dream-arch-anim.mp4",
-  "poster": "/media/dream-arch-anim-p.webp",
-  "thumb": "/media/dream-arch-anim-t.webp",
-  "width": 1016,
-  "height": 586,
-  "duration": 15.9,
-  "clip": "/media/dream-arch-anim-c.mp4"
- },
- "/cadence/fig2.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/cadence-fig2.mp4",
-  "poster": "/media/cadence-fig2-p.webp",
-  "thumb": "/media/cadence-fig2-t.webp",
-  "width": 800,
-  "height": 800,
-  "duration": 8.4,
-  "clip": "/media/cadence-fig2-c.mp4"
- },
- "/fleetdeck/map-run.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/fleetdeck-map-run.mp4",
-  "poster": "/media/fleetdeck-map-run-p.webp",
-  "thumb": "/media/fleetdeck-map-run-t.webp",
-  "width": 1216,
-  "height": 760,
-  "duration": 15.4,
-  "clip": "/media/fleetdeck-map-run-c.mp4"
- },
- "/crawlr/meet.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-meet.mp4",
-  "poster": "/media/crawlr-meet-p.webp",
-  "thumb": "/media/crawlr-meet-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 11.5
- },
- "/crawlr/inching.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-inching.mp4",
-  "poster": "/media/crawlr-inching-p.webp",
-  "thumb": "/media/crawlr-inching-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 10
- },
- "/crawlr/rl-spawn.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-rl-spawn.mp4",
-  "poster": "/media/crawlr-rl-spawn-p.webp",
-  "thumb": "/media/crawlr-rl-spawn-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 9.5
- },
- "/crawlr/bogie.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-bogie.mp4",
-  "poster": "/media/crawlr-bogie-p.webp",
-  "thumb": "/media/crawlr-bogie-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 6.5
- },
- "/pdf/reference-letter-cuarl.pdf": {
-  "type": "file",
-  "src": "/media/pdf-reference-letter-cuarl.pdf"
- },
- "/mimic/poster.jpg": {
-  "type": "image",
-  "src": "/media/mimic-poster.webp",
-  "thumb": "/media/mimic-poster-t.webp",
-  "width": 1545,
-  "height": 1999
- },
- "/mimic/axe-fk.png": {
-  "type": "image",
-  "src": "/media/mimic-axe-fk.webp",
-  "thumb": "/media/mimic-axe-fk-t.webp",
-  "width": 1600,
-  "height": 1298
- },
- "/crawlr/husky.jpg": {
-  "type": "image",
-  "src": "/media/crawlr-husky.webp",
-  "thumb": "/media/crawlr-husky-t.webp",
-  "width": 1500,
-  "height": 2000
- },
- "/crawlr/sinkage-flat.webp": {
-  "type": "image",
-  "src": "/media/crawlr-sinkage-flat.webp",
-  "thumb": "/media/crawlr-sinkage-flat-t.webp",
-  "width": 1600,
-  "height": 836
- },
- "/crawlr/sinkage-slope.webp": {
-  "type": "image",
-  "src": "/media/crawlr-sinkage-slope.webp",
-  "thumb": "/media/crawlr-sinkage-slope-t.webp",
-  "width": 1600,
-  "height": 906
- },
- "/crawlr/apriltags.webp": {
-  "type": "image",
-  "src": "/media/crawlr-apriltags.webp",
-  "thumb": "/media/crawlr-apriltags-t.webp",
-  "width": 1600,
-  "height": 961
- },
- "/crawlr/sinkage-wheel.webp": {
-  "type": "image",
-  "src": "/media/crawlr-sinkage-wheel.webp",
-  "thumb": "/media/crawlr-sinkage-wheel-t.webp",
-  "width": 640,
-  "height": 671
- },
- "/crawlr/wheel-cad.png": {
-  "type": "image",
-  "src": "/media/crawlr-wheel-cad.webp",
-  "thumb": "/media/crawlr-wheel-cad-t.webp",
-  "width": 1529,
-  "height": 967
- },
- "/innovation-fund/article.webp": {
-  "type": "image",
-  "src": "/media/innovation-fund-article.webp",
-  "thumb": "/media/innovation-fund-article-t.webp",
-  "width": 1600,
-  "height": 1269
- },
- "/innovation-fund/demo-day-group.jpg": {
-  "type": "image",
-  "src": "/media/innovation-fund-demo-day-group.webp",
-  "thumb": "/media/innovation-fund-demo-day-group-t.webp",
-  "width": 1600,
-  "height": 1205
- },
- "/innovation-fund/award.jpg": {
-  "type": "image",
-  "src": "/media/innovation-fund-award.webp",
-  "thumb": "/media/innovation-fund-award-t.webp",
-  "width": 1600,
-  "height": 1205
- },
- "/coen498/walking-grid.png": {
-  "type": "image",
-  "src": "/media/coen498-walking-grid.webp",
-  "thumb": "/media/coen498-walking-grid-t.webp",
-  "width": 1589,
-  "height": 886
- },
- "/coen498/running-grid.png": {
-  "type": "image",
-  "src": "/media/coen498-running-grid.webp",
-  "thumb": "/media/coen498-running-grid-t.webp",
-  "width": 1589,
-  "height": 886
- },
- "/coen498/walking-spectrum.png": {
-  "type": "image",
-  "src": "/media/coen498-walking-spectrum.webp",
-  "thumb": "/media/coen498-walking-spectrum-t.webp",
-  "width": 1007,
-  "height": 386
- },
- "/coen498/adl-confusion.png": {
-  "type": "image",
-  "src": "/media/coen498-adl-confusion.webp",
-  "thumb": "/media/coen498-adl-confusion-t.webp",
-  "width": 1600,
-  "height": 1415
- },
- "/coen498/adl-grid-search.png": {
-  "type": "image",
-  "src": "/media/coen498-adl-grid-search.webp",
-  "thumb": "/media/coen498-adl-grid-search-t.webp",
-  "width": 1600,
-  "height": 1333
- },
- "/coen498/adl-signals.png": {
-  "type": "image",
-  "src": "/media/coen498-adl-signals.webp",
-  "thumb": "/media/coen498-adl-signals-t.webp",
-  "width": 1190,
-  "height": 790
- },
- "/crawlr/orbit.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-orbit.mp4",
-  "poster": "/media/crawlr-orbit-p.webp",
-  "thumb": "/media/crawlr-orbit-t.webp",
-  "width": 1282,
-  "height": 720,
-  "duration": 4.7
- },
- "/crawlr/twin.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-twin.mp4",
-  "poster": "/media/crawlr-twin-p.webp",
-  "thumb": "/media/crawlr-twin-t.webp",
-  "width": 1920,
-  "height": 540,
-  "duration": 11.5
- },
- "/crawlr/swarm.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-swarm.mp4",
-  "poster": "/media/crawlr-swarm-p.webp",
-  "thumb": "/media/crawlr-swarm-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 7.7
- },
- "/crawlr/floor-close.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-floor-close.mp4",
-  "poster": "/media/crawlr-floor-close-p.webp",
-  "thumb": "/media/crawlr-floor-close-t.webp",
-  "width": 720,
-  "height": 720,
-  "duration": 12
- },
- "/crawlr/floor-wide.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-floor-wide.mp4",
-  "poster": "/media/crawlr-floor-wide-p.webp",
-  "thumb": "/media/crawlr-floor-wide-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 11.7
- },
- "/crawlr/sim-monitor.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-sim-monitor.mp4",
-  "poster": "/media/crawlr-sim-monitor-p.webp",
-  "thumb": "/media/crawlr-sim-monitor-t.webp",
-  "width": 404,
-  "height": 720,
-  "duration": 6.7
- },
- "/crawlr/aruco.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-aruco.mp4",
-  "poster": "/media/crawlr-aruco-p.webp",
-  "thumb": "/media/crawlr-aruco-t.webp",
-  "width": 848,
-  "height": 478,
-  "duration": 7
- },
- "/crawlr/sinkage-overlay.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-sinkage-overlay.mp4",
-  "poster": "/media/crawlr-sinkage-overlay-p.webp",
-  "thumb": "/media/crawlr-sinkage-overlay-t.webp",
-  "width": 1280,
-  "height": 720,
-  "duration": 12.2
- },
- "/coen498/walking-signal.png": {
-  "type": "image",
-  "src": "/media/coen498-walking-signal.webp",
-  "thumb": "/media/coen498-walking-signal-t.webp",
-  "width": 827,
-  "height": 367
- },
- "/coen498/adl-traces.png": {
-  "type": "image",
-  "src": "/media/coen498-adl-traces.webp",
-  "thumb": "/media/coen498-adl-traces-t.webp",
-  "width": 741,
-  "height": 616
- },
- "/cadence/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/cadence-thumb.mp4",
-  "poster": "/media/cadence-thumb-p.webp",
-  "thumb": "/media/cadence-thumb-t.webp",
-  "width": 1152,
-  "height": 720,
-  "duration": 8.4,
-  "clip": "/media/cadence-thumb-c.mp4"
- },
- "/reports/ekf-sensor-fusion.pdf": {
-  "type": "file",
-  "src": "/media/reports-ekf-sensor-fusion.pdf"
- },
- "/reports/fleetdeck.pdf": {
-  "type": "file",
-  "src": "/media/reports-fleetdeck.pdf"
- },
- "/ekf/pipeline.gif": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/ekf-pipeline.mp4",
-  "poster": "/media/ekf-pipeline-p.webp",
-  "thumb": "/media/ekf-pipeline-t.webp",
-  "width": 756,
-  "height": 540,
-  "duration": 35.8
- }
+  "/images/uploads/concordia.png": {
+    "type": "image",
+    "src": "/media/concordia.webp",
+    "thumb": "/media/concordia-t.webp",
+    "width": 225,
+    "height": 225
+  },
+  "/images/uploads/copy-of-img_5391.JPG": {
+    "type": "image",
+    "src": "/media/copy-of-img-5391.webp",
+    "thumb": "/media/copy-of-img-5391-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/copy-of-war_3735.jpg": {
+    "type": "image",
+    "src": "/media/copy-of-war-3735.webp",
+    "thumb": "/media/copy-of-war-3735-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/copy-of-war_4786.JPG": {
+    "type": "image",
+    "src": "/media/copy-of-war-4786.webp",
+    "thumb": "/media/copy-of-war-4786-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/img_20250318_001622_482.webp": {
+    "type": "image",
+    "src": "/media/img-20250318-001622-482.webp",
+    "thumb": "/media/img-20250318-001622-482-t.webp",
+    "width": 1080,
+    "height": 1920
+  },
+  "/images/uploads/20241026_171937.jpg": {
+    "type": "image",
+    "src": "/media/20241026-171937.webp",
+    "thumb": "/media/20241026-171937-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/20240218_145831.jpg": {
+    "type": "image",
+    "src": "/media/20240218-145831.webp",
+    "thumb": "/media/20240218-145831-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/20240217_145723.jpg": {
+    "type": "image",
+    "src": "/media/20240217-145723.webp",
+    "thumb": "/media/20240217-145723-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/20240218_113753.jpg": {
+    "type": "image",
+    "src": "/media/20240218-113753.webp",
+    "thumb": "/media/20240218-113753-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/20250216_060005.jpg": {
+    "type": "image",
+    "src": "/media/20250216-060005.webp",
+    "thumb": "/media/20250216-060005-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/20250216_125707.jpg": {
+    "type": "image",
+    "src": "/media/20250216-125707.webp",
+    "thumb": "/media/20250216-125707-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-244.jpg": {
+    "type": "image",
+    "src": "/media/2025-01-18-cqi-2025-banquet-evo-244.webp",
+    "thumb": "/media/2025-01-18-cqi-2025-banquet-evo-244-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-31.jpg": {
+    "type": "image",
+    "src": "/media/2025-01-18-cqi-2025-banquet-evo-31.webp",
+    "thumb": "/media/2025-01-18-cqi-2025-banquet-evo-31-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/20250118_182754.jpg": {
+    "type": "image",
+    "src": "/media/20250118-182754.webp",
+    "thumb": "/media/20250118-182754-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/images/uploads/2025-01-18_cqi_2025_-_banquet__evo-243.jpg": {
+    "type": "image",
+    "src": "/media/2025-01-18-cqi-2025-banquet-evo-243.webp",
+    "thumb": "/media/2025-01-18-cqi-2025-banquet-evo-243-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/fb_img_1739377286918.jpg": {
+    "type": "image",
+    "src": "/media/fb-img-1739377286918.webp",
+    "thumb": "/media/fb-img-1739377286918-t.webp",
+    "width": 1080,
+    "height": 719
+  },
+  "/images/uploads/fb_img_1739377378023.jpg": {
+    "type": "image",
+    "src": "/media/fb-img-1739377378023.webp",
+    "thumb": "/media/fb-img-1739377378023-t.webp",
+    "width": 1080,
+    "height": 1623
+  },
+  "/images/uploads/website-2-0-2.png": {
+    "type": "image",
+    "src": "/media/website-2-0-2.webp",
+    "thumb": "/media/website-2-0-2-t.webp",
+    "width": 1600,
+    "height": 1045
+  },
+  "/images/uploads/20250517_105750.jpg": {
+    "type": "image",
+    "src": "/media/20250517-105750.webp",
+    "thumb": "/media/20250517-105750-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/img_7778_jbumzr.jpg": {
+    "type": "image",
+    "src": "/media/img-7778-jbumzr.webp",
+    "thumb": "/media/img-7778-jbumzr-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/IMG_7789.JPG": {
+    "type": "image",
+    "src": "/media/img-7789.webp",
+    "thumb": "/media/img-7789-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/20250806_180732-1.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/20250806-180732-1.mp4",
+    "poster": "/media/20250806-180732-1-p.webp",
+    "thumb": "/media/20250806-180732-1-t.webp",
+    "width": 654,
+    "height": 368,
+    "duration": 5.3,
+    "clip": "/media/20250806-180732-1-c.mp4"
+  },
+  "/images/uploads/screenshot_2025-06-12_173712_vbkktl.png": {
+    "type": "image",
+    "src": "/media/screenshot-2025-06-12-173712-vbkktl.webp",
+    "thumb": "/media/screenshot-2025-06-12-173712-vbkktl-t.webp",
+    "width": 1600,
+    "height": 579
+  },
+  "/images/uploads/20241220_165225.jpg": {
+    "type": "image",
+    "src": "/media/20241220-165225.webp",
+    "thumb": "/media/20241220-165225-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/20241004_100549.jpg": {
+    "type": "image",
+    "src": "/media/20241004-100549.webp",
+    "thumb": "/media/20241004-100549-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/20241213_074714.jpg": {
+    "type": "image",
+    "src": "/media/20241213-074714.webp",
+    "thumb": "/media/20241213-074714-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/20241220_151604.jpg": {
+    "type": "image",
+    "src": "/media/20241220-151604.webp",
+    "thumb": "/media/20241220-151604-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/imrasage.png": {
+    "type": "image",
+    "src": "/media/imrasage.webp",
+    "thumb": "/media/imrasage-t.webp",
+    "width": 1080,
+    "height": 1920
+  },
+  "/images/uploads/new.png": {
+    "type": "image",
+    "src": "/media/new.webp",
+    "thumb": "/media/new-t.webp",
+    "width": 1009,
+    "height": 764
+  },
+  "/images/uploads/screenshot_20241011_143625_gallery.jpg": {
+    "type": "image",
+    "src": "/media/screenshot-20241011-143625-gallery.webp",
+    "thumb": "/media/screenshot-20241011-143625-gallery-t.webp",
+    "width": 1080,
+    "height": 1360
+  },
+  "/images/uploads/screenshot-2024-04-14-175432.png": {
+    "type": "image",
+    "src": "/media/screenshot-2024-04-14-175432.webp",
+    "thumb": "/media/screenshot-2024-04-14-175432-t.webp",
+    "width": 1600,
+    "height": 1009
+  },
+  "/images/uploads/screenshot-2024-04-14-012848.png": {
+    "type": "image",
+    "src": "/media/screenshot-2024-04-14-012848.webp",
+    "thumb": "/media/screenshot-2024-04-14-012848-t.webp",
+    "width": 1600,
+    "height": 1044
+  },
+  "/images/uploads/20240325_191222.jpg": {
+    "type": "image",
+    "src": "/media/20240325-191222.webp",
+    "thumb": "/media/20240325-191222-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/20240317-p1933148.jpg": {
+    "type": "image",
+    "src": "/media/20240317-p1933148.webp",
+    "thumb": "/media/20240317-p1933148-t.webp",
+    "width": 1600,
+    "height": 1280
+  },
+  "/images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg": {
+    "type": "image",
+    "src": "/media/whatsapp-image-2024-11-26-at-09-49-20-2d907705.webp",
+    "thumb": "/media/whatsapp-image-2024-11-26-at-09-49-20-2d907705-t.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "/images/uploads/20250402_234759.jpg": {
+    "type": "image",
+    "src": "/media/20250402-234759.webp",
+    "thumb": "/media/20250402-234759-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/screenshot_2025-10-22_032938_zak7ne.png": {
+    "type": "image",
+    "src": "/media/screenshot-2025-10-22-032938-zak7ne.webp",
+    "thumb": "/media/screenshot-2025-10-22-032938-zak7ne-t.webp",
+    "width": 1600,
+    "height": 1216
+  },
+  "/images/uploads/20250517_010628.jpg": {
+    "type": "image",
+    "src": "/media/20250517-010628.webp",
+    "thumb": "/media/20250517-010628-t.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "/images/uploads/animation_pipeline_inspection.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/animation-pipeline-inspection.mp4",
+    "poster": "/media/animation-pipeline-inspection-p.webp",
+    "thumb": "/media/animation-pipeline-inspection-t.webp",
+    "width": 404,
+    "height": 540,
+    "duration": 0.1
+  },
+  "/images/uploads/animation_ins_vs_kalman_a2qvr9.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/animation-ins-vs-kalman-a2qvr9.mp4",
+    "poster": "/media/animation-ins-vs-kalman-a2qvr9-p.webp",
+    "thumb": "/media/animation-ins-vs-kalman-a2qvr9-t.webp",
+    "width": 1852,
+    "height": 540,
+    "duration": 21.8,
+    "clip": "/media/animation-ins-vs-kalman-a2qvr9-c.mp4"
+  },
+  "/images/uploads/20241001_221609.jpg": {
+    "type": "image",
+    "src": "/media/20241001-221609.webp",
+    "thumb": "/media/20241001-221609-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/img_9980.jpg": {
+    "type": "image",
+    "src": "/media/img-9980.webp",
+    "thumb": "/media/img-9980-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/20240801_161751.jpg": {
+    "type": "image",
+    "src": "/media/20240801-161751.webp",
+    "thumb": "/media/20240801-161751-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/images/uploads/20240801_162018.jpg": {
+    "type": "image",
+    "src": "/media/20240801-162018.webp",
+    "thumb": "/media/20240801-162018-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/20240824_094925.jpg": {
+    "type": "image",
+    "src": "/media/20240824-094925.webp",
+    "thumb": "/media/20240824-094925-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/20240922_065409.jpg": {
+    "type": "image",
+    "src": "/media/20240922-065409.webp",
+    "thumb": "/media/20240922-065409-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/20240922_065554.jpg": {
+    "type": "image",
+    "src": "/media/20240922-065554.webp",
+    "thumb": "/media/20240922-065554-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/images/uploads/20250208_160918.jpg": {
+    "type": "image",
+    "src": "/media/20250208-160918.webp",
+    "thumb": "/media/20250208-160918-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/image_iot.jpg": {
+    "type": "image",
+    "src": "/media/image-iot.webp",
+    "thumb": "/media/image-iot-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/20241116_234951.jpg": {
+    "type": "image",
+    "src": "/media/20241116-234951.webp",
+    "thumb": "/media/20241116-234951-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/20241123_205531.jpg": {
+    "type": "image",
+    "src": "/media/20241123-205531.webp",
+    "thumb": "/media/20241123-205531-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/20241102_140321.jpg": {
+    "type": "image",
+    "src": "/media/20241102-140321.webp",
+    "thumb": "/media/20241102-140321-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/images/uploads/single-arm-auto-demo-1.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/single-arm-auto-demo-1.mp4",
+    "poster": "/media/single-arm-auto-demo-1-p.webp",
+    "thumb": "/media/single-arm-auto-demo-1-t.webp",
+    "width": 260,
+    "height": 462,
+    "duration": 17.8,
+    "clip": "/media/single-arm-auto-demo-1-c.mp4"
+  },
+  "/images/uploads/20250604_000350.jpg": {
+    "type": "image",
+    "src": "/media/20250604-000350.webp",
+    "thumb": "/media/20250604-000350-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/lab_ecp_equipment_girzoj.jpg": {
+    "type": "image",
+    "src": "/media/lab-ecp-equipment-girzoj.webp",
+    "thumb": "/media/lab-ecp-equipment-girzoj-t.webp",
+    "width": 1600,
+    "height": 2134
+  },
+  "/images/uploads/q8_3_pid_noise_comparison_pscxfq.png": {
+    "type": "image",
+    "src": "/media/q8-3-pid-noise-comparison-pscxfq.webp",
+    "thumb": "/media/q8-3-pid-noise-comparison-pscxfq-t.webp",
+    "width": 1600,
+    "height": 800
+  },
+  "/images/uploads/20250827_224916-1.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/20250827-224916-1.mp4",
+    "poster": "/media/20250827-224916-1-p.webp",
+    "thumb": "/media/20250827-224916-1-t.webp",
+    "width": 304,
+    "height": 540,
+    "duration": 5.4
+  },
+  "/images/uploads/20250827_191149.jpg": {
+    "type": "image",
+    "src": "/media/20250827-191149.webp",
+    "thumb": "/media/20250827-191149-t.webp",
+    "width": 1600,
+    "height": 2133
+  },
+  "/images/uploads/hybridrna_architecture.png": {
+    "type": "image",
+    "src": "/media/hybridrna-architecture.webp",
+    "thumb": "/media/hybridrna-architecture-t.webp",
+    "width": 1600,
+    "height": 664
+  },
+  "/images/uploads/deepresunetse_architecture.png": {
+    "type": "image",
+    "src": "/media/deepresunetse-architecture.webp",
+    "thumb": "/media/deepresunetse-architecture-t.webp",
+    "width": 1600,
+    "height": 538
+  },
+  "/images/uploads/training_metrics_deepresunetse.png": {
+    "type": "image",
+    "src": "/media/training-metrics-deepresunetse.webp",
+    "thumb": "/media/training-metrics-deepresunetse-t.webp",
+    "width": 1600,
+    "height": 1144
+  },
+  "/images/uploads/contact_map_comparison.png": {
+    "type": "image",
+    "src": "/media/contact-map-comparison.webp",
+    "thumb": "/media/contact-map-comparison-t.webp",
+    "width": 1600,
+    "height": 1004
+  },
+  "/images/uploads/batch_size_sweep_-fp16-_analysis.png": {
+    "type": "image",
+    "src": "/media/batch-size-sweep-fp16-analysis.webp",
+    "thumb": "/media/batch-size-sweep-fp16-analysis-t.webp",
+    "width": 1600,
+    "height": 569
+  },
+  "/images/uploads/threshold_sweep_analysis.png": {
+    "type": "image",
+    "src": "/media/threshold-sweep-analysis.webp",
+    "thumb": "/media/threshold-sweep-analysis-t.webp",
+    "width": 1600,
+    "height": 569
+  },
+  "/images/uploads/pos_weight_sweep_analysis.png": {
+    "type": "image",
+    "src": "/media/pos-weight-sweep-analysis.webp",
+    "thumb": "/media/pos-weight-sweep-analysis-t.webp",
+    "width": 1600,
+    "height": 569
+  },
+  "/images/uploads/model_comparison.png": {
+    "type": "image",
+    "src": "/media/model-comparison.webp",
+    "thumb": "/media/model-comparison-t.webp",
+    "width": 1600,
+    "height": 596
+  },
+  "/images/uploads/screenshot-2025-02-20-090218.png": {
+    "type": "image",
+    "src": "/media/screenshot-2025-02-20-090218.webp",
+    "thumb": "/media/screenshot-2025-02-20-090218-t.webp",
+    "width": 1600,
+    "height": 1000
+  },
+  "/images/uploads/screenshot-2025-10-22-032938.png": {
+    "type": "image",
+    "src": "/media/screenshot-2025-10-22-032938.webp",
+    "thumb": "/media/screenshot-2025-10-22-032938-t.webp",
+    "width": 1600,
+    "height": 1216
+  },
+  "/images/uploads/20241023_215846.jpg": {
+    "type": "image",
+    "src": "/media/20241023-215846.webp",
+    "thumb": "/media/20241023-215846-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/DSCF3078.JPG": {
+    "type": "image",
+    "src": "/media/dscf3078.webp",
+    "thumb": "/media/dscf3078-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/20250121_211857.jpg": {
+    "type": "image",
+    "src": "/media/20250121-211857.webp",
+    "thumb": "/media/20250121-211857-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/20250201_122258.jpg": {
+    "type": "image",
+    "src": "/media/20250201-122258.webp",
+    "thumb": "/media/20250201-122258-t.webp",
+    "width": 1600,
+    "height": 901
+  },
+  "/images/uploads/20250131_231039.jpg": {
+    "type": "image",
+    "src": "/media/20250131-231039.webp",
+    "thumb": "/media/20250131-231039-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/DSCF3024.JPG": {
+    "type": "image",
+    "src": "/media/dscf3024.webp",
+    "thumb": "/media/dscf3024-t.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/uploads/img_6946.JPG": {
+    "type": "image",
+    "src": "/media/img-6946.webp",
+    "thumb": "/media/img-6946-t.webp",
+    "width": 1600,
+    "height": 1066
+  },
+  "/images/uploads/20241008_211248.jpg": {
+    "type": "image",
+    "src": "/media/20241008-211248.webp",
+    "thumb": "/media/20241008-211248-t.webp",
+    "width": 1600,
+    "height": 2842
+  },
+  "/images/uploads/img_7005.JPG": {
+    "type": "image",
+    "src": "/media/img-7005.webp",
+    "thumb": "/media/img-7005-t.webp",
+    "width": 1600,
+    "height": 1066
+  },
+  "/images/uploads/img_5381.JPG": {
+    "type": "image",
+    "src": "/media/img-5381.webp",
+    "thumb": "/media/img-5381-t.webp",
+    "width": 1080,
+    "height": 1620
+  },
+  "/hands/handover-loop.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-handover-loop.mp4",
+    "poster": "/media/hands-handover-loop-p.webp",
+    "thumb": "/media/hands-handover-loop-t.webp",
+    "width": 1270,
+    "height": 720,
+    "duration": 30.2
+  },
+  "/hands/movo-bimanual.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-movo-bimanual.mp4",
+    "poster": "/media/hands-movo-bimanual-p.webp",
+    "thumb": "/media/hands-movo-bimanual-t.webp",
+    "width": 540,
+    "height": 960,
+    "duration": 20
+  },
+  "/hands/mimic-working.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-mimic-working.mp4",
+    "poster": "/media/hands-mimic-working-p.webp",
+    "thumb": "/media/hands-mimic-working-t.webp",
+    "width": 540,
+    "height": 960,
+    "duration": 19.9
+  },
+  "/hands/voice-to-action.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-voice-to-action.mp4",
+    "poster": "/media/hands-voice-to-action-p.webp",
+    "thumb": "/media/hands-voice-to-action-t.webp",
+    "width": 848,
+    "height": 480,
+    "duration": 60
+  },
+  "/hands/xvla-lowlight.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-xvla-lowlight.mp4",
+    "poster": "/media/hands-xvla-lowlight-p.webp",
+    "thumb": "/media/hands-xvla-lowlight-t.webp",
+    "width": 480,
+    "height": 854,
+    "duration": 23
+  },
+  "/hands/movo-first-motion.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-movo-first-motion.mp4",
+    "poster": "/media/hands-movo-first-motion-p.webp",
+    "thumb": "/media/hands-movo-first-motion-t.webp",
+    "width": 848,
+    "height": 478,
+    "duration": 22.9
+  },
+  "/hands/movo-controller.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-movo-controller.mp4",
+    "poster": "/media/hands-movo-controller-p.webp",
+    "thumb": "/media/hands-movo-controller-t.webp",
+    "width": 636,
+    "height": 848,
+    "duration": 30
+  },
+  "/hands/movo-gripper.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-movo-gripper.mp4",
+    "poster": "/media/hands-movo-gripper-p.webp",
+    "thumb": "/media/hands-movo-gripper-t.webp",
+    "width": 636,
+    "height": 848,
+    "duration": 30
+  },
+  "/hands/crawlr-floor.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-crawlr-floor.mp4",
+    "poster": "/media/hands-crawlr-floor-p.webp",
+    "thumb": "/media/hands-crawlr-floor-t.webp",
+    "width": 540,
+    "height": 960,
+    "duration": 5.3
+  },
+  "/hands/hovercraft-track.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-hovercraft-track.mp4",
+    "poster": "/media/hands-hovercraft-track-p.webp",
+    "thumb": "/media/hands-hovercraft-track-t.webp",
+    "width": 540,
+    "height": 960,
+    "duration": 25.4
+  },
+  "/hands/hovercraft-release.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-hovercraft-release.mp4",
+    "poster": "/media/hands-hovercraft-release-p.webp",
+    "thumb": "/media/hands-hovercraft-release-t.webp",
+    "width": 540,
+    "height": 960,
+    "duration": 6.5
+  },
+  "/mimic/hero.jpg": {
+    "type": "image",
+    "src": "/media/mimic-hero.webp",
+    "thumb": "/media/mimic-hero-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/mimic/platform.png": {
+    "type": "image",
+    "src": "/media/mimic-platform.webp",
+    "thumb": "/media/mimic-platform-t.webp",
+    "width": 864,
+    "height": 859
+  },
+  "/mimic/workspace.jpg": {
+    "type": "image",
+    "src": "/media/mimic-workspace.webp",
+    "thumb": "/media/mimic-workspace-t.webp",
+    "width": 900,
+    "height": 1200
+  },
+  "/mimic/axe.png": {
+    "type": "image",
+    "src": "/media/mimic-axe.webp",
+    "thumb": "/media/mimic-axe-t.webp",
+    "width": 1400,
+    "height": 1128
+  },
+  "/mimic/movo.png": {
+    "type": "image",
+    "src": "/media/mimic-movo.webp",
+    "thumb": "/media/mimic-movo-t.webp",
+    "width": 865,
+    "height": 969
+  },
+  "/mimic/pipeline.png": {
+    "type": "image",
+    "src": "/media/mimic-pipeline.webp",
+    "thumb": "/media/mimic-pipeline-t.webp",
+    "width": 1600,
+    "height": 505
+  },
+  "/mimic/task-views.jpg": {
+    "type": "image",
+    "src": "/media/mimic-task-views.webp",
+    "thumb": "/media/mimic-task-views-t.webp",
+    "width": 1400,
+    "height": 1120
+  },
+  "/mimic/team.jpg": {
+    "type": "image",
+    "src": "/media/mimic-team.webp",
+    "thumb": "/media/mimic-team-t.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "/dream/real-vs-dream.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/dream-real-vs-dream.mp4",
+    "poster": "/media/dream-real-vs-dream-p.webp",
+    "thumb": "/media/dream-real-vs-dream-t.webp",
+    "width": 648,
+    "height": 296,
+    "duration": 43.9
+  },
+  "/dream/closed-loop.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/dream-closed-loop.mp4",
+    "poster": "/media/dream-closed-loop-p.webp",
+    "thumb": "/media/dream-closed-loop-t.webp",
+    "width": 804,
+    "height": 176,
+    "duration": 20.3
+  },
+  "/dream/no-context-noise.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/dream-no-context-noise.mp4",
+    "poster": "/media/dream-no-context-noise-p.webp",
+    "thumb": "/media/dream-no-context-noise-t.webp",
+    "width": 804,
+    "height": 356,
+    "duration": 10
+  },
+  "/dream/arch.png": {
+    "type": "image",
+    "src": "/media/dream-arch.webp",
+    "thumb": "/media/dream-arch-t.webp",
+    "width": 1600,
+    "height": 923
+  },
+  "/dream/stages.png": {
+    "type": "image",
+    "src": "/media/dream-stages.webp",
+    "thumb": "/media/dream-stages-t.webp",
+    "width": 1380,
+    "height": 1288
+  },
+  "/dream/replay.png": {
+    "type": "image",
+    "src": "/media/dream-replay.webp",
+    "thumb": "/media/dream-replay-t.webp",
+    "width": 1600,
+    "height": 438
+  },
+  "/dream/robot.webp": {
+    "type": "image",
+    "src": "/media/dream-robot.webp",
+    "thumb": "/media/dream-robot-t.webp",
+    "width": 1600,
+    "height": 1009
+  },
+  "/dream/cover.png": {
+    "type": "image",
+    "src": "/media/dream-cover.webp",
+    "thumb": "/media/dream-cover-t.webp",
+    "width": 1200,
+    "height": 630
+  },
+  "/reports/dream-arena.pdf": {
+    "type": "file",
+    "src": "/media/reports-dream-arena.pdf"
+  },
+  "/cadence/five-rules.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/cadence-five-rules.mp4",
+    "poster": "/media/cadence-five-rules-p.webp",
+    "thumb": "/media/cadence-five-rules-t.webp",
+    "width": 1406,
+    "height": 688,
+    "duration": 28.8
+  },
+  "/cadence/ray-frontier.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/cadence-ray-frontier.mp4",
+    "poster": "/media/cadence-ray-frontier-p.webp",
+    "thumb": "/media/cadence-ray-frontier-t.webp",
+    "width": 450,
+    "height": 502,
+    "duration": 7.8
+  },
+  "/cadence/random.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/cadence-random.mp4",
+    "poster": "/media/cadence-random-p.webp",
+    "thumb": "/media/cadence-random-t.webp",
+    "width": 450,
+    "height": 502,
+    "duration": 29.3
+  },
+  "/cadence/how.png": {
+    "type": "image",
+    "src": "/media/cadence-how.webp",
+    "thumb": "/media/cadence-how-t.webp",
+    "width": 1600,
+    "height": 580
+  },
+  "/cadence/per-map.png": {
+    "type": "image",
+    "src": "/media/cadence-per-map.webp",
+    "thumb": "/media/cadence-per-map-t.webp",
+    "width": 748,
+    "height": 429
+  },
+  "/cadence/relative.png": {
+    "type": "image",
+    "src": "/media/cadence-relative.webp",
+    "thumb": "/media/cadence-relative-t.webp",
+    "width": 711,
+    "height": 389
+  },
+  "/cadence/trace.png": {
+    "type": "image",
+    "src": "/media/cadence-trace.webp",
+    "thumb": "/media/cadence-trace-t.webp",
+    "width": 1600,
+    "height": 444
+  },
+  "/reports/cadence-corner-selection.pdf": {
+    "type": "file",
+    "src": "/media/reports-cadence-corner-selection.pdf"
+  },
+  "/fleetdeck/demo.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/fleetdeck-demo.mp4",
+    "poster": "/media/fleetdeck-demo-p.webp",
+    "thumb": "/media/fleetdeck-demo-t.webp",
+    "width": 1920,
+    "height": 1080,
+    "duration": 88.8
+  },
+  "/fleetdeck/map.png": {
+    "type": "image",
+    "src": "/media/fleetdeck-map.webp",
+    "thumb": "/media/fleetdeck-map-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/fleetdeck/plan.png": {
+    "type": "image",
+    "src": "/media/fleetdeck-plan.webp",
+    "thumb": "/media/fleetdeck-plan-t.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "/fleetdeck/overview.png": {
+    "type": "image",
+    "src": "/media/fleetdeck-overview.webp",
+    "thumb": "/media/fleetdeck-overview-t.webp",
+    "width": 1600,
+    "height": 856
+  },
+  "/fleetdeck/ladder.png": {
+    "type": "image",
+    "src": "/media/fleetdeck-ladder.webp",
+    "thumb": "/media/fleetdeck-ladder-t.webp",
+    "width": 1019,
+    "height": 674
+  },
+  "/fleetdeck/exp1.png": {
+    "type": "image",
+    "src": "/media/fleetdeck-exp1.webp",
+    "thumb": "/media/fleetdeck-exp1-t.webp",
+    "width": 1019,
+    "height": 585
+  },
+  "/fleetdeck/checker.png": {
+    "type": "image",
+    "src": "/media/fleetdeck-checker.webp",
+    "thumb": "/media/fleetdeck-checker-t.webp",
+    "width": 1019,
+    "height": 194
+  },
+  "/hands/axe-teleop-movo.mp4": {
+    "type": "video",
+    "loop": false,
+    "src": "/media/hands-axe-teleop-movo.mp4",
+    "poster": "/media/hands-axe-teleop-movo-p.webp",
+    "thumb": "/media/hands-axe-teleop-movo-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 19
+  },
+  "/dream/arch-anim.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/dream-arch-anim.mp4",
+    "poster": "/media/dream-arch-anim-p.webp",
+    "thumb": "/media/dream-arch-anim-t.webp",
+    "width": 1016,
+    "height": 586,
+    "duration": 15.9,
+    "clip": "/media/dream-arch-anim-c.mp4"
+  },
+  "/cadence/fig2.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/cadence-fig2.mp4",
+    "poster": "/media/cadence-fig2-p.webp",
+    "thumb": "/media/cadence-fig2-t.webp",
+    "width": 800,
+    "height": 800,
+    "duration": 8.4,
+    "clip": "/media/cadence-fig2-c.mp4"
+  },
+  "/fleetdeck/map-run.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/fleetdeck-map-run.mp4",
+    "poster": "/media/fleetdeck-map-run-p.webp",
+    "thumb": "/media/fleetdeck-map-run-t.webp",
+    "width": 1216,
+    "height": 760,
+    "duration": 15.4,
+    "clip": "/media/fleetdeck-map-run-c.mp4"
+  },
+  "/crawlr/meet.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-meet.mp4",
+    "poster": "/media/crawlr-meet-p.webp",
+    "thumb": "/media/crawlr-meet-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 11.5
+  },
+  "/crawlr/inching.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-inching.mp4",
+    "poster": "/media/crawlr-inching-p.webp",
+    "thumb": "/media/crawlr-inching-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 10
+  },
+  "/crawlr/rl-spawn.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-rl-spawn.mp4",
+    "poster": "/media/crawlr-rl-spawn-p.webp",
+    "thumb": "/media/crawlr-rl-spawn-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 9.5
+  },
+  "/crawlr/bogie.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-bogie.mp4",
+    "poster": "/media/crawlr-bogie-p.webp",
+    "thumb": "/media/crawlr-bogie-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 6.5
+  },
+  "/pdf/reference-letter-cuarl.pdf": {
+    "type": "file",
+    "src": "/media/pdf-reference-letter-cuarl.pdf"
+  },
+  "/mimic/poster.jpg": {
+    "type": "image",
+    "src": "/media/mimic-poster.webp",
+    "thumb": "/media/mimic-poster-t.webp",
+    "width": 1545,
+    "height": 1999
+  },
+  "/mimic/axe-fk.png": {
+    "type": "image",
+    "src": "/media/mimic-axe-fk.webp",
+    "thumb": "/media/mimic-axe-fk-t.webp",
+    "width": 1600,
+    "height": 1298
+  },
+  "/crawlr/husky.jpg": {
+    "type": "image",
+    "src": "/media/crawlr-husky.webp",
+    "thumb": "/media/crawlr-husky-t.webp",
+    "width": 1500,
+    "height": 2000
+  },
+  "/crawlr/sinkage-flat.webp": {
+    "type": "image",
+    "src": "/media/crawlr-sinkage-flat.webp",
+    "thumb": "/media/crawlr-sinkage-flat-t.webp",
+    "width": 1600,
+    "height": 836
+  },
+  "/crawlr/sinkage-slope.webp": {
+    "type": "image",
+    "src": "/media/crawlr-sinkage-slope.webp",
+    "thumb": "/media/crawlr-sinkage-slope-t.webp",
+    "width": 1600,
+    "height": 906
+  },
+  "/crawlr/apriltags.webp": {
+    "type": "image",
+    "src": "/media/crawlr-apriltags.webp",
+    "thumb": "/media/crawlr-apriltags-t.webp",
+    "width": 1600,
+    "height": 961
+  },
+  "/crawlr/sinkage-wheel.webp": {
+    "type": "image",
+    "src": "/media/crawlr-sinkage-wheel.webp",
+    "thumb": "/media/crawlr-sinkage-wheel-t.webp",
+    "width": 640,
+    "height": 671
+  },
+  "/crawlr/wheel-cad.png": {
+    "type": "image",
+    "src": "/media/crawlr-wheel-cad.webp",
+    "thumb": "/media/crawlr-wheel-cad-t.webp",
+    "width": 1529,
+    "height": 967
+  },
+  "/innovation-fund/article.webp": {
+    "type": "image",
+    "src": "/media/innovation-fund-article.webp",
+    "thumb": "/media/innovation-fund-article-t.webp",
+    "width": 1600,
+    "height": 1269
+  },
+  "/innovation-fund/demo-day-group.jpg": {
+    "type": "image",
+    "src": "/media/innovation-fund-demo-day-group.webp",
+    "thumb": "/media/innovation-fund-demo-day-group-t.webp",
+    "width": 1600,
+    "height": 1205
+  },
+  "/innovation-fund/award.jpg": {
+    "type": "image",
+    "src": "/media/innovation-fund-award.webp",
+    "thumb": "/media/innovation-fund-award-t.webp",
+    "width": 1600,
+    "height": 1205
+  },
+  "/coen498/walking-grid.png": {
+    "type": "image",
+    "src": "/media/coen498-walking-grid.webp",
+    "thumb": "/media/coen498-walking-grid-t.webp",
+    "width": 1589,
+    "height": 886
+  },
+  "/coen498/running-grid.png": {
+    "type": "image",
+    "src": "/media/coen498-running-grid.webp",
+    "thumb": "/media/coen498-running-grid-t.webp",
+    "width": 1589,
+    "height": 886
+  },
+  "/coen498/walking-spectrum.png": {
+    "type": "image",
+    "src": "/media/coen498-walking-spectrum.webp",
+    "thumb": "/media/coen498-walking-spectrum-t.webp",
+    "width": 1007,
+    "height": 386
+  },
+  "/coen498/adl-confusion.png": {
+    "type": "image",
+    "src": "/media/coen498-adl-confusion.webp",
+    "thumb": "/media/coen498-adl-confusion-t.webp",
+    "width": 1600,
+    "height": 1415
+  },
+  "/coen498/adl-grid-search.png": {
+    "type": "image",
+    "src": "/media/coen498-adl-grid-search.webp",
+    "thumb": "/media/coen498-adl-grid-search-t.webp",
+    "width": 1600,
+    "height": 1333
+  },
+  "/coen498/adl-signals.png": {
+    "type": "image",
+    "src": "/media/coen498-adl-signals.webp",
+    "thumb": "/media/coen498-adl-signals-t.webp",
+    "width": 1190,
+    "height": 790
+  },
+  "/crawlr/orbit.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-orbit.mp4",
+    "poster": "/media/crawlr-orbit-p.webp",
+    "thumb": "/media/crawlr-orbit-t.webp",
+    "width": 1282,
+    "height": 720,
+    "duration": 4.7
+  },
+  "/crawlr/twin.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-twin.mp4",
+    "poster": "/media/crawlr-twin-p.webp",
+    "thumb": "/media/crawlr-twin-t.webp",
+    "width": 1920,
+    "height": 540,
+    "duration": 11.5
+  },
+  "/crawlr/swarm.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-swarm.mp4",
+    "poster": "/media/crawlr-swarm-p.webp",
+    "thumb": "/media/crawlr-swarm-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 7.7
+  },
+  "/crawlr/floor-close.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-floor-close.mp4",
+    "poster": "/media/crawlr-floor-close-p.webp",
+    "thumb": "/media/crawlr-floor-close-t.webp",
+    "width": 720,
+    "height": 720,
+    "duration": 12
+  },
+  "/crawlr/floor-wide.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-floor-wide.mp4",
+    "poster": "/media/crawlr-floor-wide-p.webp",
+    "thumb": "/media/crawlr-floor-wide-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 11.7
+  },
+  "/crawlr/sim-monitor.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-sim-monitor.mp4",
+    "poster": "/media/crawlr-sim-monitor-p.webp",
+    "thumb": "/media/crawlr-sim-monitor-t.webp",
+    "width": 404,
+    "height": 720,
+    "duration": 6.7
+  },
+  "/crawlr/aruco.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-aruco.mp4",
+    "poster": "/media/crawlr-aruco-p.webp",
+    "thumb": "/media/crawlr-aruco-t.webp",
+    "width": 848,
+    "height": 478,
+    "duration": 7
+  },
+  "/crawlr/sinkage-overlay.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/crawlr-sinkage-overlay.mp4",
+    "poster": "/media/crawlr-sinkage-overlay-p.webp",
+    "thumb": "/media/crawlr-sinkage-overlay-t.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 12.2
+  },
+  "/coen498/walking-signal.png": {
+    "type": "image",
+    "src": "/media/coen498-walking-signal.webp",
+    "thumb": "/media/coen498-walking-signal-t.webp",
+    "width": 827,
+    "height": 367
+  },
+  "/coen498/adl-traces.png": {
+    "type": "image",
+    "src": "/media/coen498-adl-traces.webp",
+    "thumb": "/media/coen498-adl-traces-t.webp",
+    "width": 741,
+    "height": 616
+  },
+  "/cadence/thumb.mp4": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/cadence-thumb.mp4",
+    "poster": "/media/cadence-thumb-p.webp",
+    "thumb": "/media/cadence-thumb-t.webp",
+    "width": 1152,
+    "height": 720,
+    "duration": 8.4,
+    "clip": "/media/cadence-thumb-c.mp4"
+  },
+  "/reports/fleetdeck.pdf": {
+    "type": "file",
+    "src": "/media/reports-fleetdeck.pdf"
+  },
+  "/ekf/pipeline.gif": {
+    "type": "video",
+    "loop": true,
+    "src": "/media/ekf-pipeline.mp4",
+    "poster": "/media/ekf-pipeline-p.webp",
+    "thumb": "/media/ekf-pipeline-t.webp",
+    "width": 756,
+    "height": 540,
+    "duration": 35.8
+  },
+  "/reports/ekf-sensor-fusion-r.pdf": {
+    "type": "file",
+    "src": "/media/reports-ekf-sensor-fusion-r.pdf"
+  },
+  "/reports/rna-folding-ml.pdf": {
+    "type": "file",
+    "src": "/media/reports-rna-folding-ml.pdf"
+  },
+  "/reports/linear-systems-controller.pdf": {
+    "type": "file",
+    "src": "/media/reports-linear-systems-controller.pdf"
+  },
+  "/reports/pervasive-computing-for-health.pdf": {
+    "type": "file",
+    "src": "/media/reports-pervasive-computing-for-health.pdf"
+  },
+  "/reports/crawlr-engr412.pdf": {
+    "type": "file",
+    "src": "/media/reports-crawlr-engr412.pdf"
+  }
 }

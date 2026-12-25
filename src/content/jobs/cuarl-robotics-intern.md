@@ -30,7 +30,7 @@ technologies:
   - OpenCV
   - ROS2
 ---
-CRAWLR (Concordia Robotic Articulated Wheel-Legged Rover) is a rover at Concordia's Aerospace Robotics Lab, built to study ways of moving through soft soil where ordinary wheels sink. It has 16 actuators. I joined Dr. Krzysztof Skonieczny's lab as an intern in May 2025, stayed on part time through the fall, came back for a research assistant contract in August 2026, and have kept working on the rover since.
+CRAWLR (Concordia Robotic Articulated Wheel-Legged Rover) is a rover at Concordia's Aerospace Robotics Lab, built to study ways of moving through soft soil where ordinary wheels sink. It has 16 actuators. I joined Dr. Krzysztof Skonieczny's lab as an intern in May 2025, stayed on part time through the fall, came back for a research assistant contract in August 2026, and have kept working on the rover since. The first summer is written up in my [ENGR 412 honours research report](/media/reports-crawlr-engr412.pdf).
 
 ![Animated render of the rover on Mars-like terrain, with the camera moving around it](/crawlr/orbit.mp4)
 

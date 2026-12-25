@@ -13,6 +13,7 @@ endDate: 2026-04-29
 projectType:
   - Academic
 github: ''
+report: /reports/pervasive-computing-for-health.pdf
 demo: ''
 featured: false
 status: completed

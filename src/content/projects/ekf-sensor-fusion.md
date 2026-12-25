@@ -23,7 +23,7 @@ github: ''
 demo: ''
 featured: true
 status: completed
-report: /reports/ekf-sensor-fusion.pdf
+report: /reports/ekf-sensor-fusion-r.pdf
 date: 2024-09-01
 image: /images/uploads/animation_pipeline_inspection.gif
 coverImage: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif

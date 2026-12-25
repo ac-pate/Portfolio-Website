@@ -13,6 +13,7 @@ endDate: 2025-12-01
 projectType:
   - Academic
 github: https://github.com/ac-pate/Evolutionary-Algorithms-and-Machine-Learning
+report: /reports/rna-folding-ml.pdf
 demo: ''
 featured: true
 status: completed

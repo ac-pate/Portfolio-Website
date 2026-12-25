@@ -21,7 +21,7 @@ projectType:
   - Academic
 github: ''
 demo: ''
-report: ''
+report: /reports/linear-systems-controller.pdf
 featured: false
 status: completed
 date: 2025-09-01
