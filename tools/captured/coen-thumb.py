@@ -79,15 +79,23 @@ def bare(ax):
     ax.set_xticks([]); ax.set_yticks([])
 
 
+def label(ax, text, right=False, box=False):
+    """Short title inside the panel, top-left (or top-right)."""
+    ax.text(0.98 if right else 0.02, 0.965, text, transform=ax.transAxes, fontsize=TITLE,
+            ha="right" if right else "left", va="top", zorder=10,
+            bbox=dict(fc="white", ec="none", alpha=0.8, pad=3) if box else None)
+
+
 def plot_lines(ax, p, d):
     t, raw, clean = d
     n = max(2, int(round(p * len(t))))
-    ax.plot(t[:n], raw[:n], color="tab:blue", lw=2.2, label="raw")
-    ax.plot(t[:n], clean[:n], color="tab:orange", lw=2.2, label="cleaned")
+    ax.plot(t[:n], raw[:n], color="tab:blue", lw=2.0, label="raw")
+    ax.plot(t[:n], clean[:n], color="tab:orange", lw=2.0, label="cleaned")
     lim = 1.1 * max(np.abs(raw).max(), np.abs(clean).max())
-    ax.set_xlim(0, 10); ax.set_ylim(-lim, lim * 1.45)
-    ax.legend(loc="upper right", ncol=2, fontsize=14, frameon=False, handlelength=1.4, columnspacing=1.2)
-    ax.set_title("Pulse signal, running", fontsize=TITLE)
+    ax.set_xlim(0, 10); ax.set_ylim(-lim, lim * 1.36)
+    ax.legend(loc="upper right", ncol=2, fontsize=TITLE, frameon=False, handlelength=1.4, columnspacing=1.2,
+              borderaxespad=0.25)
+    label(ax, "Pulse signal, running")
     bare(ax)
 
 
@@ -97,19 +105,19 @@ def plot_beats(ax, p, d):
     sel = t >= t0
     tt, yy = t[sel], y[sel]
     n = max(2, int(round(min(p / 0.95, 1.0) * len(tt))))
-    ax.plot(tt[:n], yy[:n], color="tab:green", lw=1.8)
+    ax.plot(tt[:n], yy[:n], color="tab:green", lw=2.0)
     tnow = tt[n - 1]
     for pk in peaks:
         if t[pk] < t0 or t[pk] > tnow:
             continue
         age = ease(min((tnow - t[pk]) / 0.7, 1.0))     # pop in
         ax.plot([t[pk]], [y[pk]], "o", color="tab:red" if int(pk) in rejected else "tab:purple",
-                ms=3 + 4.5 * age, zorder=5)
+                ms=4 + 6 * age, zorder=5)
     lo, hi = yy.min(), yy.max()
-    ax.set_xlim(t0 - 0.4, 30.4); ax.set_ylim(lo - 0.12 * (hi - lo), hi + 0.5 * (hi - lo))
+    ax.set_xlim(t0 - 0.4, 30.4); ax.set_ylim(lo - 0.12 * (hi - lo), hi + 0.3 * (hi - lo))
     if p >= 0.97:
-        ax.text(0.97, 0.94, f"{bpm:.1f} bpm", transform=ax.transAxes, ha="right", va="top", fontsize=16)
-    ax.set_title("Beat detection", fontsize=TITLE)
+        label(ax, f"{bpm:.1f} bpm", right=True)
+    label(ax, "Beat detection")
     bare(ax)
 
 
@@ -119,12 +127,16 @@ def plot_bars(ax, p, d):
     k = len(names)
     for i in range(k):
         q = ease(p * 2.0 - 1.0 * i / (k - 1))   # staggered growth
-        ax.barh(i, counts[i] * q, height=0.7, color=cols[i % len(cols)])
-    ax.set_ylim(k - 0.4, -0.6); ax.set_xlim(0, counts.max() * 1.05)
-    ax.set_yticks(range(k)); ax.set_yticklabels(names, fontsize=13)
-    ax.tick_params(axis="y", length=0)
-    ax.set_xticks([])
-    ax.set_title("Activity classes", fontsize=TITLE)
+        w = counts[i] * q
+        ax.barh(i, w, height=0.74, color=cols[i % len(cols)])
+        if counts[i] / counts.max() > 0.3:      # long bar: name inside, clipped to the bar while it grows
+            txt = ax.text(counts.max() * 0.015, i, names[i], color="white", fontsize=TITLE, va="center", ha="left")
+            txt.set_clip_path(ax.patches[-1])
+        else:                                   # short bar: name just past its end
+            ax.text(w + counts.max() * 0.012, i, names[i], color="black", fontsize=TITLE, va="center", ha="left")
+    ax.set_ylim(k - 0.45, -1.35); ax.set_xlim(0, counts.max() * 1.04)
+    label(ax, "Activity classes")
+    bare(ax)
 
 
 def plot_heat(ax, p, piv):
@@ -144,10 +156,11 @@ def plot_heat(ax, p, piv):
     for i in range(r):
         for j in range(c):
             if alpha[i, j] > 0:
-                ax.text(j, i, f"{vals[i, j]:.2f}", ha="center", va="center", fontsize=15,
+                ax.text(j, i, f"{vals[i, j]:.2f}", ha="center", va="center", fontsize=17,
                         color="white" if vals[i, j] > mid else "black", alpha=alpha[i, j])
     ax.set_xlim(-0.5, c - 0.5); ax.set_ylim(r - 0.5, -0.5)
-    ax.set_title(f"Grid search, best F1 {vals.max():.2f}", fontsize=TITLE)
+    label(ax, "Grid search", box=True)
+    label(ax, f"best F1 {vals.max():.2f}", right=True, box=True)
     bare(ax)
 
 
@@ -159,11 +172,14 @@ def main():
     plots = [(plot_lines, fig10_data()), (plot_beats, fig13_data()),
              (plot_bars, bars_data()), (plot_heat, heat_data())]
     plt.rcdefaults()
-    fig, axes = plt.subplots(2, 2, figsize=(W / 100, H / 100), dpi=100, facecolor="white")
-    fig.subplots_adjust(left=0.115, right=0.965, top=0.9, bottom=0.06, wspace=0.26, hspace=0.3)
+    fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor="white")
+    M = G = 10                                   # outer margin and gutter, px
+    aw, ah = (W - 2 * M - G) / 2, (H - 2 * M - G) / 2
+    axes = [fig.add_axes([(M + c * (aw + G)) / W, (H - M - ah - r * (ah + G)) / H, aw / W, ah / H])
+            for r in range(2) for c in range(2)]
     k = 0
     for f in range(ND + 1):
-        for ax, (fn, data) in zip(axes.flat, plots):
+        for ax, (fn, data) in zip(axes, plots):
             ax.clear()
             fn(ax, f / ND, data)
         fig.savefig(FRAMES / f"f{k:04d}.png", dpi=100, facecolor="white"); k += 1

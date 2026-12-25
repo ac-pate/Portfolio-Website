@@ -28,7 +28,7 @@ date: 2025-09-01
 image: /images/uploads/lab_ecp_equipment_girzoj.jpg
 coverImage: /images/uploads/q8_3_pid_noise_comparison_pscxfq.png
 galleryImages: []
-thumb: /images/uploads/lab_ecp_equipment_girzoj.jpg
+thumb: /linear/thumb.mp4
 hero: /images/uploads/q8_3_pid_noise_comparison_pscxfq.png
 ---
 This was the course project for ELEC 481 (Linear Systems), on control design with state-space methods.

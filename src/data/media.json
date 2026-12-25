@@ -1637,6 +1637,17 @@
   "duration": 5.1,
   "clip": "/media/rna-thumb-c.mp4"
  },
+ "/talks/dreamer-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/talks-dreamer-thumb.mp4",
+  "poster": "/media/talks-dreamer-thumb-p.webp",
+  "thumb": "/media/talks-dreamer-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 10,
+  "clip": "/media/talks-dreamer-thumb-c.mp4"
+ },
  "/coen498/thumb.mp4": {
   "type": "video",
   "loop": true,
@@ -1648,15 +1659,15 @@
   "duration": 6,
   "clip": "/media/coen498-thumb-c.mp4"
  },
- "/talks/dreamer-thumb.mp4": {
+ "/linear/thumb.mp4": {
   "type": "video",
   "loop": true,
-  "src": "/media/talks-dreamer-thumb.mp4",
-  "poster": "/media/talks-dreamer-thumb-p.webp",
-  "thumb": "/media/talks-dreamer-thumb-t.webp",
+  "src": "/media/linear-thumb.mp4",
+  "poster": "/media/linear-thumb-p.webp",
+  "thumb": "/media/linear-thumb-t.webp",
   "width": 1120,
   "height": 700,
-  "duration": 10,
-  "clip": "/media/talks-dreamer-thumb-c.mp4"
+  "duration": 5.5,
+  "clip": "/media/linear-thumb-c.mp4"
  }
 }
