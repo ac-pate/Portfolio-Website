@@ -20,6 +20,7 @@ const facts = [
   { label: "Stack", value: d.stack || d.tags.slice(0, 5).join(", ") },
 ].filter((f) => f.value);
 const buttons = [
+  d.paper && { label: "Paper", href: getMedia(d.paper)?.src ?? d.paper },
   d.report && { label: "Report (PDF)", href: getMedia(d.report)?.src ?? d.report },
   d.demo && { label: "Project site", href: d.demo },
   d.github && { label: "Code", href: d.github },

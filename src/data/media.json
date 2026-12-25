@@ -1222,5 +1222,23 @@
   "height": 720,
   "duration": 8.4,
   "clip": "/media/cadence-thumb-c.mp4"
+ },
+ "/reports/ekf-sensor-fusion.pdf": {
+  "type": "file",
+  "src": "/media/reports-ekf-sensor-fusion.pdf"
+ },
+ "/reports/fleetdeck.pdf": {
+  "type": "file",
+  "src": "/media/reports-fleetdeck.pdf"
+ },
+ "/ekf/pipeline.gif": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/ekf-pipeline.mp4",
+  "poster": "/media/ekf-pipeline-p.webp",
+  "thumb": "/media/ekf-pipeline-t.webp",
+  "width": 756,
+  "height": 540,
+  "duration": 35.8
  }
 }

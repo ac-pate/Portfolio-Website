@@ -44,6 +44,8 @@ const projects = defineCollection({
     github: text.default(""),
     demo: text.default(""),
     report: text.default(""),
+    // A research paper: a link (arXiv, publisher) or a PDF path. Shows as a "Paper" button.
+    paper: text.default(""),
     video: text.default(""),
     featured: z.boolean().default(false),
     status: text.default("completed"),

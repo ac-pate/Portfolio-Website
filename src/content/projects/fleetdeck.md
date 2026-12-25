@@ -28,7 +28,7 @@ galleryImages: []
 video: /fleetdeck/demo.mp4
 github: ''
 demo: ''
-report: ''
+report: /reports/fleetdeck.pdf
 featured: false
 status: completed
 ---

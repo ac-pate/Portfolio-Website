@@ -75,5 +75,8 @@
   {"key":"/crawlr/sinkage-overlay.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-sinkage-overlay.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":6},
   {"key":"/coen498/walking-signal.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/assignment_2/report/images/walking_signal.png"},
   {"key":"/coen498/adl-traces.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/tutorial_3_submission/images/output.png"},
-  {"key":"/cadence/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cadence-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4}
+  {"key":"/cadence/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cadence-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
+  {"key":"/reports/ekf-sensor-fusion.pdf","src":"D:/Desktop/Projects/Portfolio/portfolio_site/public/pdf/473_report_achal_patel_40227663.pdf"},
+  {"key":"/reports/fleetdeck.pdf","src":"D:/Desktop/Classes/Fall_2026/COMP 598/Project/report/main.pdf"},
+  {"key":"/ekf/pipeline.gif","src":"D:/Desktop/Classes/Fall_2025/ELEC_473/Kalman-Filter-Project/plots/section_2/animation_pipeline_inspection.gif"}
 ]

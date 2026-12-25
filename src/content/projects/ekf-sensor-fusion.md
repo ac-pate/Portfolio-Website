@@ -23,7 +23,7 @@ github: ''
 demo: ''
 featured: true
 status: completed
-report: ''
+report: /reports/ekf-sensor-fusion.pdf
 date: 2024-09-01
 image: /images/uploads/animation_pipeline_inspection.gif
 coverImage: /images/uploads/animation_ins_vs_kalman_a2qvr9.gif
@@ -37,8 +37,8 @@ The first part was trajectory extraction. I extracted the vehicle trajectory fro
 
 The second part was the filter. I wrote the Extended Kalman Filter myself, fused the IMU and GNSS measurements, and handled sensor noise and the propagation of uncertainty to get a real-time position estimate.
 
-![3D plot of the start of the trajectories of two pipeline inspection vehicles, one at 16 m and one at ground level](/images/uploads/animation_pipeline_inspection.gif)
+![Animated 3D plot of the trajectories of two pipeline inspection vehicles, one at 16 m and one at ground level](/ekf/pipeline.gif)
 
-Figure 1. The two pipeline inspection vehicles whose trajectories I reconstructed.
+Figure 1. The two pipeline inspection vehicles whose trajectories I reconstructed, at 3 times speed.
 
 
