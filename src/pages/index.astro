@@ -14,10 +14,11 @@ const selected = (await getCollection("projects")).sort(byOrder).slice(0, 4);
 const FRAMES = 9; // must match tools/portrait.mjs
 // The clip under the portrait flicks through the list in src/data/home-clips.md.
 const flick = clipList.split("\n").filter((l) => l.trim().startsWith("- ")).map((l) => {
-  const [key, href] = l.trim().slice(2).split("->").map((s) => s.trim());
+  const [left, cap = ""] = l.trim().slice(2).split("|").map((s) => s.trim());
+  const [key, href] = left.split("->").map((s) => s.trim());
   const m = getMedia(key);
-  return m?.clip ? { src: m.clip, poster: m.thumb, href: href || "" } : null;
-}).filter(Boolean) as { src: string; poster: string; href: string }[];
+  return m?.clip ? { src: m.clip, poster: m.thumb, href: href || "", cap } : null;
+}).filter(Boolean) as { src: string; poster: string; href: string; cap: string }[];
 ---
 <Base>
   <section class="home wrap">
@@ -44,12 +45,13 @@ const flick = clipList.split("\n").filter((l) => l.trim().startsWith("- ")).map(
         <p>Things work until they don't.<br>Things don't work until they do.</p>
         <footer>Rodney Brooks</footer>
       </blockquote>
-      {flick.length > 0 && (
+      {flick.length > 0 && (<>
         <a class="flick" href={flick[0].href || undefined} data-clips={JSON.stringify(flick)} aria-label="A clip from my projects">
           <video muted playsinline preload="none" poster={flick[0].poster} width="560" height="350"></video>
           <span class="rail" aria-hidden="true"><i></i></span>
         </a>
-      )}
+        <p class="flick-cap">{flick[0].cap}</p>
+      </>)}
     </aside>
   </section>
 
@@ -73,13 +75,14 @@ const flick = clipList.split("\n").filter((l) => l.trim().startsWith("- ")).map(
     // The clip under the portrait: plays a few seconds of one clip, then flicks to another, in shuffled order.
     (function () {
       var a = document.querySelector(".flick"); if (!a) return;
-      var v = a.querySelector("video"), bar = a.querySelector(".rail i"), list = JSON.parse(a.dataset.clips), i = -1, order = [], t0 = 0, HOLD = 3200, on = false, raf = 0;
+      var cap = document.querySelector(".flick-cap"), v = a.querySelector("video"), bar = a.querySelector(".rail i"), list = JSON.parse(a.dataset.clips), i = -1, order = [], t0 = 0, HOLD = 3200, on = false, raf = 0;
       if (matchMedia("(prefers-reduced-motion: reduce)").matches || list.length < 2) return;
       function next() {
         if (!order.length) { order = list.map(function (_, k) { return k; }).filter(function (k) { return k !== i; }).sort(function () { return Math.random() - 0.5; }); }
         i = order.pop(); var c = list[i];
         v.poster = c.poster; v.src = c.src; v.loop = true; v.play().catch(function () {});
         if (c.href) a.href = c.href; else a.removeAttribute("href");
+        if (cap) cap.textContent = c.cap || "";
         t0 = performance.now();
       }
       function tick(now) {
