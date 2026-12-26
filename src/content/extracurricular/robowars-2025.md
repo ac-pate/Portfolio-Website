@@ -19,7 +19,7 @@ galleryImages:
   - /robowars/shell.jpg
   - /robowars/internals.jpg
   - /robowars/wiring.jpg
-thumb: /robowars/ring-all-robots.jpg
+thumb: /robowars/melee-thumb.mp4
 hero: /robowars/match-hero.mp4
 tags:
   - Sumo

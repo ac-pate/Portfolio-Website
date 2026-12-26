@@ -1745,5 +1745,16 @@
   "width": 406,
   "height": 720,
   "duration": 9.5
+ },
+ "/robowars/melee-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-melee-thumb.mp4",
+  "poster": "/media/robowars-melee-thumb-p.webp",
+  "thumb": "/media/robowars-melee-thumb-t.webp",
+  "width": 1080,
+  "height": 674,
+  "duration": 5.2,
+  "clip": "/media/robowars-melee-thumb-c.mp4"
  }
 }
