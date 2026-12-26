@@ -59,7 +59,3 @@ The organizer hands out NFC/RFID wristbands. At a checkpoint the scanner reads t
 We were a team of 5. I did the hardware and the firmware. I selected the components, then soldered and assembled the physical scanner, which had to be portable and scan reliably. I programmed the ESP32 XIAO C6 in C++, wrote the RFID scanning logic and data parsing, and implemented the BLE drivers that talk to the mobile app.
 
 My 4 teammates built the Android app UI, the Firebase setup and the organizer dashboard, and wrote the documentation.
-
-![A hand holding the scanner, a small white box with a cable attached](/images/uploads/20250402_234759.jpg)
-
-Figure 1. The finished scanner.

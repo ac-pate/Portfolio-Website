@@ -32,10 +32,6 @@ tags:
 ---
 The day after Robowars 2025 ended, a friend and I started this project. There was no competition deadline and no course requirement. We wanted to understand how current robots learn from human demonstrations, and we spent the summer on imitation learning, vision-language-action (VLA) models and the tools that make them accessible.
 
-![A small robot arm on a white table with a camera on a stand looking down at it](/images/uploads/20250604_000350.jpg)
-
-Figure 1. The arm and the camera setup.
-
 ## What we did
 
 We started with the Hugging Face platform as it is used for robotics: model cards, datasets and deployment workflows, and how the open-source community shares robotics research through it. Then we set up the LeRobot framework, worked through its data collection pipeline, and trained policies from our own demonstration data.
@@ -46,7 +42,7 @@ We had no defined roles. We explored the same material, ran the same experiments
 
 ![The arm moving over a block on the table during an autonomous run](/images/uploads/single-arm-auto-demo-1.gif)
 
-Figure 2. An autonomous run on the single arm.
+Figure 1. An autonomous run on the single arm.
 
 ## What came of it
 

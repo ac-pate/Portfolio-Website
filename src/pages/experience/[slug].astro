@@ -22,7 +22,7 @@ const facts = [
 ---
 <Base title={`${d.title}, ${d.company}`} description={d.description}>
   <Entry title={d.title} lede={d.description} facts={facts} hero={d.hero || d.coverImage || d.image} heroAlt={d.heroAlt}
-    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} more={d.gallery} back={{ label: "All experience", href: "/experience" }}
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter((k) => k && !(job.body ?? "").includes("](" + k + ")"))} more={d.gallery} back={{ label: "All experience", href: "/experience" }}
     tags={entryTags(d)} prev={prev && { label: prev.data.title, href: `/experience/${prev.id}` }}
     next={next && { label: next.data.title, href: `/experience/${next.id}` }}>
     <Content />

@@ -26,6 +26,15 @@ tags:
   - Wearables
   - Python
   - PyTorch
+gallery:
+  - src: /coen498/running-grid.png
+    caption: The same four plots for a running recording, where the method only partly works.
+  - src: /coen498/walking-spectrum.png
+    caption: The spectrum of the walking signal before and after cleaning.
+  - src: /coen498/adl-grid-search.png
+    caption: F1 score across window sizes and overlaps.
+  - src: /coen498/adl-signals.png
+    caption: Raw accelerometer traces for the 14 activities.
 ---
 COEN 498 (Pervasive Computing for Health) is about turning signals from phones, watches and earbuds into something a clinician could use. I took it in Winter 2026 and did all the work alone. The two assignments and one tutorial below are the parts worth showing, including the results that were not good.
 
@@ -48,14 +57,6 @@ Mean absolute error in heart rate against the chest strap.
 
 The cleaning cut the walking error by more than half. Running stayed poor: the error dropped but 20 bpm is not usable, and the correlation with the true heart rate got worse. A single reference channel is not enough when the motion is that strong.
 
-![Frequency spectrum of the walking recording before and after cleaning](/coen498/walking-spectrum.png)
-
-Figure 2. The spectrum of the walking signal before and after cleaning.
-
-![The same four plots for a running recording](/coen498/running-grid.png)
-
-Figure 3. Running, where the method only partly works.
-
 ## Activities from a smartwatch
 
 The first assignment was framed around early detection of cognitive decline: recognise what a person is doing from a wrist accelerometer, so that changes in routine can be noticed over time. The data was about 33 days from one participant at 10 Hz, 1.48 million samples in 7 classes (work, eat, travel, hygiene, cook, exercise, other), with the largest class 24 times the size of the smallest.
@@ -68,14 +69,6 @@ A tutorial used a public wrist-accelerometer dataset of 14 activities of daily l
 
 ![Confusion matrix of the SVM over 14 activities](/coen498/adl-confusion.png)
 
-Figure 4. Where the SVM goes wrong. Climbing stairs is often called walking, and eating with a knife and fork is never recognised: it is read as drinking or pouring.
-
-![Heatmap of F1 score against window size and overlap](/coen498/adl-grid-search.png)
-
-Figure 5. F1 score across window sizes and overlaps.
-
-![Raw X, Y and Z accelerometer traces for each of the 14 activities](/coen498/adl-signals.png)
-
-Figure 6. Raw accelerometer traces for the 14 activities.
+Figure 2. Where the SVM goes wrong. Climbing stairs is often called walking, and eating with a knife and fork is never recognised: it is read as drinking or pouring.
 
 The two activity results are not directly comparable, since the datasets and classes differ. Still, 0.80 came from testing on the same person the model was trained on, and 0.49 from testing on people it had never seen.

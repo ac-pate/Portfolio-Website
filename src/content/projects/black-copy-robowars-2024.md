@@ -40,10 +40,6 @@ On the electronics side I integrated and wired the motor drivers, built the powe
 
 The microcontroller is programmed in C++. PWM sets the motor speed and a basic set of autonomous behaviours runs on top. I learned GPIO, timers, interrupts and real-time control on this robot, and how the mechanical, electrical and software parts depend on each other.
 
-![Black Copy in the sumo ring at Robowars 2024 with the crowd standing around it](/images/uploads/whatsapp-image-2024-11-26-at-09-49-20_2d907705.jpg)
-
-Figure 1. Black Copy in the ring at Robowars 2024.
-
 ## Result
 
 Black Copy placed 4th at Robowars 2024. I walked away knowing that robotics was what I wanted to do next.

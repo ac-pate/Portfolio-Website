@@ -17,13 +17,13 @@ featured: false
 status: completed
 date: 2024-01-01
 image: /images/uploads/screenshot_20241011_143625_gallery.jpg
-coverImage: /images/uploads/screenshot-2024-04-14-175432.png
+coverImage: /hovercraft/cover-labelled.jpg
 galleryImages:
   - /images/uploads/screenshot-2024-04-14-012848.png
   - /images/uploads/20240325_191222.jpg
 thumb: /hovercraft/hovercraft-thumb.mp4
-hero: /images/uploads/screenshot-2024-04-14-175432.png
-heroAlt: ''
+hero: /hovercraft/cover-labelled.jpg
+heroAlt: "Labelled CAD model of the hovercraft on its black foam board base: the single fan, the 3D printed splitter that sends 50% of the air to thrust and 50% to lift, the one ultrasonic sensor at the front, and the 3D printed electronics case holding the controller and two LiPo batteries"
 tags:
   - C
   - Arduino
@@ -42,10 +42,6 @@ I led a team of six. I did the complete mechanical design and CAD, the 3D printi
 The chassis is fully 3D printed, in black, with single-layer-thick walls to keep the weight down, because a hovercraft has to be light. It went through several prototype iterations, and I kept the cable management and mounting clean.
 
 The controller is an Arduino programmed in C. Ultrasonic sensors measure distance and an IMU gives orientation. DC motors provide thrust and steering. Navigation is reactive wall avoidance: the ultrasonic sensors check front, left and right, and the craft goes wherever there is the most clearance.
-
-![CAD model of the hovercraft: a flat black base with a ducted fan, an electronics box and an ultrasonic sensor at the front](/images/uploads/screenshot-2024-04-14-175432.png)
-
-Figure 1. The hovercraft in CAD.
 
 ## Result
 

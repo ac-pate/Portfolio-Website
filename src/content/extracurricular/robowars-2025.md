@@ -19,7 +19,7 @@ galleryImages:
   - /robowars/shell.jpg
   - /robowars/internals.jpg
   - /robowars/wiring.jpg
-thumb: /robowars/match-thumb.mp4
+thumb: /robowars/ring-all-robots.jpg
 hero: /robowars/match-hero.mp4
 tags:
   - Sumo
@@ -29,6 +29,13 @@ tags:
   - Embedded Systems
   - CAD
   - Robotics
+gallery:
+  - src: /robowars/more-melee.mp4
+    caption: All the robots on one ring at once.
+  - src: /robowars/more-mat.mp4
+    caption: Two other robots on the ring with the red and blue mat.
+  - src: /robowars/more-venue.mp4
+    caption: A pan across the venue and the crowd around the rings.
 ---
 Robowars is IEEE Concordia's annual autonomous sumo robot competition. After learning the basics with Black Copy in 2024, I came back with two robots.
 
@@ -42,9 +49,9 @@ Robowars is IEEE Concordia's annual autonomous sumo robot competition. After lea
 | Sensing | ToF distance sensors | RGB-D camera + YOLO |
 | Control | State machine | ML inference pipeline |
 
-![A black box-shaped robot and a purple robot move around a black sumo ring while spectators stand behind a barrier](/robowars/match.mp4)
+![A black box-shaped robot and a purple robot start on opposite sides of a black sumo ring and drive at each other, with spectators standing behind a barrier](/robowars/more-round.mp4)
 
-Figure 1. Back with Vengeance, in black, on the ring with a purple opponent.
+Figure 1. Back with Vengeance, in black, and a purple opponent at the start of another round.
 
 ![A black robot with BLACK COPY lettering on its lid in the foreground of a sumo ring, facing a yellow robot on the far edge](/robowars/faceoff.jpg)
 

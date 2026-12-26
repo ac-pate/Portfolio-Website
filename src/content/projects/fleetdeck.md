@@ -31,6 +31,9 @@ demo: ''
 report: /reports/fleetdeck.pdf
 featured: false
 status: completed
+gallery:
+  - src: /fleetdeck/exp1.png
+    caption: Missions completed and no-go entries per episode, for the naive baseline and the full system on both harbours.
 ---
 FleetDeck was my final project for McGill's COMP 598 in fall 2026. The course posed the problem of human validation of plans: if a language model writes the plan for a group of robots, how does a person know it is safe to approve?
 
@@ -41,10 +44,6 @@ The operator types a mission in plain language for a fleet of simulated vessels 
 ![Diagram of the loop in six stages: mission, generate, check, review, repair and execute](/fleetdeck/overview.png)
 
 Figure 1. The loop: generate, check, repair, review, execute.
-
-![The operator console with a harbour map, planned vessel routes, survey areas and restricted areas](/fleetdeck/map.png)
-
-Figure 2. The console with planned routes on the harbour map.
 
 The simulator is PettingZoo MPE2, the plans are typed with DSPy, the models run under Ollama, and the console is React and TypeScript. I developed on one harbour of 400 by 300 m, tested on a second harbour the system had not seen, and loaded a map of Montreal's Old Port with no code change.
 
@@ -62,11 +61,7 @@ The checks raised no false alarm on 120 clean plans.
 
 ![Bar chart of errors per plan falling from 8.8 for the naive baseline to 1.2 once the checker, per-vehicle repair and code routing are added](/fleetdeck/ladder.png)
 
-Figure 3. Errors per plan as each part of the system is added.
-
-![Two bar charts: missions completed out of 20, and no-go entries per episode, for the naive baseline and the full system on both harbours](/fleetdeck/exp1.png)
-
-Figure 4. Missions completed and no-go entries per episode.
+Figure 2. Errors per plan as each part of the system is added.
 
 On a generated set of missions at 4 difficulty levels, gpt-oss 20B produced valid plans 94% of the time and Qwen3-Next 80B reached 100%. The fixed loop matched tool-calling agents while making far fewer model calls.
 
@@ -76,7 +71,7 @@ Completion is low. 7 of 20 and 2 of 20 is not a system to hand to an operator. T
 
 ![Strip chart of planted error types: 11 caught by the static rules, more caught by rehearsal, and 6 intent types never checked](/fleetdeck/checker.png)
 
-Figure 5. Which planted errors the checks catch.
+Figure 3. Which planted errors the checks catch.
 
 Wording mattered more than it should. Rephrasing one mission changed success from 1 of 10 to 6 of 10. I built a human review trial but did not run it, so I have no data on how well people catch the remaining errors.
 

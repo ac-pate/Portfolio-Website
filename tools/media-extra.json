@@ -65,7 +65,6 @@
   {"key":"/coen498/adl-confusion.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/tutorial_3_submission/images/confusion_matrix_SVM_Lowpass5Hz_20260205_155051.png"},
   {"key":"/coen498/adl-grid-search.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/tutorial_3_submission/images/grid_search_heatmap_20260205_145510.png"},
   {"key":"/coen498/adl-signals.png","src":"D:/Desktop/Classes/Winter 2026/COEN 498/tutorial_3_submission/images/output2.png"},
-  {"key":"/crawlr/orbit.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-meet.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":2},
   {"key":"/crawlr/twin.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-twin.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
   {"key":"/crawlr/swarm.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-swarm.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/crawlr/floor-close.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-floor-close.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":6},
@@ -86,7 +85,7 @@
   {"key":"/crawlr/mujoco.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-mujoco.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/talks/dreamer-cover.webp","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/public/talks/dreamer/slide-01.webp"},
   {"key":"/rna/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/rna-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4.5,"clipDur":40},
-  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5,"clipDur":40},
+  {"key":"/coen498/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":6,"clipDur":40},
   {"key":"/innovation-fund/award-thumb.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/if-thumb.jpg"},
   {"key":"/cec/crane-lift.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cec/crane-lift.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5},
   {"key":"/cec/win-reaction.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/cec/win-reaction.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":0.5},
@@ -134,5 +133,12 @@
   {"key":"/coen498/running-signal.png","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/coen/running-signal.png"},
   {"key":"/linear/thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/linear-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":3.5},
   {"key":"/makeuoft/wave-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/makeuoft/wave-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":2},
-  {"key":"/makeuoft/hero-thin.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/makeuoft/hero-thin.jpg"}
+  {"key":"/makeuoft/hero-thin.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/makeuoft/hero-thin.jpg"},
+  {"key":"/hovercraft/cover-labelled.jpg","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/hovercraft/cover-labelled.jpg"},
+  {"key":"/crawlr/orbit.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-orbit.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":11},
+  {"key":"/crawlr/orbit-thumb.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/crawlr-orbit-thumb.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":11},
+  {"key":"/robowars/more-round.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/robowars/more-round.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":4},
+  {"key":"/robowars/more-melee.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/robowars/more-melee.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":1},
+  {"key":"/robowars/more-mat.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/robowars/more-mat.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":2},
+  {"key":"/robowars/more-venue.mp4","src":"D:/Desktop/Projects/Portfolio/portfolio-v2/tools/captured/robowars/more-venue.mp4","mute":true,"loop":true,"maxHeight":720,"crf":26,"poster":5}
 ]

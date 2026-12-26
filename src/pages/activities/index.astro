@@ -14,14 +14,14 @@ const vols = (await getCollection("volunteer")).sort(byNewest);
   <section class="wrap group">
     <h2 class="t-sec">Competitions</h2>
     {comps.map((c) => (
-      <Row href={`/activities/${c.id}`} thumb={c.data.thumb || c.data.image || c.data.coverImage} meta={dateRange(c.data.startDate, c.data.endDate)}
+      <Row href={`/activities/${c.id}`} thumb={c.data.thumb || c.data.image || c.data.coverImage} pos={c.data.thumbPos} meta={dateRange(c.data.startDate, c.data.endDate)}
         title={c.data.title} sub={[c.data.award, c.data.location].filter(Boolean).join(" · ")} description={c.data.description} />
     ))}
   </section>
   <section class="wrap group">
     <h2 class="t-sec">Leadership and teaching</h2>
     {vols.map((v) => (
-      <Row href={`/activities/${v.id}`} thumb={v.data.thumb || v.data.image || v.data.coverImage} meta={dateRange(v.data.startDate, v.data.endDate)}
+      <Row href={`/activities/${v.id}`} thumb={v.data.thumb || v.data.image || v.data.coverImage} pos={v.data.thumbPos} meta={dateRange(v.data.startDate, v.data.endDate)}
         title={v.data.title} sub={v.data.organization} description={v.data.description} />
     ))}
   </section>

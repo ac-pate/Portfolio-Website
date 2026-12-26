@@ -26,6 +26,7 @@ galleryImages:
   - /images/uploads/20240218_113753.jpg
 thumb: /images/uploads/20240218_145831.jpg
 hero: /images/uploads/20240217_145723.jpg
+thumbPos: 50% 28%
 ---
 MakeUofT is Canada's largest make-a-thon, a 24-hour hardware hackathon at the University of Toronto. Two teams from IEEE Concordia made the trip. One of them won 1st place. I was on the other.
 
@@ -42,13 +43,9 @@ We built a Braille translation machine, an accessibility device for visually imp
 
 I did the CAD design and the mechanical assembly, and the integration between the software and the hardware.
 
-![A laptop on the hackathon table showing the CAD model of the stamping parts in Fusion 360](/images/uploads/20240217_145723.jpg)
-
-Figure 1. The stamping parts in CAD during the hackathon.
-
 ![Teammates gathered around a laptop at the team's table](/images/uploads/20240218_145831.jpg)
 
-Figure 2. The team at work.
+Figure 1. The team at work.
 
 ## The 24 hours
 

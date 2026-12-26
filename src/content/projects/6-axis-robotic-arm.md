@@ -38,10 +38,6 @@ The arm is modular and fully 3D printed. Every joint sits on one CAN bus, so the
 
 The software runs on ROS 2, with Gazebo for simulation and MoveIt 2 for planning, on top of our own URDFs and controller interfaces. An inverse kinematics solver retraces paths in 3D space, and a separate routine aligns the end effector. For vision, MediaPipe object detection runs on the Jetson Nano.
 
-![CAD view of one arm joint with the housing cut away to show the parts inside](/images/uploads/new.png)
-
-Figure 1. One joint in CAD, with the housing cut away.
-
 ## My part
 
 I was the project lead. I assigned the tasks and tracked the deliverables, set up ROS 2 and made the architecture decisions, integrated the vision and control systems, and mentored the team in robotics software.

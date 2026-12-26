@@ -379,3 +379,4 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 /* the row title turns blue while its row is hovered */
 .row:hover h3 a, .row h3 a:hover { color: var(--accent); }
 .row h3 a { transition: color .15s ease; }
+.gallery img { object-position: 50% 30%; }

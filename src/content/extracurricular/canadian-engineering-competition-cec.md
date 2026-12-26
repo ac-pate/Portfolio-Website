@@ -29,6 +29,11 @@ galleryImages:
 thumb: /images/uploads/copy-of-img_5391.JPG
 hero: /images/uploads/copy-of-war_3735.jpg
 heroAlt: Four teammates in navy CEC 2025 hoodies crouching together and smiling in a hallway
+gallery:
+  - src: /cec/boats-tub.jpg
+    caption: Three red boats in the test tub.
+  - src: /cec/stage-certificates.jpg
+    caption: The four of us on stage with scarves and certificates.
 ---
 The Canadian Engineering Competition (CEC) is the national level of Canada's engineering competition circuit. After winning Englympic at the university level and placing 2nd at QEC at the provincial level, we flew to Halifax to represent Concordia and Quebec. We came home with 1st place, Concordia's first CEC win in decades.
 
@@ -49,10 +54,6 @@ The controller is an ESP32, driven from a phone through the RemoteXY app over Wi
 ![A clear plastic crane on pink foam floats in a tub of water lifting a red model boat out of the water](/cec/crane-lift.mp4)
 
 Figure 1. The crane lifting a red boat out of the water in the test tub.
-
-![Three red model boats floating in a clear plastic tub of water, seen from above](/cec/boats-tub.jpg)
-
-Figure 2. Three red boats in the test tub.
 
 | Member | Role |
 | --- | --- |
@@ -75,10 +76,6 @@ The scoring was curved on performance. We got full points and every other team g
 
 ![A speaker at a podium in front of a screen reading Senior Design, then the camera swings to teammates in blue scarves cheering](/cec/win-reaction.mp4)
 
-Figure 3. Awards night, with Senior Design on the screen and our reaction a few seconds later.
-
-![Four teammates on a stage in scarves, each holding a certificate, in front of a backdrop with lighthouse logos](/cec/stage-certificates.jpg)
-
-Figure 4. The four of us on stage with scarves and certificates.
+Figure 2. Awards night, with Senior Design on the screen and our reaction a few seconds later.
 
 Sometimes the best solution is not the obvious one. Sometimes you just build a crane.

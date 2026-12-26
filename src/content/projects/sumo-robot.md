@@ -58,10 +58,6 @@ Figure 1. The robot driving on a practice ring with its lid off.
 
 The code is embedded C++ built around a finite state machine, which keeps the behaviour predictable and the code easy to debug. The sensor readings are fused to detect and track the opponent. The parts talk over UART, SPI and I2C.
 
-![CAD view of the drivetrain: two brushless motors geared to the wheels on a perforated base plate](/images/uploads/screenshot-2025-02-20-090218.png)
-
-Figure 2. The drivetrain in CAD.
-
 ## What it taught me
 
 I learned brushless motor control on this robot: VESC configuration, sensorless and sensored FOC operation, and current limits. I also learned LiPo battery management, fusing and safe discharge rates, and how much better a project gets when it is rebuilt with the lessons of the first attempt.

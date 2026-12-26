@@ -18,6 +18,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap
 from scipy import signal
 
 COURSE = Path("D:/Desktop/Classes/Winter 2026/COEN 498")
@@ -25,8 +26,11 @@ OUT = Path(__file__).resolve().parent / "coen-thumb.mp4"
 FRAMES = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("D:/ClaudeTemp/claude/s/959315674182/scratchpad/coen/frames")
 
 W, H, FPS = 1120, 700, 30
-DRAW, HOLD = 4.0, 2.0
+DRAW, HOLD = 4.0, 10.0
 ND, NH = round(DRAW * FPS), round(HOLD * FPS)
+BLUE, ORANGE, GREEN, RED, PURPLE, TEAL, MAGENTA = (
+    "#0A84FF", "#FF8A00", "#1DB954", "#FF3B30", "#AF52DE", "#00B8D9", "#FF2D92")
+HEAT = LinearSegmentedColormap.from_list("vivid_blue", ["#CFE6FF", "#0A6CFF"])
 TITLE = 16        # default matplotlib title style, sized for a 560 px wide thumbnail
 
 
@@ -89,13 +93,13 @@ def label(ax, text, right=False, box=False):
 def plot_lines(ax, p, d):
     t, raw, clean = d
     n = max(2, int(round(p * len(t))))
-    ax.plot(t[:n], raw[:n], color="tab:blue", lw=2.0, label="raw")
-    ax.plot(t[:n], clean[:n], color="tab:orange", lw=2.0, label="cleaned")
+    ax.plot(t[:n], raw[:n], color=BLUE, lw=2.0, label="raw")
+    ax.plot(t[:n], clean[:n], color=ORANGE, lw=2.0, label="cleaned")
     lim = 1.1 * max(np.abs(raw).max(), np.abs(clean).max())
     ax.set_xlim(0, 10); ax.set_ylim(-lim, lim * 1.36)
     ax.legend(loc="upper right", ncol=2, fontsize=TITLE, frameon=False, handlelength=1.4, columnspacing=1.2,
               borderaxespad=0.25)
-    label(ax, "Pulse signal, running")
+    label(ax, "Running pulse")
     bare(ax)
 
 
@@ -105,13 +109,13 @@ def plot_beats(ax, p, d):
     sel = t >= t0
     tt, yy = t[sel], y[sel]
     n = max(2, int(round(min(p / 0.95, 1.0) * len(tt))))
-    ax.plot(tt[:n], yy[:n], color="tab:green", lw=2.0)
+    ax.plot(tt[:n], yy[:n], color=GREEN, lw=2.0)
     tnow = tt[n - 1]
     for pk in peaks:
         if t[pk] < t0 or t[pk] > tnow:
             continue
         age = ease(min((tnow - t[pk]) / 0.7, 1.0))     # pop in
-        ax.plot([t[pk]], [y[pk]], "o", color="tab:red" if int(pk) in rejected else "tab:purple",
+        ax.plot([t[pk]], [y[pk]], "o", color=RED if int(pk) in rejected else PURPLE,
                 ms=4 + 6 * age, zorder=5)
     lo, hi = yy.min(), yy.max()
     ax.set_xlim(t0 - 0.4, 30.4); ax.set_ylim(lo - 0.12 * (hi - lo), hi + 0.3 * (hi - lo))
@@ -123,7 +127,7 @@ def plot_beats(ax, p, d):
 
 def plot_bars(ax, p, d):
     names, counts = d
-    cols = ["tab:blue", "tab:orange", "tab:green", "tab:red", "tab:purple", "tab:brown", "tab:pink"]
+    cols = [BLUE, ORANGE, GREEN, RED, PURPLE, TEAL, MAGENTA]
     k = len(names)
     for i in range(k):
         q = ease(p * 2.0 - 1.0 * i / (k - 1))   # staggered growth
@@ -151,7 +155,7 @@ def plot_heat(ax, p, piv):
         if q > 0:
             shown[i, j] = vals[i, j]; alpha[i, j] = q
     pad = 0.35 * (vals.max() - vals.min())
-    ax.imshow(shown, cmap="Blues", vmin=vals.min() - pad, vmax=vals.max() + pad, alpha=alpha, aspect="auto")
+    ax.imshow(shown, cmap=HEAT, vmin=vals.min(), vmax=vals.max(), alpha=alpha, aspect="auto")
     mid = (vals.min() + vals.max()) / 2
     for i in range(r):
         for j in range(c):
@@ -173,7 +177,7 @@ def main():
              (plot_bars, bars_data()), (plot_heat, heat_data())]
     plt.rcdefaults()
     fig = plt.figure(figsize=(W / 100, H / 100), dpi=100, facecolor="white")
-    M = G = 10                                   # outer margin and gutter, px
+    M, G = 36, 14                                   # outer margin and gutter, px
     aw, ah = (W - 2 * M - G) / 2, (H - 2 * M - G) / 2
     axes = [fig.add_axes([(M + c * (aw + G)) / W, (H - M - ah - r * (ah + G)) / H, aw / W, ah / H])
             for r in range(2) for c in range(2)]

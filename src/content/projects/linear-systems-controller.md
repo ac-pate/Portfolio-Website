@@ -54,7 +54,3 @@ The full-order observer estimates all the states from limited measurements. Comb
 The reduced-order observer estimates only the unmeasured states. It computes faster and gives the same control performance.
 
 System modeling, controller design and analysis were done in MATLAB, with Simulink for real-time simulation and visualization.
-
-![Four plots of the PID controller's response to a small step, with and without measurement noise](/images/uploads/q8_3_pid_noise_comparison_pscxfq.png)
-
-Figure 2. The PID controller with measurement noise.

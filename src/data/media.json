@@ -1118,16 +1118,6 @@
   "width": 1190,
   "height": 790
  },
- "/crawlr/orbit.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/crawlr-orbit.mp4",
-  "poster": "/media/crawlr-orbit-p.webp",
-  "thumb": "/media/crawlr-orbit-t.webp",
-  "width": 1282,
-  "height": 720,
-  "duration": 4.7
- },
  "/crawlr/twin.mp4": {
   "type": "video",
   "loop": true,
@@ -1648,17 +1638,6 @@
   "duration": 13.5,
   "clip": "/media/rna-thumb-c.mp4"
  },
- "/coen498/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/coen498-thumb.mp4",
-  "poster": "/media/coen498-thumb-p.webp",
-  "thumb": "/media/coen498-thumb-t.webp",
-  "width": 1120,
-  "height": 700,
-  "duration": 14,
-  "clip": "/media/coen498-thumb-c.mp4"
- },
  "/makeuoft/wave-thumb.mp4": {
   "type": "video",
   "loop": true,
@@ -1687,5 +1666,84 @@
   "height": 700,
   "duration": 5.5,
   "clip": "/media/linear-thumb-c.mp4"
+ },
+ "/coen498/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/coen498-thumb.mp4",
+  "poster": "/media/coen498-thumb-p.webp",
+  "thumb": "/media/coen498-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 14,
+  "clip": "/media/coen498-thumb-c.mp4"
+ },
+ "/hovercraft/cover-labelled.jpg": {
+  "type": "image",
+  "src": "/media/hovercraft-cover-labelled.webp",
+  "thumb": "/media/hovercraft-cover-labelled-t.webp",
+  "width": 1600,
+  "height": 686
+ },
+ "/crawlr/orbit.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-orbit.mp4",
+  "poster": "/media/crawlr-orbit-p.webp",
+  "thumb": "/media/crawlr-orbit-t.webp",
+  "width": 1280,
+  "height": 720,
+  "duration": 11.5
+ },
+ "/crawlr/orbit-thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/crawlr-orbit-thumb.mp4",
+  "poster": "/media/crawlr-orbit-thumb-p.webp",
+  "thumb": "/media/crawlr-orbit-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 11.5,
+  "clip": "/media/crawlr-orbit-thumb-c.mp4"
+ },
+ "/robowars/more-round.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-more-round.mp4",
+  "poster": "/media/robowars-more-round-p.webp",
+  "thumb": "/media/robowars-more-round-t.webp",
+  "width": 960,
+  "height": 720,
+  "duration": 9
+ },
+ "/robowars/more-melee.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-more-melee.mp4",
+  "poster": "/media/robowars-more-melee-p.webp",
+  "thumb": "/media/robowars-more-melee-t.webp",
+  "width": 406,
+  "height": 720,
+  "duration": 10
+ },
+ "/robowars/more-mat.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-more-mat.mp4",
+  "poster": "/media/robowars-more-mat-p.webp",
+  "thumb": "/media/robowars-more-mat-t.webp",
+  "width": 960,
+  "height": 720,
+  "duration": 9.5
+ },
+ "/robowars/more-venue.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/robowars-more-venue.mp4",
+  "poster": "/media/robowars-more-venue-p.webp",
+  "thumb": "/media/robowars-more-venue-t.webp",
+  "width": 406,
+  "height": 720,
+  "duration": 9.5
  }
 }

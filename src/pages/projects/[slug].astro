@@ -30,7 +30,7 @@ const hero = d.hero || d.video || d.coverImage || d.image;
 ---
 <Base title={d.title} description={plain(d.description)} image={getMedia(d.coverImage)?.type === "image" ? getMedia(d.coverImage)?.src : undefined}>
   <Entry title={d.title} lede={d.description} facts={facts} buttons={buttons} hero={hero} heroAlt={d.heroAlt}
-    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} more={d.gallery} back={{ label: "All projects", href: "/projects" }}
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter((k) => k && !(project.body ?? "").includes("](" + k + ")"))} more={d.gallery} back={{ label: "All projects", href: "/projects" }}
     tags={entryTags(d)} prev={prev && { label: prev.data.title, href: `/projects/${prev.id}` }}
     next={next && { label: next.data.title, href: `/projects/${next.id}` }}>
     {d.talk && <Talk slot="top" id={d.talk} />}

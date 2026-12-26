@@ -16,14 +16,11 @@ galleryImages: []
 thumb: /images/uploads/20241008_211248.jpg
 hero: /images/uploads/20241008_211248.jpg
 tags: []
+thumbPos: 50% 30%
 ---
 As VP Projects at IEEE Concordia, I volunteered to lead one of the bi-weekly technical workshops. This one took students with no CAD experience through the full 3D modeling and printing workflow, from Fusion 360 basics to a finished print.
 
 The workshop ran 3 hours for about 30 to 40 engineering students, from 1st to 3rd year and at all skill levels. I was the sole instructor.
-
-![A lab desk with a CAD model open on the monitor](/images/uploads/20241008_211248.jpg)
-
-Figure 1. Working in CAD in the lab the week before the workshop.
 
 ## What I taught
 

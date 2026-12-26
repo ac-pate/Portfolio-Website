@@ -36,6 +36,13 @@ tags:
   - Accessibility
   - OpenCV
   - Hackathon
+gallery:
+  - src: /makeuoft/depth-wave.mp4
+    caption: Waving at the live depth map from the RealSense.
+  - src: /makeuoft/keyboard-test.jpg
+    caption: Testing detection on a keyboard at 6 am.
+  - src: /makeuoft/cap-worn.png
+    caption: The cap being worn at our table.
 ---
 I went back to MakeUofT for a second year. This time we built SightSync, a wearable aid for visually impaired users. It combines a depth camera, object detection and haptic feedback, meaning guidance by vibration. The code is on [GitHub](https://github.com/ac-pate/MakeUofT/tree/branch-showing).
 
@@ -55,10 +62,6 @@ There is also an alert pack for emergencies. When its motion sensor sees a sudde
 
 Figure 2. The cap with the depth camera strapped to the front.
 
-![A teammate in the red cap holds a keyboard in front of a monitor where the camera view shows a box around the keyboard, while another teammate holds up the camera](/makeuoft/keyboard-test.jpg)
-
-Figure 3. Testing detection on a keyboard at 6 am.
-
 ## How we built it
 
 A Python script runs YOLO on the camera image and reads the distance to each detection from the depth image. It works out where the object is relative to the user and draws that as an arrow on screen. The same direction goes over a serial cable to an Arduino Nano 33 BLE Sense, which drives the two vibration motors through a small motor driver we built.
@@ -74,11 +77,7 @@ A Python script runs YOLO on the camera image and reads the distance to each det
 
 ![The inside of the red cap held open, with a small Arduino board and orange wires fixed to the back strap](/makeuoft/arduino-cap.png)
 
-Figure 4. The Arduino wired into the back of the cap.
-
-![A teammate wearing the red cap with the depth camera on the brim, working at a table full of laptops](/makeuoft/cap-worn.png)
-
-Figure 5. The cap being worn at our table.
+Figure 3. The Arduino wired into the back of the cap.
 
 ## What went wrong
 
@@ -88,8 +87,4 @@ The DC motors we had were too weak for vibration that could be felt. We took the
 
 ![A laptop and a monitor both showing a webcam view with coloured detection boxes and labels over code](/makeuoft/detection.mp4)
 
-Figure 6. Detection boxes from an early test.
-
-![A teammate holds the depth camera towards a monitor showing a colour-coded depth map, then waves a hand in front of it](/makeuoft/depth-wave.mp4)
-
-Figure 7. Waving at the live depth map from the RealSense.
+Figure 4. Detection boxes from an early test.
