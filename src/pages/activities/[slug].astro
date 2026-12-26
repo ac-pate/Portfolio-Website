@@ -24,7 +24,7 @@ const buttons = d.link && /^https?:/.test(d.link) ? [{ label: "Event page", href
 ---
 <Base title={d.title} description={d.description}>
   <Entry title={d.title} lede={d.description} facts={facts} buttons={buttons} hero={d.hero || d.coverImage || d.image} heroAlt={d.heroAlt}
-    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} back={{ label: "All activities", href: "/activities" }}
+    gallery={[d.coverImage, d.image, ...d.galleryImages].filter(Boolean)} more={d.gallery} back={{ label: "All activities", href: "/activities" }}
     tags={entryTags(d)} prev={prev && { label: prev.data.title, href: `/activities/${prev.id}` }}
     next={next && { label: next.data.title, href: `/activities/${next.id}` }}>
     <Content />

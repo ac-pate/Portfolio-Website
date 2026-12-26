@@ -8,13 +8,16 @@ interface Props {
   meta?: string; title: string; lede?: string;
   facts?: { label: string; value: string }[];
   buttons?: { label: string; href: string }[];
-  hero?: string; heroAlt?: string; gallery?: string[];
+  hero?: string; heroAlt?: string; gallery?: string[]; more?: { src: string; caption?: string }[];
   tags?: string[];
   back: { label: string; href: string }; next?: { label: string; href: string }; prev?: { label: string; href: string };
 }
-const { meta, title, lede, facts = [], buttons = [], hero, heroAlt, gallery = [], tags = [], back, next, prev } = Astro.props;
+const { meta, title, lede, facts = [], buttons = [], hero, heroAlt, gallery = [], more = [], tags = [], back, next, prev } = Astro.props;
 const h = hero === "none" ? undefined : getMedia(hero);
-const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.type === "image").slice(0, 9);
+// "More photos and clips": captioned items from `gallery` first, then plain photos from `galleryImages`. Nothing repeats the cover.
+const captioned = more.filter((g) => g.src !== hero && getMedia(g.src));
+const used = new Set(captioned.map((g) => g.src));
+const shots = [...new Set(gallery)].filter((g) => g !== hero && !used.has(g) && getMedia(g)?.type === "image").slice(0, 9);
 ---
 <article>
   {h && (
@@ -37,10 +40,18 @@ const shots = [...new Set(gallery)].filter((g) => g !== hero && getMedia(g)?.typ
   </header>
   {Astro.slots.has("top") && <div class="wrap entry-top"><slot name="top" /></div>}
   <div class="wrap"><div class="prose"><slot /></div></div>
-  {shots.length > 0 && (
+  {(captioned.length > 0 || shots.length > 0) && (
     <section class="wrap section">
-      <h2 class="t-sec">More photos</h2>
+      <h2 class="t-sec">{captioned.some((g) => getMedia(g.src)!.type === "video") ? "More photos and clips" : "More photos"}</h2>
       <div class="gallery">
+        {captioned.map((g) => { const m = getMedia(g.src)!; return (
+          <figure>
+            {m.type === "video"
+              ? <video data-loop muted loop playsinline preload="none" poster={m.poster} width={m.width} height={m.height} aria-label={g.caption || title}><source src={m.src} type="video/mp4"></video>
+              : <a href={m.src}><img src={m.thumb} width="560" height="420" alt={g.caption || `${title}, additional photo`} loading="lazy" decoding="async"></a>}
+            {g.caption && <figcaption>{g.caption}</figcaption>}
+          </figure>
+        ); })}
         {shots.map((g) => { const m = getMedia(g)!; return (
           <a href={m.src}><img src={m.thumb} width="560" height="420" alt={`${title}, additional photo`} loading="lazy" decoding="async"></a>
         ); })}

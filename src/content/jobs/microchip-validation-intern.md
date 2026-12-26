@@ -25,6 +25,7 @@ galleryImages:
   - /images/uploads/20241213_074714.jpg
   - /images/uploads/20241220_151604.jpg
 thumb: /images/uploads/20241220_165225.jpg
+thumbPos: 50% 38%
 hero: /images/uploads/20241004_100549.jpg
 ---
 I spent the Fall 2024 co-op term at Microchip Technology in Montreal.

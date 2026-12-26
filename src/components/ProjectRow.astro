@@ -16,4 +16,4 @@ const links = [
   d.github && { label: "Code", href: d.github },
 ].filter(Boolean) as { label: string; href: string }[];
 ---
-<Row href={`/projects/${project.id}`} thumb={d.thumb || d.image || d.coverImage} fit={d.thumbFit} meta={meta} title={d.title} description={d.description} links={links} />
+<Row href={`/projects/${project.id}`} thumb={d.thumb || d.image || d.coverImage} fit={d.thumbFit} pos={d.thumbPos} meta={meta} title={d.title} description={d.description} links={links} />

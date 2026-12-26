@@ -14,7 +14,7 @@ const schools = await Promise.all((await getCollection("education")).sort(byNewe
   <section class="wrap group">
     <h2 class="t-sec">Work</h2>
     {jobs.map((j) => (
-      <Row href={`/experience/${j.id}`} thumb={j.data.thumb || j.data.image || j.data.coverImage} meta={dateRange(j.data.startDate, j.data.endDate, true)}
+      <Row href={`/experience/${j.id}`} thumb={j.data.thumb || j.data.image || j.data.coverImage} pos={j.data.thumbPos} meta={dateRange(j.data.startDate, j.data.endDate, true)}
         title={j.data.title} sub={[j.data.company, j.data.location].filter(Boolean).join(" · ")} description={j.data.description} />
     ))}
   </section>

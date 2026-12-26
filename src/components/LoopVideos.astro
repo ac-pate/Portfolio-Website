@@ -21,6 +21,9 @@
       // A pause or play that did not come from the observer is the viewer's choice.
       v.addEventListener("pause", function () { if (!v._auto && !v.ended) v._stopped = true; v._auto = false; });
       v.addEventListener("play", function () { if (!v._auto) v._stopped = false; v._auto = false; });
+      // A thin rail under a clip shows where it is in its loop (seen on hover).
+      var bar = v.parentNode.querySelector(".rail i");
+      if (bar) v.addEventListener("timeupdate", function () { if (v.duration) bar.style.transform = "scaleX(" + (v.currentTime / v.duration) + ")"; });
       io.observe(v);
     });
   })();

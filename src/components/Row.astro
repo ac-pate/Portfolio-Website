@@ -5,18 +5,18 @@
 import { getMedia, rich } from "../site";
 
 interface Props {
-  href?: string; thumb?: string; fit?: string; meta?: string; title: string; sub?: string; description?: string;
+  href?: string; thumb?: string; fit?: string; pos?: string; meta?: string; title: string; sub?: string; description?: string;
   links?: { label: string; href: string }[];
 }
-const { href, thumb, fit = "cover", meta, title, sub, description, links = [] } = Astro.props;
+const { href, thumb, fit = "cover", pos, meta, title, sub, description, links = [] } = Astro.props;
 const m = thumb && thumb !== "none" ? getMedia(thumb) : undefined;
 ---
 <article class:list={["row", { "no-media": !m }]}>
   {m && (
     <a class="row-media" href={href} tabindex="-1" aria-hidden="true">
       {m.clip
-        ? <video class={fit} data-loop muted loop playsinline preload="none" poster={m.thumb} width="560" height="350"><source src={m.clip} type="video/mp4"></video>
-        : <img class={fit} src={m.thumb} width="560" height="350" alt="" loading="lazy" decoding="async">}
+        ? <><video class={fit} style={pos ? `object-position:${pos}` : undefined} data-loop muted loop playsinline preload="none" poster={m.thumb} width="560" height="350"><source src={m.clip} type="video/mp4"></video><span class="rail" aria-hidden="true"><i></i></span></>
+        : <img class={fit} style={pos ? `object-position:${pos}` : undefined} src={m.thumb} width="560" height="350" alt="" loading="lazy" decoding="async">}
     </a>
   )}
   <div>

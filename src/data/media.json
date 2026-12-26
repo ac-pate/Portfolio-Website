@@ -1659,17 +1659,6 @@
   "duration": 14,
   "clip": "/media/coen498-thumb-c.mp4"
  },
- "/linear/thumb.mp4": {
-  "type": "video",
-  "loop": true,
-  "src": "/media/linear-thumb.mp4",
-  "poster": "/media/linear-thumb-p.webp",
-  "thumb": "/media/linear-thumb-t.webp",
-  "width": 1120,
-  "height": 700,
-  "duration": 13.3,
-  "clip": "/media/linear-thumb-c.mp4"
- },
  "/makeuoft/wave-thumb.mp4": {
   "type": "video",
   "loop": true,
@@ -1687,5 +1676,16 @@
   "thumb": "/media/makeuoft-hero-thin-t.webp",
   "width": 1600,
   "height": 505
+ },
+ "/linear/thumb.mp4": {
+  "type": "video",
+  "loop": true,
+  "src": "/media/linear-thumb.mp4",
+  "poster": "/media/linear-thumb-p.webp",
+  "thumb": "/media/linear-thumb-t.webp",
+  "width": 1120,
+  "height": 700,
+  "duration": 5.5,
+  "clip": "/media/linear-thumb-c.mp4"
  }
 }

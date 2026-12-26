@@ -18,16 +18,22 @@ const text = z.preprocess((v) => (v == null ? "" : String(v)), z.string());
 //   heroAlt  one sentence describing the hero
 //   thumb    media key for the list thumbnail ("none" = text-only row); a video plays as a short silent loop
 //   thumbFit "contain" shows the whole frame (diagrams) instead of cropping it to fill
+//   thumbPos which part of a cropped thumbnail to keep, as CSS object-position, e.g. "50% 30%" (default is the centre)
 //   role / with / stack   short facts printed beside the title
 //   course   shown after the year in lists, e.g. "COMP 765, McGill"
 //   order    lower numbers come first in the projects list and "Next" links
 const media = {
-  hero: text.default(""), heroAlt: text.default(""), thumb: text.default(""), thumbFit: z.enum(["cover", "contain"]).default("cover"),
+  hero: text.default(""), heroAlt: text.default(""), thumb: text.default(""), thumbFit: z.enum(["cover", "contain"]).default("cover"), thumbPos: text.default(""),
   role: text.default(""), with: text.default(""), stack: text.default(""), course: text.default(""),
   order: z.number().default(100),
   image: text.default(""),
   coverImage: text.default(""),
   galleryImages: z.preprocess((v) => v ?? [], list),
+  // gallery: the "More photos and clips" section at the bottom of the page. Each item is a media key (image or video) with a caption:
+  //   gallery:
+  //     - src: /crawlr/aruco.mp4
+  //       caption: A camera on the floor tracks a marker on the rover.
+  gallery: z.preprocess((v) => v ?? [], z.array(z.object({ src: z.string(), caption: text.default("") }))),
 };
 
 const projects = defineCollection({
