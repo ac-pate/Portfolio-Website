@@ -391,3 +391,7 @@ main:has(> .band:last-child) + .foot { margin-top: 0; }
 .row h3 a::after { content: "\2192"; display: inline-block; margin-left: .35em; opacity: 0; transform: translateX(-8px); transition: opacity .25s ease, transform .35s cubic-bezier(.2,.7,.2,1); }
 .row:hover h3 a::after { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .row:hover .row-media img, .row:hover .row-media video { transform: none; } }
+
+/* Quiet link on the footer year to the earlier site */
+.foot a.relic { color: inherit; cursor: default; }
+.foot a.relic:hover { color: var(--ink2); }

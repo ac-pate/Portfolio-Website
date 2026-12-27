@@ -11,7 +11,7 @@ export const site = {
   github: "https://github.com/ac-pate",
   linkedin: "https://www.linkedin.com/in/achal-patel-3ab6b7270",
   // Where the 2025 version of the site lives once the domain moves. Empty hides the footer link.
-  archiveUrl: "",
+  archiveUrl: "https://undergrad.achalpatel.xyz/",
   updated: "December 2026",
 };
 

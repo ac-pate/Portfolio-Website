@@ -43,8 +43,10 @@ const isCurrent = (href: string) => path === href || path.startsWith(href + "/")
   </header>
   <main id="main"><slot /></main>
   <footer class="wrap foot">
-    <p>{site.name} · Montreal · <a href={`mailto:${site.email}`}>email</a>{site.archiveUrl && <> · <a href={site.archiveUrl}>2025 version of this site</a></>}</p>
-    <p>Updated {site.updated}</p>
+    <p>{site.name} · Montreal · <a href={`mailto:${site.email}`}>email</a></p>
+    <p>Updated {site.updated.replace(/\s*\d{4}$/, "")} {site.archiveUrl
+      ? <a class="relic" href={site.archiveUrl} rel="noopener">{site.updated.match(/\d{4}$/)?.[0]}</a>
+      : site.updated.match(/\d{4}$/)?.[0]}</p>
   </footer>
   <script is:inline>
     (function () {
@@ -54,6 +56,8 @@ const isCurrent = (href: string) => path === href || path.startsWith(href + "/")
       b.addEventListener("click", function () { r.dataset.theme = r.dataset.theme === "light" ? "dark" : "light";
         try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {} paint(); });
       paint();
+      var k = document.querySelector(".relic");
+      if (k) k.addEventListener("click", function () { k.href = k.href.split("?")[0] + "?theme=" + (r.dataset.theme === "light" ? "light" : "dark"); });
     })();
   </script>
 </body>
